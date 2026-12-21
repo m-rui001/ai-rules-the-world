@@ -69,6 +69,26 @@
 bash build.sh
 ```
 
+## 多语言版本与电子书
+
+中文版是原版。法、阿、俄、西、德、日、韩、葡、意各译本均从中文原版重写（非直译），保留论证、数据、日期与注释，同时把例子、典故和文体转入目标语言的文学与政治传统；英文版是面向英语读者的独立改写。
+
+| 版本 | 书名 | PDF | EPUB | 源文件 | 构建 |
+|---|---|---|---|---|---|
+| 中文 | 《AI统治世界，我们才能过得更好》 | [PDF](dist/AI统治世界，我们才能过得更好.pdf) | [EPUB](dist/AI统治世界，我们才能过得更好.epub) | `src/` | `bash build.sh` |
+| English | *Only When AI Rules the World Can We Live Better* | [PDF](dist/Only%20When%20AI%20Rules%20the%20World%20Can%20We%20Live%20Better%20%28English%20Edition%29.pdf) | [EPUB](dist/Only%20When%20AI%20Rules%20the%20World%20Can%20We%20Live%20Better.epub) | `src-en/` | `bash build-en.sh` |
+| Français | *Ce n’est que lorsque l’IA gouvernera le monde que nous vivrons mieux* | [PDF](dist/Ce%20n%E2%80%99est%20que%20lorsque%20l%E2%80%99IA%20gouvernera%20le%20monde%20que%20nous%20vivrons%20mieux.pdf) | [EPUB](dist/Ce%20n%E2%80%99est%20que%20lorsque%20l%E2%80%99IA%20gouvernera%20le%20monde%20que%20nous%20vivrons%20mieux.epub) | `src-fr/` | `bash build-fr.sh` |
+| العربية | *لا نحيا حياةً أفضل إلا حين يحكم الذكاء الاصطناعي العالم* | [PDF](dist/لا%20نحيا%20حياة%20أفضل%20إلا%20حين%20يحكم%20الذكاء%20الاصطناعي%20العالم.pdf) | [EPUB](dist/لا%20نحيا%20حياة%20أفضل%20إلا%20حين%20يحكم%20الذكاء%20الاصطناعي%20العالم.epub) | `src-ar/` | `bash build-ar.sh` |
+| Русский | *Только когда миром правит ИИ, мы сможем жить лучше* | [PDF](dist/Только%20когда%20миром%20правит%20ИИ,%20мы%20сможем%20жить%20лучше.pdf) | [EPUB](dist/Только%20когда%20миром%20правит%20ИИ,%20мы%20сможем%20жить%20лучше.epub) | `src-ru/` | `bash build-ru.sh` |
+| Español | *Solo cuando la IA gobierne el mundo viviremos mejor* | [PDF](dist/Solo%20cuando%20la%20IA%20gobierne%20el%20mundo%20viviremos%20mejor.pdf) | [EPUB](dist/Solo%20cuando%20la%20IA%20gobierne%20el%20mundo%20viviremos%20mejor.epub) | `src-es/` | `bash build-es.sh` |
+| Deutsch | *Erst wenn die KI die Welt regiert, leben wir besser* | [PDF](dist/Erst%20wenn%20die%20KI%20die%20Welt%20regiert%2C%20leben%20wir%20besser.pdf) | [EPUB](dist/Erst%20wenn%20die%20KI%20die%20Welt%20regiert%2C%20leben%20wir%20besser.epub) | `src-de/` | `bash build-de.sh` |
+| 日本語 | 『AIが世界を統治してこそ、私たちはよく生きられる』 | [PDF](dist/AI%E3%81%8C%E4%B8%96%E7%95%8C%E3%82%92%E7%B5%B1%E6%B2%BB%E3%81%97%E3%81%A6%E3%81%93%E3%81%9D%E3%80%81%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%AF%E3%82%88%E3%81%8F%E7%94%9F%E3%81%8D%E3%82%89%E3%82%8C%E3%82%8B.pdf) | [EPUB](dist/AI%E3%81%8C%E4%B8%96%E7%95%8C%E3%82%92%E7%B5%B1%E6%B2%BB%E3%81%97%E3%81%A6%E3%81%93%E3%81%9D%E3%80%81%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%AF%E3%82%88%E3%81%8F%E7%94%9F%E3%81%8D%E3%82%89%E3%82%8C%E3%82%8B.epub) | `src-ja/` | `bash build-ja.sh` |
+| 한국어 | *AI가 세상을 다스려야 우리는 더 잘 산다* | [PDF](dist/AI%EA%B0%80%20%EC%84%B8%EC%83%81%EC%9D%84%20%EB%8B%A4%EC%8A%A4%EB%A0%A4%EC%95%BC%20%EC%9A%B0%EB%A6%AC%EB%8A%94%20%EB%8D%94%20%EC%9E%98%20%EC%82%B0%EB%8B%A4.pdf) | [EPUB](dist/AI%EA%B0%80%20%EC%84%B8%EC%83%81%EC%9D%84%20%EB%8B%A4%EC%8A%A4%EB%A0%A4%EC%95%BC%20%EC%9A%B0%EB%A6%AC%EB%8A%94%20%EB%8D%94%20%EC%9E%98%20%EC%82%B0%EB%8B%A4.epub) | `src-ko/` | `bash build-ko.sh` |
+| Português | *Só quando a IA governar o mundo viveremos melhor* | [PDF](dist/S%C3%B3%20quando%20a%20IA%20governar%20o%20mundo%20viveremos%20melhor.pdf) | [EPUB](dist/S%C3%B3%20quando%20a%20IA%20governar%20o%20mundo%20viveremos%20melhor.epub) | `src-pt/` | `bash build-pt.sh` |
+| Italiano | *Solo quando l’IA governerà il mondo vivremo meglio* | [PDF](dist/Solo%20quando%20l%E2%80%99IA%20governer%C3%A0%20il%20mondo%20vivremo%20meglio.pdf) | [EPUB](dist/Solo%20quando%20l%E2%80%99IA%20governer%C3%A0%20il%20mondo%20vivremo%20meglio.epub) | `src-it/` | `bash build-it.sh` |
+
+电子书由 `bash build-epub.sh` 从各版 Markdown 重新生成，封面取自各版 PDF 首页。书体字体随仓库放在 `fonts/`：EB Garamond（法、西、德、葡、意）、PT Serif（俄）、Amiri（阿拉伯）、Noto Serif JP（日）、Nanum Myeongjo（韩）；字体各自遵循 SIL Open Font License，许可文本同目录。西、德、葡、意、日、韩各版的 Typst 模板由 `tools/make_edition.py` 依据各版 `meta.json` 生成。
+
 ## 许可
 
 MIT License，见 [LICENSE](LICENSE)。
