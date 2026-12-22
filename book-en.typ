@@ -101,7 +101,7 @@
   #v(1.5cm)
   #text(size: 13pt, tracking: 0.18em, fill: ink)[KARL MARX]
   #v(0.5cm)
-  #text(size: 9pt, fill: muted, style: "italic")[A manifesto for algorithmic sovereignty and the common wealth]
+  #text(size: 9pt, fill: muted, style: "italic")[An essay on algorithmic sovereignty]
 ]
 
 // ---------------- Contents ----------------
