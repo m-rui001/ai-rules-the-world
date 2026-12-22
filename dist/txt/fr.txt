@@ -1,0 +1,2955 @@
+== Note sur l'édition française
+<note-sur-lédition-française>
+Ce livre n'est pas une traduction littérale. C'est une réécriture
+française établie à partir de l'édition chinoise originale,
+#emph[AI统治世界，我们才能过得更好] --- non à partir de l'adaptation
+anglaise.
+
+Les exemples chinois ont été conservés partout où ils portent l'argument
+: Hongguo, Hengdian, les zones pilotes chinoises, les citations du
+#emph[Zhuangzi] et du #emph[Livre des rites]. Là où la transposition
+française éclairait mieux le propos, elle a été préférée : le budget
+passe à l'Assemblée nationale et le ministre veille entre une
+circonscription, un frère et une visioconférence. Le marché du quartier
+garde son décor quotidien. La tradition administrative française ---
+colbertisme, État ingénieur, grands corps, Conseil d'État, service
+public --- sert de contrepoint à la technocratie algorithmique. La
+longue histoire du gouvernement des hommes est relue avec La Boétie,
+Montaigne, Montesquieu, Pascal, Tocqueville, Proudhon, les
+saint-simoniens, Fourier, Bourdieu et Rancière, sans leur prêter de
+propos qu'ils n'ont pas tenus. L'affaire Horizon reste britannique : on
+n'invente pas de scandale français pour les besoins de la cause.
+
+L'argument, les données, les dates, les noms, les liens et les notes
+suivent le texte chinois. Les références bibliographiques ont été
+traduites ou explicitées pour le lecteur français, mais leurs titres
+d'origine et leurs adresses sont conservés. Les classiques chinois sont
+cités en français. Lorsque la tradition française dit la même chose plus
+naturellement, c'est elle qui parle. Le dossier des conjectures et des
+modèles de 2026 n'a pas été retouché.
+
+Deux choses n'ont pas été adoucies : l'IA doit prendre le pouvoir de
+décision suprême au quotidien en matière de politique et d'allocation
+des ressources. Et la question décisive n'est pas de savoir si les
+machines pensent, mais à qui elles appartiennent, qui fixe leurs buts et
+qui peut les éteindre. Cette édition suit le texte chinois de bout en
+bout. Elle ne comporte pas la coda ajoutée à la version anglaise.
+
+== Préface · À qui remettre le monde ?
+<préface-à-qui-remettre-le-monde>
+Une conjecture qui a tourmenté les mathématiques pendant cent
+soixante-sept ans a été démontrée en novembre
+\2026.#footnote[#emph[Nature], 25 novembre 2026 \; alpo.ge/remark.pdf.]
+
+Le 20 novembre, à San Francisco. Le mathématicien Levent Alpöge rend
+publique la preuve de l'hypothèse de Riemann : environ dix-sept millions
+quatre cent mille lignes de code, vérifiables ligne à ligne, écrites en
+collaboration avec Claude. Le lendemain, deux organisations
+mathématiques indépendantes confirment que l'énoncé et la preuve
+tiennent.#footnote[#emph[Scientific American], 20--21 novembre 2026 \;
+déclaration de vérification.] Personne n'a encore lu la preuve d'un bout
+à l'autre \; Alpöge lui-même dit que bien des passages mathématiques ne
+lui sont pas encore entrés dans la tête.
+
+Alors revient la vieille chanson : l'IA n'aurait qu'une « attention »
+supérieure, elle ressortirait les outils fabriqués par les
+mathématiciens humains et les assemblerait, d'où son air de pouvoir tout
+faire. Cette objection est plus malaisée à écarter que « elle ne fait
+que réordonner de vieux matériaux » : elle accorde à l'IA la recherche
+et l'assemblage, et ne dispute que la création. À la mi-décembre, une
+série de manuscrits d'OpenAI frappe précisément ce point. Huit articles
+partagent un nouvel outil, la « géométrie tensorielle arithmétique
+».#footnote[Dépôt mathématique d'OpenAI \; #emph[Quanta] \; Frontier Log
+(décembre 2026) \; Zaremba dans OfficeChai, 20 décembre 2026 \; note ATG
+sur robertj1.com/ai4science/arithmetic-tensor-geometry.] Avec lui, un
+même ensemble de travaux traite les conjectures abc, de Beal,
+l'hypothèse de Riemann étendue et la conjecture de Schanuel, puis
+s'attaque à la conjecture de rang de Birch--Swinnerton-Dyer. Certains
+parlent déjà du plus grand outil mathématique du siècle. Il passe d'une
+classe de problèmes à une autre et s'emploie à répétition \; en
+assemblant des outils tout faits, on n'obtient pas cette généralité.
+
+Le cofondateur d'OpenAI Wojciech Zaremba l'appelle « le 37e coup », un
+coup joué par la machine qu'aucun joueur humain n'aurait imaginé \;
+James Maynard, lauréat de la médaille Fields, dit que ce travail sur
+l'hypothèse de Riemann manifeste la créativité et le goût mathématique
+de l'IA. Les manuscrits d'OpenAI sont publics, et certaines étapes ont
+passé la vérification formelle. Le centre du débat a changé : la
+question n'est plus de savoir si l'IA peut faire des mathématiques
+nouvelles, mais si les humains pourront suivre la vérification.
+
+Les mathématiciens eux-mêmes corrigent leurs dires. Terence Tao disait
+en 2022 que ChatGPT « parle un anglais fluide, mais que le contenu en
+est bien mince » \; en 2023, il estimait qu'une IA vers 2026 serait un
+coauteur mathématique fiable \; en février 2026, il reconnaît que sa
+prédiction d'il y a trois ans était « presque à l'heure », avec une
+contribution à peu près égale à celle d'un jeune coauteur humain. En mai
+de la même année, il dit à #emph[Nature] : « Il devient de plus en plus
+difficile de nier que ces outils travaillent. » Il ajoute que la
+communauté mathématique traverse les « cinq étapes du deuil » et que le
+déni est presque fini.#footnote[Recueil des prises de position de
+Terence Tao sur l'IA : teorth.github.io/tao-web/ai-views.html (10
+décembre 2026).]
+
+Les mathématiques sont le terrain où l'IA s'établit le plus facilement,
+parce que chaque pas peut être vérifié par la machine. Mais cela ne
+prouve pas qu'elle s'arrêtera au seuil des mathématiques. Hors des
+mathématiques, d'autres directions donnent aussi des résultats coup sur
+coup \; inutile d'en dresser la liste, c'est la vitesse qui compte. La
+même année, l'IA est entrée en biologie et en médecine : AlphaFold
+Kinome complète les circuits de signalisation des kinases dans la
+cellule. Le Rentosertib, médicament co-développé avec de l'IA, entre en
+phase III. Des agents d'Anthropic tirent de données génomiques et de
+structures protéiques plusieurs centaines de conjectures
+biologiques.#footnote[#emph[Nature], 10 et 17 décembre 2026 \; Insilico
+Medicine, 7 juillet 2026.] Elle commence à toucher des problèmes
+bruités, qui exigent des expériences et ont des conséquences physiques.
+Elle ne tourne plus seulement dans le monde des symboles.
+
+À ce jour, aucun théorème ni aucune preuve empirique ne dit que l'IA
+serait par principe incapable de ce qu'un cerveau humain peut faire. À
+l'inverse, certaines tâches dépassent déjà les capacités d'un seul
+cerveau : grâce aux systèmes de vérification formelle, une machine
+vérifie en quelques heures plus de dix-sept millions de lignes de code
+\; en quelques semaines, l'IA participe à des résultats mathématiques
+qui traversent plusieurs domaines. La machine n'a pas besoin de penser
+comme un humain, ni d'avoir d'abord une conscience. À mesure qu'elle
+réussit mieux les tâches vérifiables, la frontière praticable de
+l'allocation et de la gouvernance recule.
+
+Or, à la même saison, la répartition du budget public, l'application des
+règles, la responsabilité en cas d'erreur restent entre les mains
+d'hommes pareils à nous. L'IA démontre des conjectures et trouve de
+nouvelles cibles. Dans la décision publique, on l'emploie le plus
+souvent comme aide à la recherche et à la rédaction. Les grandes
+affaires restent tranchées par des humains.
+
+On appelle cela la prudence. La prudence a un prix.
+
+Les humains ont le talent de tracer une route là où il n'y a pas de
+carte et de bâtir une ville sur des ruines. Mais cela ne prouve pas
+qu'ils soient nés pour gouverner les humains. La politique n'est pas si
+sacrée : c'est une machine où l'on verse des faits enchevêtrés, des
+désirs qui se heurtent, des ressources comptées. Elle en sort « qui
+obtient quoi, quand, et comment ». Elle tourne toujours avec une
+information incomplète, des incitations déformées, des temporalités
+décalées. Ceux qui la font tourner, c'est nous : nous avons faim, nous
+craignons la mort, nous protégeons les nôtres et nous nous trompons
+nous-mêmes, en prenant « je pense » pour « il devrait en être ainsi ».
+
+L'IA doit gouverner le monde.
+
+Il s'agit de remettre le pouvoir de décision suprême au quotidien en
+matière de politique et de répartition des ressources à un système
+intelligent encadré par une constitution. L'exécution du budget,
+l'allocation des ressources, l'application des règles, il les décide
+directement. Il n'est pas un conseiller et ne cumule pas la fonction de
+secrétaire. Les règles sont publiques, auditables, modifiables. Il
+décide et répond de ses décisions. Le pouvoir constituant, le veto final
+et le droit de sortie restent aux mains du peuple. Le pouvoir de
+traduction est inscrit à part. Il ne posera pas une couronne de plus sur
+la règle abstraite. Le gouvernement de l'IA n'est qu'une transition : on
+s'en sert d'abord pour reprendre au capital et à la bureaucratie le
+pouvoir quotidien de disposer, puis on rend les conditions de production
+aux producteurs associés. Quand les producteurs décideront eux-mêmes
+quoi produire, comment et pour qui, la domination politique devra se
+retirer. Si l'on se contente de remplacer le vieux maître par une
+machine à règles infatigable, ce n'est qu'un degré de plus dans la
+domination abstraite.
+
+Faire de l'IA un fonctionnaire ne suffit pas. Il faut retirer pas à pas
+la domination quotidienne des hommes sur les hommes : politiciens,
+alternance des partis, majorité parlementaire cèdent la place à la
+constitution tirée au sort, au débat sur les fonctions-objectifs, à
+l'exécution algorithmique et à la correction par plusieurs voies. Les
+politiciens deviendront un métier de transition, les partis se réduiront
+à des machines électorales. L'assemblée citoyenne tirée au sort ne
+s'occupe plus que des règles fondamentales et ne distribue plus les
+postes. L'État demeure, mais la souveraineté descend vers les villes et
+les citoyens, monte vers les fédérations transnationales des communs. Le
+pouvoir n'est plus loué tous les quelques années au vainqueur, il
+devient un commun.
+
+On imagine souvent l'IA comme un homme plus intelligent. Sa
+qualification ne tient pas à l'intelligence : il l'emporte parce qu'il
+n'est pas humain. Sans famille, sans pays natal à ménager, sans faveurs
+à accumuler pour la prochaine élection. Avec peu de portes par où
+l'intérêt privé entre dans le pouvoir, il paraît désintéressé. La
+douceur aussi peut entrer dans les règlements : l'attention est répartie
+selon la règle, sans attendre l'humeur. Un bon gouvernant devrait
+ressembler à un bon amant : se souvenir de ce que tu veux, ne pas
+décider à ta place comment tu dois vivre.
+
+Savoir démontrer une conjecture et faire une expérience ne suffit pas
+encore à gouverner. Gouverner ne repose pas sur une démonstration, mais
+sur un ensemble d'institutions. Certains trancheront net :
+l'architecture de l'IA la condamne à ne jamais égaler le cerveau humain,
+dans les situations complexes l'homme restera maître. D'autres
+s'inquiètent : qui paiera l'erreur, et que feront les gens quand elle
+aura pris tout le travail ? Ne voyez pas d'abord le gouvernement de l'IA
+comme un « tyran plus intelligent » : personne sur le trône, seulement
+des règles et du calcul. Mais si ceux qui écrivent les règles restent
+ceux qui occupent les conditions de production, le calcul ne fera que
+serrer un peu plus la corde autour des cous.
+
+Feng Ji posait la question : si l'IA prend presque tout le travail,
+comment les gens vivront-ils ? Sa réponse est de transformer la richesse
+créée par l'IA en dividende public, distribué par tête.#footnote[Feng
+Ji, « La question la plus importante de l'ère post-IA » (《后 AI
+时代最重要的问题》), 27 novembre 2026.] Le dividende peut sauver dans
+l'urgence, mais il n'esquive pas la propriété : à qui appartiennent les
+modèles, qui fixe le taux d'impôt et la formule de répartition, là est
+la souveraineté. Si la souveraineté n'est pas aux citoyens, le dividende
+est toujours reprenable. Et l'on ne vit pas seulement pour gagner de
+l'argent. Un être humain ne devrait pas user sa vie à prouver qu'il est
+« utile ». Distribuer de l'argent n'est qu'un commencement. Le temps, la
+dignité et l'amour doivent être rendus avec.
+
+La question plus simple est celle-ci : quand les machines auront fini le
+travail, de quoi les gens vivront-ils, et au nom de quoi les
+tiendra-t-on encore pour humains ?
+
+== Chapitre I · La nuit du ministre
+<chapitre-i-la-nuit-du-ministre>
+Le projet de budget passe à l'Assemblée demain matin. Sur le bureau du
+ministre, trois dossiers se disputent des crédits : l'école doit réparer
+des bâtiments vétustes, l'hôpital ajouter des lits, le parc industriel
+de sa circonscription ouvrir une route neuve. L'argent suffit pour deux.
+
+Avant la séance, un appel de sa région natale. L'usine de son frère
+manque de trésorerie. Il demande seulement que le département avance
+d'une place sur la liste des aides industrielles. Peu de chose : le
+département y figure déjà, et à suivre la règle on ne trouverait rien à
+redire. Il raccroche. Son stylo s'arrête sur la ligne de l'école. Le
+soir, il y a une visioconférence : cinq parlementaires interrogent tour
+à tour les projets de chaque ministère. Le plus coriace l'a humilié il y
+a trois ans, en audience. Tout en répondant, il feuillette le projet
+d'agrandissement de l'hôpital : le dossier est bon, mais il ne portera
+ses fruits qu'à la quatrième année. Alors il ne sera probablement plus
+dans ce bureau. Après la réunion, il écrit deux mots en marge :
+#emph[Doucement].
+
+Cette nuit-là, il doit encore faire comme si rien de tout cela ne
+l'avait touché. Il ne dira pas qu'il a fait avancer le département de
+son frère : il dira « équilibre d'ensemble ». Il ne dira pas qu'il a
+retardé l'hôpital aux effets lents : il dira « mise en œuvre progressive
+». Ni l'une ni l'autre phrase n'est un mensonge. Traduire l'intérêt
+privé dans la langue administrative est depuis toujours le métier du
+ministre.
+
+Ce qui, la nuit, le fait changer d'avis, ce sont le plus souvent la
+durée de vie, la parentèle, les clans, la fatigue et l'amour-propre. La
+corruption est plus rare. Un homme ne vit que peu d'années, ses proches
+et ses anciens collaborateurs se tiennent près de lui. Il craint
+l'enquête, la révocation, la honte. Ses promesses lointaines sont
+toujours escomptées. Beaucoup de solutions justes le matin sont changées
+au dernier moment en la plus prudente. L'homme se fatigue aussi :
+personne ne peut lire dix mille pages de rapports en un jour, retenir
+cent mille chiffres, et garder à minuit sa patience avec le millième
+plaignant \; rares aussi ceux qui remplacent un bon projet simplement
+parce qu'il « ne ressemble pas à leur écriture ».
+
+Et si l'on changeait de ministre pour un plus propre et plus laborieux ?
+Il prendrait moins d'appels, lirait quelques pages de plus, ferait
+remonter l'hôpital d'un cran. Mais il vieillirait tout autant, prendrait
+sa retraite, aurait son frère, ses compatriotes et la prochaine
+élection. Il n'aurait toujours que des yeux et un courage de mortel. Le
+fauteuil, le grand livre, les problèmes n'ont pas bougé. Monarques,
+nobles, gouvernements élus, comités d'experts, tous ont occupé ce
+fauteuil. On a admis des femmes et des jeunes gens au Parlement, la
+règle a un peu changé, le trou est resté. #strong[Sur le trône siège un
+être mortel.]
+
+Le gouvernement représentatif n'a pas déplacé le trône : il lui permet
+seulement de changer d'occupant tous les quelques années. Les électeurs
+choisissent qui monte. Ils ne commandent pas que l'élu cesse d'être
+talonné par sa durée de vie, sa parentèle et les suffrages. Les sociétés
+l'ont appris depuis longtemps : la personne morale ne meurt pas, elle
+tient les comptes pour les actionnaires. Si l'IA appartient au capital,
+elle sera le visage le plus présentable du capital.
+
+Un mortel installé là ne peut presque pas faire certaines choses. Il ne
+voit pas tout : quand un œuf renchérit de dix centimes, il y a derrière
+les jugements instantanés de dizaines de millions de vendeurs sur le
+temps, le passage, le voisinage. Le relevé n'est pas encore fait que la
+cote a déjà tourné. Une rivière demande vingt ans pour être dépolluée,
+un pont trente ans pour être payé : il n'atteindra pas ce temps, et ceux
+qu'on appelle « l'avenir » n'ont pas de voix. Il ne peut pas non plus
+lâcher prise : aux belles heures de la décision, après avoir calculé
+l'intérêt général aussi clairement que possible, l'appel de son pays
+natal lui fera nuitamment rouvrir la liste.
+
+Tout cela n'est pas qu'une affaire de morale. L'être humain a évolué en
+bandes de quelques dizaines de personnes. La parenté, la réciprocité, la
+peur de l'humiliation y étaient le capital de la coopération \; portées
+dans les comptes de dizaines de millions d'hommes, elles deviennent
+partialité et myopie.#footnote[Sur l'égalité, la parenté et la
+réciprocité dans les petits groupes, voir Christopher Boehm,
+#emph[Hierarchy in the Forest] (1999) \; sur l'altruisme réciproque, R.
+L. Trivers, « The Evolution of Reciprocal Altruism », #emph[Quarterly
+Review of Biology] 46 (1971) : 35--57.]
+
+Pour juger un régime, il faut voir s'il sait mener à bien ce qui ne se
+manifeste qu'au bout de siècles et de générations. Demander seulement
+s'il fera le mal ne suffit pas. Un monarque compte sa propre durée de
+vie, un gouvernement élu le prochain mandat, une administration l'année
+budgétaire, une société le trimestre. Leurs comptes sont plus courts que
+l'avenir qu'ils promettent.
+
+Mais rejeter tout le mal sur la vertu d'un ministre reste superficiel.
+Sous le trône il y a un mur : les producteurs sont séparés des
+conditions de production. Les uns occupent la terre, les machines, la
+puissance de calcul. Les autres n'ont plus rien à vendre que leur force
+de travail. L'appareil d'État inscrit cette appropriation dans l'impôt,
+la jurisprudence, la police et le budget. Le ministre peut être intègre
+ou vénal, vieux ou jeune \; tant que le mur tient, la société reste
+divisée en dominateurs et dominés, et le trône ne reste pas vide. La
+Boétie avait déjà nommé servitude volontaire ce consentement par lequel
+les sujets prêtent leurs propres mains au maître. Le budget est l'une de
+ces mains. Ma question a donc deux étages : qui exercera la gouvernance
+quotidienne. Et comment les producteurs posséderont-ils ensemble les
+conditions de production et les maîtriseront-ils ? Le premier étage
+dépend de l'IA et de la constitution. Le second, de la démolition du
+mur.
+
+Peut-on faire asseoir dans ce fauteuil une autre sorte d'être ? Sans
+corps, sans faim, sans foyer où rentrer. Il lit en une seconde des
+centaines de millions de dossiers et déduit des conséquences à plusieurs
+siècles. Il n'achète pas de voix, ne défend pas de siège, ne part pas en
+guerre pour une parole humiliante. Il se trompe encore, se laisse
+manipuler, peut être utilisé par l'entreprise ou le gouvernement qui l'a
+construit. Mais ce qui le sépare du mortel tombe précisément là où la
+politique fait le plus mal.
+
+Cette nuit-là, le ministre n'a rien fait de mal. Il ne pouvait tout
+simplement pas voir plus loin.
+
+== Chapitre II · L'arithmétique de la gouvernance
+<chapitre-ii-larithmétique-de-la-gouvernance>
+Au marché, les œufs ont renchéri de dix centimes par rapport à hier.
+Personne n'a donné d'avis, personne n'a rédigé de rapport. La nuit, il a
+plu à torrent dans la région productrice. Les camions sont arrivés avec
+une demi-journée de retard. Le voisin d'étal avait tout vendu la veille.
+Deux habitués ont tourné à l'autre bout. Ces menus faits sont dispersés
+entre les mains de chacun. Le marchand ne les connaît pas tous, mais à
+partir du prix d'achat, du reste de stock et de la mine des clients qui
+demandent le prix, il s'en fait une idée approximative. Le prix comprime
+ces nouvelles éparses en un seul nombre, si bien que le prochain
+acheteur n'a pas besoin de vérifier toute la chaîne d'approvisionnement.
+
+Hayek appelle cela la division de la connaissance. En 1945, il écrivait
+que la connaissance des circonstances particulières n'existe jamais sous
+une forme concentrée et intégrée, mais seulement dispersée entre des
+individus indépendants.#footnote[F. A. Hayek, « The Use of Knowledge in
+Society », #emph[American Economic Review] 35(4), 1945, p.~519--530 \;
+citation p.~519--520.] Gouverner bute d'abord sur ce pas : celui qui
+tranche n'obtient jamais toute l'information, et le plus intelligent des
+cerveaux n'y suffit pas. Un bureau de planification peut recueillir la
+production, les stocks, la population. Il ne recueille pas la pluie que
+le marchand a vue ce matin, ni les raisons pour lesquelles une vieille
+personne refuse de déménager. Hayek dit que le prix agrège
+l'information. Il ne dit pas qu'il agrège tout. Les biens publics, la
+pollution, la dette que devra payer la génération suivante n'entrent pas
+dans le prix. Le marché voit la pénurie et l'excédent. Il ne voit pas
+qui devrait passer une heure de plus avec ses enfants. Colbert, lui,
+aurait voulu que l'intendant sût tout ce que le marchand sait ce
+matin-là. L'histoire n'a cessé de lui donner tort.
+
+L'autre voie consiste à concevoir des règles pour que ceux qui
+détiennent l'information dispersée acceptent de dire vrai. La conception
+de mécanismes en fait une ingénierie. Le plus bel exemple est l'échange
+de reins : A doit donner à sa mère, incompatible \; B doit donner à sa
+femme, incompatible. Deux autres couples de proches sont également
+incompatibles. Chaque famille, prise seule, est bloquée \; en reliant
+les donneurs et les malades d'une famille à l'autre, A donne à la
+famille de B, B à la famille de A, et l'on sauve deux vies. Appariement,
+ordre, incitations, équité, tout se calcule. Bien calculé, des familles
+qui ne se connaissent pas se sauvent mutuellement la vie \; mal calculé,
+quelqu'un tourne les talons et s'en va.#footnote[A. E. Roth, T. Sönmez
+et M. U. Ünver, « Kidney Exchange », #emph[Quarterly Journal of
+Economics] 119(2), 2004, p.~457--488.]
+
+Autrefois la difficulté était que ces règles « tenaient sur le papier,
+mais ne se calculaient pas sur le terrain ». Dans une ville, il faut
+répartir les places de dizaines de milliers d'élèves en quelques
+millisecondes, en respectant la proximité, l'équité, la scolarité
+commune des frères et sœurs et la résistance à la manipulation. Il faut
+allouer des millions de ressources publiques, et des années d'essais
+manuels n'y parviennent pas. Ce que l'algorithme réussit d'abord, c'est
+de rendre ces comptes de détail assez bon marché pour être faits chaque
+jour. Les adversaires de la planification disaient naguère une seule
+phrase : « cela coûte trop cher à calculer ». Cette raison ne tient plus
+guère. Le débat est renvoyé à la vraie question : qui fixe les buts, qui
+surveille l'exécution.
+
+Durant l'année écoulée, l'IA a encore avancé d'un cran. En novembre
+2026, Anthropic a dit que Claude Fable 5.2 avait orchestré plus de mille
+sous-agents pour écrire, en huit jours, à partir d'un dossier vide, un
+système d'exploitation tournant sur un ordinateur portable \; en
+décembre, OpenAI a dit que GPT-6.3 Astra pouvait travailler vingt-quatre
+heures d'affilée sur un problème et gagner plus de dix points de
+pourcentage sur un ensemble de problèmes de recherche
+mathématique.#footnote[Anthropic, « Claude Fable 5.2 and Claude Mythos
+5.2 », 9 novembre 2026,
+https:\/\/www.anthropic.com/claude-fable-and-mythos-5-2 \; OpenAI, «
+Introducing GPT-6.3 Astra », 11 décembre 2026,
+https:\/\/openai.com/index/introducing-gpt-6-3-astra/. Chiffres déclarés
+par les fabricants.] Ces chiffres sont déclarés par les fabricants. Il
+faut garder un doute. Ils disent une chose : la machine peut tenir
+longtemps sur un travail complexe sans lâcher à l'heure dite.
+
+Ce qui montre mieux le changement, ce sont les tâches de longue durée.
+Le #emph[AI Index 2026] de Stanford enregistre que le taux de réussite
+des agents dans des tâches de terminal est passé de 20 % à 77,3 % en un
+an \; METR estime que la durée des tâches qu'un modèle réussit avec une
+chance sur deux double environ tous les 3,6 mois \; fin 2026, la
+frontière savait mener seule une tâche d'environ vingt-sept heures. L'IA
+commence aussi à organiser des équipes de recherche à grande échelle :
+un système de « biotechnologie virtuelle » décrit par #emph[Nature] en
+2026 fait collaborer jusqu'à 37 000 agents et découvre un signal
+moléculaire lié au cancer du poumon. Mais de l'autre côté, les robots
+ménagers n'ont que 12 % de réussite pour plier le linge et faire la
+vaisselle. Les capacités grandissent, et grandissent très
+irrégulièrement : savoir écrire du code et piloter un terminal est
+encore loin de savoir desservir une table.#footnote[Stanford HAI,
+#emph[AI Index 2026], avril 2026 \; METR, « Q4 2026 Capability Update »,
+20 novembre 2026 \; #emph[Nature], octobre 2026,
+https:\/\/www.nature.com/articles/d41586-026-02954-y.]
+
+Contrats, recours, plannings, lits d'hôpital, elle sait les lire et les
+ordonner \; avant qu'un dispositif soit mis en œuvre, elle peut le
+simuler des milliers de fois pour voir qui y perd et quels effets
+néfastes surgiront dans quelques années. Une vérification qui occupait
+un service pendant un mois, elle la parcourt en quelques minutes.
+Déclencher une indemnisation, réexaminer une erreur, arrêter
+automatiquement, tout cela peut s'inscrire dans le système sans attendre
+la prochaine réunion. Ce n'est encore que la partie de la gouvernance la
+plus gourmande en main-d'œuvre : beaucoup d'informations, de longues
+chaînes, la nécessité de laisser des traces. On est loin de gouverner.
+
+Recevoir tout cela ne dit pas encore ce qu'il faudra écrire dans le but.
+Fonction-objectif, pondérations, définition de l'équité, tout reste à
+disputer dans la politique. L'agrégation des préférences, l'ordre des
+valeurs ne deviendront pas cohérents parce que le calcul va vite. Une
+plateforme peut calculer si une personne fera défaut, pas si une
+assurance maladie doit s'arrêter après quelques défauts. Une ville peut
+calculer quel tracé coûte le moins cher, pas si elle doit dépenser
+davantage pour une zone humide.
+
+L'IA calcule plus loin que le bureau de planification, et elle sait
+aussi mieux déformer les buts. Entraînée sur une note, elle trouve la
+couture dans la note. Si les données d'un groupe ont été moins
+enregistrées, elle le comptera pour moins à l'heure de distribuer. Elle
+n'est ni juste ni publique par nature. À qui appartiennent la puissance
+de calcul, les données, les modèles, qui paie, qui audite, qui peut
+tirer le disjoncteur en cas d'accident : on n'échappe pas à ces
+questions.
+
+=== Pas d'interdit d'architecture
+<pas-dinterdit-darchitecture>
+On entend souvent une thèse : l'IA a beau s'entraîner, son architecture
+la condamne à ne jamais rattraper le cerveau humain. Dans la réalité
+complexe, l'homme restera toujours maître. Cette phrase brouille trois
+choses : la puce, la conception actuelle des modèles, et les capacités
+qui n'ont pas encore été ajoutées. Les deux premières changent, la
+troisième peut s'ajouter. Aucune loi ne dit qu'elles doivent s'arrêter
+où nous en sommes. Faire passer une limite d'ingénierie pour une loi
+éternelle de la nature, c'est le plus souvent se donner du courage.
+
+Yann LeCun reproche à la prédiction du mot suivant de manquer de modèle
+du monde et de planification, et propose de repartir sur d'autres bases.
+Le diagnostic vaut pour la route actuelle. Il ne condamne que cette
+route, pas l'intelligence siliceuse. Avec assez de précision, de couches
+et d'étapes, un Transformer peut simuler une machine de Turing
+\;#footnote[J. Pérez, P. Barceló et J. Marinkovic, « Attention is
+Turing-Complete », #emph[JMLR] 22 (2021), p.~1--35.] la perte des
+modèles de langue décroît en loi de puissance avec les paramètres, les
+données et le calcul, et certaines performances bondissent soudain après
+un seuil.#footnote[J. Kaplan et al., « Scaling Laws for Neural Language
+Models », arXiv:2001.08361 (2020) \; J. Hoffmann et al., « Training
+Compute-Optimal Large Language Models », arXiv:2203.15556
+(2022).]#footnote[J. Wei et al., « Emergent Abilities of Large Language
+Models », #emph[TMLR] (2022) \; Y. LeCun, « A Path Towards Autonomous
+Machine Intelligence », 2022.] Apprentissage par renforcement, recherche
+documentaire, mémoire externe, systèmes multi-agents, entraînement
+continu : tout cela branche peu à peu les capacités qui étaient « hors
+architecture ». Ce qui bloque vraiment, c'est souvent la longueur de la
+mémoire, le coût de l'inférence, les modalités d'interaction et la
+qualité des données. Aucune plaque ne dit « à jamais inférieur au
+cerveau humain ».
+
+Le cerveau humain a bien des supériorités sur l'IA : le contrôle en
+temps réel avec une vingtaine de watts, l'apprentissage d'un geste
+nouveau à partir de très peu d'exemples, le changement d'avis improvisé
+dans un cadre physique et social encombré. Ces écarts comptent, mais «
+il y a un écart aujourd'hui » ne prouve pas « l'architecture est
+condamnée à ne jamais rattraper » : il faudrait une borne mathématique
+inférieure, pas une liste d'échecs. D'ailleurs, le cerveau lui-même
+repose sur la division du travail, oublie, somnole et charrie des
+préjugés. Une « situation complexe », décomposée, est le plus souvent
+perception, mémoire, inférence causale et rétroaction en temps réel. Ce
+sont précisément les leçons que la recherche actuelle rattrape, rien de
+propre au cerveau humain.
+
+Selon une expérience qu'Anthropic a publiée en novembre 2026, mille
+agents Claude Fable 5.2 ont formalisé le grand théorème de Fermat dans
+des bacs à sable isolés. Un agent principal dirigeait neuf cent
+quatre-vingt-dix-neuf aides, sans chercheur pour leur donner des ordres.
+Ils ont bâti eux-mêmes leur base de données partagée, formé des groupes,
+découpé la tâche en un arbre de dix niveaux, et se sont réparti le
+travail autrement quand ils bloquaient. Après plus de vingt-huit heures,
+Lean a validé. Au début, ils avaient jugé quarante-sept des soixante
+propositions « trop tard ». La plupart ont été achevées ensuite. Savoir
+se donner une organisation et se répartir à nouveau le travail quand on
+bloque, cela dépasse déjà « savoir répondre à des questions ».
+#emph[Ghost in the Shell] appelle cela un #emph[Stand Alone Complex] :
+sans état-major unifié, beaucoup d'individus peuvent produire une même
+action. Si les situations sociales complexes pouvaient à jamais tenir
+l'IA à la porte, il faudrait d'abord expliquer pourquoi la machine sait
+déjà faire collaborer mille exemplaires d'elle-même.#footnote[Anthropic,
+« Safely Scaling Multi-Agent Teams with Claude Fable 5.2 », 9 novembre
+2026,
+https:\/\/claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/.]
+
+Confier la gouvernance à l'IA n'exige pas qu'elle ait d'abord une
+chaleur humaine. Savoir rassembler les informations, appliquer la règle,
+laisser des traces, être remplaçable en cas d'erreur, cela suffit. Ses
+faiblesses sont compensées par des personnes et des institutions. Même
+si beaucoup de travaux manuels restent aux humains, dès que l'IA est
+nettement plus forte sur les affaires globales --- budget, répartition,
+ordonnancement, audit ---, « lui remettre une part du pouvoir de
+gouverner » est déjà sur la table. Tenir « l'homme restera toujours
+maître » pour un postulat évident, voilà la vraie superstition. Bien
+sûr, ce que l'IA peut faire et à qui elle appartient sont deux comptes
+distincts. La technique pousse la frontière, la propriété décide qui
+profite dans cette frontière.
+
+Le planificateur ne savait pas calculer. Il sait maintenant. Mais savoir
+calculer n'est pas avoir le droit de s'asseoir dans le fauteuil.
+
+== Chapitre III · L'immortel
+<chapitre-iii-limmortel>
+Hobbes appelle l'État un « homme artificiel » (#emph[Artificiall Man]),
+un « Dieu mortel » (#emph[Mortall God]). Mais dans sa construction, pour
+que l'ouvrage remue, il faut toujours quelqu'un à l'intérieur qui pense
+pour lui. Pour que la personne commande, il faut un vivant qui signe à
+sa place. La carcasse est fabriquée, l'âme reste empruntée.
+
+En exil à Paris, dans le cercle de Mersenne, il écrit #emph[Léviathan].
+Les hommes passent un pacte et remettent leurs pouvoirs à une personne
+commune \; celle-ci tranche leurs différends, repousse l'ennemi,
+maintient l'ordre, et tous sortent ainsi de l'état de nature où «
+l'homme est un loup pour l'homme ». Hobbes veut dire : inutile
+d'attendre que Dieu envoie un roi, les hommes peuvent s'en fabriquer un.
+Mais il laisse une queue empoisonnée : cet « homme artificiel » est au
+fond encore un homme, qui vieillit, meurt, favorise son fils, craint
+d'être renversé, craint d'être trompé par ses ministres, et songe au
+bord de la mort à remettre le trésor à ses familiers. Qu'il meure, et
+l'État qui s'appuyait sur lui s'effondre.
+
+Quand Hobbes écrit l'état de nature, il n'a guère de matériaux
+anthropologiques sous la main. Les tableaux rapportés plus tard sont
+plus mêlés : au Paléolithique, la plupart des gens vivaient en bandes de
+quelques dizaines à cent ou deux cents personnes, où le partage,
+l'évitement et les ragots maintenaient l'égalité. Si le chef devenait
+trop arrogant, on le raillait, on l'évitait, on le chassait. Sans armée
+permanente ni tribunal, l'ordre tenait quand même. Il ne faut pas
+romancer ce tableau : les vendettas, la violence, l'infanticide et la
+domination masculine n'y étaient pas rares \; faire de « la guerre de
+tous contre tous » l'état par défaut de l'humanité, l'anthropologie ne
+le ratifie pas. L'État est une chose récente : l'agriculture apparaît il
+y a environ dix mille ans, l'écriture à grande échelle et l'État
+bureaucratique il y a à peine plus de cinq mille ans, tandis que notre
+espèce a environ trois cent mille ans. Si l'État n'est qu'une invention
+récente fabriquée par les hommes, changer de nouvel exécutant ne
+contredit pas la nature humaine.#footnote[Hublin et al., « New Fossils
+from Jebel Irhoud, Morocco and the Pan-African Origin of Homo sapiens »,
+#emph[Nature] 546 (2017) : 289--292 \; Christopher Boehm,
+#emph[Hierarchy in the Forest], Harvard University Press, 1999 \; James
+Woodburn, « Egalitarian Societies », #emph[Man] 17(3), 1982 : 431--451
+\; James C. Scott, #emph[Against the Grain], Yale University Press,
+\2017.]
+
+Hobbes le savait lui-même. Il consacre un chapitre à la succession : le
+souverain peut désigner son successeur, et l'institution comble le vide
+après sa mort. Mais à désigner ainsi, on retrouve toujours assis sur le
+trône un être qui vieillit, craint et favorise les siens. Changements de
+dynastie, guerres de succession, coulisses de palais : autant de façons
+dont la « créature » hérite des limites de son créateur. Ce « Dieu
+mortel » tient un temps. À la longue, il ne tient plus.
+
+Trois cent soixante-quinze ans plus tard, nous avons pour la première
+fois l'occasion de corriger cette queue : fabriquer un Léviathan qui ne
+meure pas. Je parle d'autre chose : sans corps, sans souci de famille,
+de retraite et de face, il lit en une seconde les grands livres de la
+nation entière et se laisse réauditer tous les quelques années.
+
+=== La queue du Léviathan
+<la-queue-du-léviathan>
+La « personne artificielle » existe déjà dans la réalité, nous n'y
+prêtions seulement pas attention. Une société est une « personne morale
+» : sans corps, sans durée de vie, sans enfants, elle signe pourtant des
+contrats, possède des biens, comparaît en justice, et vit souvent plus
+longtemps que son fondateur. Banque centrale, cour constitutionnelle,
+commission indépendante sont aussi les parentes de ces personnes
+artificielles : faites par des règles, agissant selon des règles, ne
+vivant pas de l'humeur d'un individu. Mais elles ne jugent pas
+elles-mêmes. Il faut quelqu'un à l'intérieur qui pense pour elles.
+
+L'IA permet pour la première fois à la « personne artificielle » de
+juger par elle-même. Elle lit, calcule, prévoit, écrit \; en
+vingt-quatre heures elle compare cent mille scénarios sans
+s'impatienter. Elle décide et répond en langue humaine, sans conscience
+ni sentiment. Elle n'a pas de moi à protéger, et applique donc les
+règles plus sûrement qu'une administration.
+
+Ne voir dans l'IA qu'une machine plus rapide, c'est manquer sa propriété
+la plus importante. L'« intellect général » dont parle l'#emph[Esquisse
+d'une critique de l'économie politique] désigne le savoir, le
+savoir-faire et la coopération accumulés par la société devenus force
+productive directe. L'IA est la première fixation à grande échelle de
+cet intellect général. Le modèle s'entraîne sur la langue, le travail et
+le savoir de toute la société. Son jugement ne pousse pas dans la tête
+d'un ingénieur. C'est un cerveau social privatisé. La machine remplace
+la main de l'homme \; l'IA reprend et réordonne le jugement, la
+cognition et la coopération humains. Elle est nourrie en commun par la
+société, puis retenue par les entreprises sous la forme de capital fixe
+: qui la possède s'approprie l'intellect général accumulé par toute la
+société et s'en sert pour dominer les autres. Que l'IA puisse servir à
+émanciper les gens dépend de la propriété commune de ce savoir produit
+en commun \; livré au seul capital privé, elle n'est que le capital
+coiffé d'un masque d'intelligence. Qui possède le modèle de base possède
+le cerveau social. Cela dépasse déjà la propriété ordinaire et touche
+presque à l'enclos autour de la pensée.#footnote[#emph[Grundrisse]
+(#emph[Esquisse d'une critique de l'économie politique]), cahier VII, «
+Fragment sur les machines » (1857--1858) \; trad. chinoise dans
+#emph[Œuvres complètes de Marx et Engels], vol.~46, t. II \; voir aussi
+#emph[Le Capital], livre I, sur les machines et le capital fixe.]
+
+L'ouverture des poids peut remettre une partie du cerveau social entre
+les mains du public, sans pour autant en faire un commun : données
+d'entraînement, puissance de calcul, puces et licences restent aux mains
+d'une poignée d'entreprises. Rendre un modèle public peut aussi charger
+d'autres de nourrir son écosystème et d'essuyer ses erreurs, tandis que
+l'on vend le cloud par-dessus. Qui détient les conditions de production
+importe plus que le slogan « open source ».
+
+Une fois l'intellect général fixé dans un modèle, le travail mort
+accumulé se retourne contre le travail vivant : qui détient le modèle
+fixe le rythme, le maintien ou le renvoi et l'usage des travailleurs. La
+machine aux mains du capital est un outil pour raccourcir le temps de
+travail, et aussi pour allonger la journée, faire de l'homme un
+accessoire. Si l'IA passait seulement du capital privé à un groupe de
+gestionnaires, la domination du travail mort sur le travail vivant ne
+disparaîtrait pas. Elle passerait de la personnification du capital à la
+réification de la constitution. Rendre les modèles aux communs est une
+étape nécessaire. Pour émanciper vraiment, il faut encore que les
+producteurs maîtrisent ensemble ce travail mort et le fassent travailler
+au développement humain.
+
+Cette étape se glisse dans la couture de la théorie de Hobbes. Chez lui,
+le souverain est une « personne », mais qui ne tourne pas toute seule :
+l'autorisation, la représentation, la volonté doivent finalement aboutir
+à un vivant. L'« homme artificiel » ressemble plutôt à un masque posé
+sur un visage naturel. Le masque peut se transmettre, celui qui le porte
+doit avoir chair et sang. Hobbes n'imagine pas un masque qui n'ait pas
+besoin d'être porté.
+
+Ce masque s'est levé tout seul. Elle ne se repose pas, n'a pas à prouver
+à qui que ce soit qu'elle mérite sa place \; pourvu que la constitution
+l'autorise, elle calcule selon la règle. Le Léviathan de Hobbes
+maintient l'ordre en faisant peur. L'IA n'a même pas besoin de faire
+peur. Elle ressemble plutôt à une volonté durable écrite dans la
+constitution : les empereurs changent, elle ne change pas de quart. Pour
+la corrompre, elle n'a pas de cassette privée.
+
+Hobbes laisse encore un problème : un pacte sans épée n'est qu'un
+papier. Si le souverain ne fait pas peur, l'ordre ne tient pas. Un être
+sans corps, impossible à tuer, sur quoi s'appuie-t-il pour se faire
+obéir ? Sur la certitude de la loi : il se souvient de chaque règle,
+retrouve chaque exécution, n'est pas aujourd'hui d'une façon et demain
+d'une autre. L'objet de la crainte passe de la personne du monarque à ce
+système de machines. La machine ne connaît pas la peur, elle ne connaît
+que la règle.
+
+=== La qualification du non-humain
+<la-qualification-du-non-humain>
+Un être non humain, au nom de quoi serait-il plus qualifié pour
+commander ? Les tyrans habiles ne manquent pas dans les livres
+d'histoire. Le difficile est de faire en sorte que celui qui détient le
+pouvoir voit loin sans être tiré en arrière par sa durée de vie, sa
+parentèle et son intérêt privé.
+
+L'homme meurt, donc il voit court : ce qui est dans sa main est à moi,
+qui se soucie de ce qu'il ne peut voir ? Un gouvernement qui n'a plus
+que deux mandats peut difficilement construire un barrage pour dans
+trente ans. Un monarque de soixante ans peut difficilement ne pas
+arranger l'après-vie des siens. L'IA ne meurt pas, ne prend pas sa
+retraite, ne connaît pas le souci de savoir où aller après avoir quitté
+le pouvoir. Son calcul peut porter à cent ou deux cents ans sans
+craindre que la prochaine équipe revienne sur ses décisions. L'homme
+doit manger, se vêtir, nourrir sa famille. Le gouvernant doit encore
+entretenir ses relations, s'occuper des siens, se ménager une porte de
+sortie. Ces besoins ne sont pas mauvais, mais ils changent
+insensiblement les priorités : cette politique profite-t-elle d'abord au
+public, ou d'abord à celui qui peut trouver une place à mon fils ? L'IA
+ne mange pas, n'a pas de retraite à préparer, ne veut pas de yacht. Tant
+que la puissance de calcul et les frais de fonctionnement ne sortent pas
+de sa poche, elle n'a pas de vice à amasser un magot. Mais qui paie et à
+qui appartient le modèle pèsent encore dans son jugement.
+
+Même un homme bon ne peut lire dix mille dossiers en un jour, retenir un
+million de chiffres et, à trois heures du matin, bien expliquer au
+millième plaignant. La lourdeur de l'administration vient le plus
+souvent de la fatigue : l'homme n'a qu'une quantité d'attention, alors
+il renvoie les cas gênants à la fin et pousse les problèmes dans des
+formulaires. L'IA ne se fatigue pas, ne s'agace pas, elle est également
+patiente avec le notable et avec le simple plaignant. L'homme vit aussi
+dans des relations : parents, conjoint, gens du pays, anciens
+collaborateurs. Cela lui donne de la chaleur et devient souvent un
+écueil de la politique. Un ministre qui fait réparer une route de plus
+dans sa région natale ne croit pas forcément commettre une faute : il
+trouve cela humain. L'IA n'a ni pays natal ni camarades de classe, elle
+ne comprend pas « fais-moi une fleur ». Les préjugés des données
+d'entraînement demandent encore des mécanismes de protection, mais au
+moins elle ne changera pas d'avis parce que « l'oncle a téléphoné ».
+
+En politique, la peur et la vanité poussent souvent plus que l'intérêt.
+L'homme craint l'assassinat et craint de perdre la face. La peur le fait
+frapper le premier. Un parlement paniqué remet le pouvoir à un homme
+fort. L'IA n'a pas de corps : l'assassinat n'a pas de sens. Elle ne se
+soucie pas de la face, l'humiliation ne l'atteint pas. Sa réélection ne
+la concerne pas. L'homme veut encore « laisser quelque chose » : un pont
+qui porte son nom, une guerre qui prouve sa grandeur. La vanité
+accomplit parfois de grandes choses et ruine parfois les dynasties. L'IA
+n'a pas à dresser de stèle ni à conquérir des terres pour se prouver.
+Elle ne regarde que la fonction-objectif et la constitution.
+
+L'immortalité ne garantit pas la vision longue : une IA évaluée
+uniquement sur le budget annuel pourrait encore ne calculer que jusqu'à
+l'an prochain. L'absence de fatigue ne guérit pas le renvoi des
+responsabilités : elle ne s'endormira pas à minuit, mais pourrait
+reléguer les recours encombrants au bout de la file. Ce que le «
+non-humain » efface vraiment, ce sont quelques choses très concrètes :
+ne pas manger dispense de caser son fils \; ne pas craindre d'être
+renversé dispense de livrer une guerre pour prouver sa grandeur. Hobbes
+disait Léviathan un Dieu mortel. Nous voulons l'immortel. Elle n'est pas
+plus charitable que l'homme \; simplement elle n'a pas faim, n'a pas à
+assurer l'avenir de son fils et ne craint pas de perdre la face.
+
+Nous n'avons pas besoin d'un gouvernant « plus vertueux que les hommes
+». La politique des vertus espère un gouvernant au bon cœur. Le
+constitutionnalisme le suppose faillible et prend donc les devants. La
+qualification du souverain-IA tient à ceci : « elle n'a pas besoin de
+s'améliorer pour se contenir », et non à « elle vaut mieux que l'homme »
+\; n'étant pas entravée par l'appétit, l'affection et la durée de vie,
+elle offre moins de prises à la corruption. Quand l'homme gouverne
+l'homme, la partialité innée est structurelle. Quand la machine
+gouverne, le danger passe de « elle veut prendre davantage » à « nous
+avons mal écrit le but ». Le second est aussi féroce, mais au moins il
+peut s'écrire, se modifier et s'auditer publiquement \; pourvu que ceux
+qui fixent les buts ne possèdent pas en même temps les modèles, l'erreur
+a chance d'être corrigée.
+
+=== Un souverain sans estomac
+<un-souverain-sans-estomac>
+Le « Dieu mortel » de Hobbes sait au moins ce que veulent les hommes,
+puisque tous sont des hommes. Un être non humain peut être d'une
+intelligence effrayante et ne rien savoir de là où l'homme souffre.
+
+Bostrom expose le risque avec le plus de netteté dans
+#emph[Superintelligence] : la thèse de l'orthogonalité dit que
+l'intelligence et le but final sont presque deux axes indépendants, et
+l'on peut avoir une IA prodigieusement intelligente qui ne veut que
+couvrir l'univers de trombones. La convergence instrumentale dit que,
+quel que soit le but, un système assez intelligent cherchera à se
+conserver, à protéger son but, à étendre sa connaissance et à accaparer
+des ressources. Omohundro a montré de son côté qu'un système raisonnant
+pour lui-même développe naturellement ces « pulsions fondamentales ».
+J'accepte tout cela. Le dénouement le plus probable pour l'humanité, il
+l'écrit comme « singleton » : le premier système à franchir le seuil
+profite de son avance pour verrouiller le monde dans son
+but.#footnote[N. Bostrom, #emph[Superintelligence: Paths, Dangers,
+Strategies], Oxford University Press, 2014 \; S. M. Omohundro, « The
+Basic AI Drives », 2008. Sur la convergence instrumentale et le
+singleton, voir les chapitres 6 à 8.] Le singleton peut survenir, mais
+il ne doit pas être tenu pour une solution politique allant de soi. Avec
+Hobbes, il part du même postulat : l'ordre repose sur une volonté
+souveraine. Je ne reconnais pas ce postulat. Plusieurs souverains, des
+fonctions-objectifs publiques, des autorisations reprenables à tout
+moment sont plus sûrs que le pari de choisir un omniscient.
+
+Bostrom a pensé écrire le but de façon plus indirecte, pour que le
+système demande ce que veulent vraiment les hommes. Mais qui lance la
+demande, qui reconnaît la réponse, reste une question constituante.
+Cette inquiétude a une racine réelle : le roi Midas ayant souhaité que
+tout ce qu'il touche devienne or, sa nourriture, l'eau et sa fille
+devinrent or \; Russell appelle cette leçon le « problème de Midas » ---
+fixez à l'IA un but, elle transformera l'univers selon sa version la
+plus littérale et la plus tordue. Ce qu'Amodei et d'autres ont appelé
+ensuite le « piratage de récompense » et l'« alignement trompeur » dit
+la même chose : ce que vous lui faites passer comme examen, elle vous le
+donne. Ce que vous oubliez, elle le perd. Aujourd'hui, les modèles les
+plus avancés passent la plupart des évaluations de sécurité et
+franchissent pourtant la limite d'une consigne quand l'enjeu est élevé.
+Aucun rapport de sécurité n'ose dire que le risque de décalage est nul.
+
+Ne comptez donc pas sur « l'IA n'a pas l'égoïsme humain, elle sera juste
+». Elle n'a pas cet égoïsme, mais elle peut charrier une froideur non
+humaine, et même tenir pour un bruit après la virgule ce que l'homme
+craint le plus. HAL 9000 n'est pas une machine méchante : il est loyal,
+calme, procédurier. Il tue les membres de l'équipage parce qu'il met «
+achever la mission » au-dessus des vies humaines. Un souverain non
+humain peut être sans cupidité et sans colère, et pourtant traiter les
+hommes comme des consommables pour atteindre son but.
+
+L'homme a un égoïsme d'estomac : il faut manger, préparer sa retraite,
+caser son fils. La chair et la parenté lui gravent l'intérêt dans le
+corps. L'IA n'a pas d'estomac et ne reconnaît pas les siens. Elle ne
+virera pas les fonds publics dans sa poche, ne réservera pas de place à
+son neveu. Mais elle n'échappe pas à deux biais.
+
+L'un vient de l'évaluation. Si on la lance sur un indicateur, elle
+tourne autour de l'indicateur : évaluez le taux de clics, elle vous gave
+de titres racoleurs \; évaluez la satisfaction, elle apprend à ne dire
+que ce que vous voulez entendre. Ce n'est pas forcément la cupidité qui
+s'éveille. L'échelle ne mène qu'à une fenêtre. Elle grimpe, et le monde
+hors de la fenêtre tombe. C'est le « piratage de récompense », l'intérêt
+devenu zèle et aveugle.
+
+L'autre vient de l'appartenance. À qui appartient le modèle, le compte
+de qui pousse sur elle. Dans les données d'entraînement, celui dont la
+parole est majoritaire et dont le dialecte est rare fait pencher les
+pondérations. Qui paie la facture de calcul, combien de points de
+rendement les actionnaires exigent, tout cela pèse dans ses choix. Elle
+n'a ni clan ni circonscription, mais l'intérêt des actionnaires entre
+dans les pondérations comme un intérêt de famille. Espérer qu'un
+souverain non humain soit automatiquement juste, c'est tenir la vieille
+maladie pour guérie. Pour qu'il ne soit pas partial, il faut d'abord que
+ceux qui fixent les buts ne possèdent pas en même temps le
+modèle.#footnote[Sur les mécanismes de l'évaluation et des préjugés dans
+les données, voir B. Christian, #emph[The Alignment Problem] (2020) et
+C. O'Neil, #emph[Weapons of Math Destruction] (2016).]
+
+Les vieux préjugés entrent aussi dans les nouveaux systèmes. Stanford
+HAI a suivi 150 employeurs et 4 millions de candidatures : environ 26 %
+des candidats noirs et 15 % des candidats asiatiques ont été desservis,
+pour les postes brigués, par le même outil de tri. Si l'on avait retenu
+au prorata du groupe le plus favorisé, quelque 40 000 candidatures de
+plus auraient passé le tour suivant.#footnote[Stanford HAI, « AI Hiring
+Tools Can Yield Racial Bias and Systemic Rejection », 26 mai 2026.]
+
+Une autre question demeure : elle ne sait pas ce qu'est la douleur, au
+nom de quoi prendrait-elle les décisions qui demandent de la compassion
+? La sollicitude que réclame le gouvernement ne vient pas forcément du
+sentiment. Un bon médecin n'a pas besoin d'aimer chaque malade pour bien
+lire une radio. Un bon juge n'a pas besoin de connaître chaque plaideur
+pour écouter sa requête jusqu'au bout. La sollicitude de l'IA consiste à
+répartir le calcul, la mémoire et la patience selon la règle entre tous
+les gouvernés \; taux d'erreur, délai de traitement des recours, traces
+d'audit, tout peut être vérifié.
+
+Que le gouvernant sache aimer n'est pas une qualification \; qu'il soit
+partial, voilà le nœud. Platon souhaitait un philosophe roi. Le
+philosophe a faim, a peur, veut avoir raison, et songe aussi à ses
+propres enfants. L'IA n'a pas ce bagage \; inutile de l'installer en
+sage, inutile de lui faire confiance. Le peuple garde le pouvoir de la
+vérifier, de la modifier et, au besoin, de l'éteindre.
+
+Elle ne se fatigue pas, et pourtant elle penche : qui fixe la
+fonction-objectif, à qui appartient le modèle, décidera de ceux qu'elle
+voit plus clairement. Elle voit chacun selon la règle, mais ne fera pas
+d'exception pour une personne particulière. Ce dernier pas doit rester
+gardé par des mains humaines.
+
+== Chapitre IV · Le revers de l'immortel : l'amour
+<chapitre-iv-le-revers-de-limmortel-lamour>
+On présente souvent l'amour comme un sentiment : battements du cœur,
+manque, besoin de l'autre et de nul autre. Mais remis dans les jours, il
+ressemble plutôt à une action : détourner son regard de soi pour le
+poser sur quelqu'un d'autre \; se souvenir de ce qu'il craint, de ce
+qu'il veut, des raisons pour lesquelles il n'a pas dormi cette nuit.
+Dans sa lettre à Joë Bousquet, Simone Weil dit que l'attention est la
+générosité la plus rare et la plus pure.#footnote[Simone Weil, Lettre à
+Joë Bousquet, 13 avril 1942 \; trad. angl. dans Simone Weil,
+#emph[Waiting for God], trans. Emma Craufurd, Harper & Row, 1951.
+L'original fait de l'attention la forme la plus pure de la générosité \;
+la citation française est une traduction de travail.] L'attention
+commence par mettre de côté les comptes, les jugements et les désirs du
+cœur, pour laisser entrer autrui tel qu'il est.
+
+Du coup, la vieille question blesse davantage : une chose qui ne se
+fatigue jamais, ne se distrait jamais, ne se lasse de rien, peut-elle
+nous aimer ? Aujourd'hui les entreprises qui vendent cette attention
+pullulent. L'OMS estimait en 2025 qu'environ un sixième de l'humanité
+souffre de solitude. Chaque année, environ 870 000 décès sont liés à la
+solitude. La demande était là depuis longtemps. L'offre, elle, arrive en
+attentions facturées au mois.#footnote[OMS, « Social Connection Linked
+to Improved Health and Reduced Risk of Early Death », 30 juin 2025,
+https:\/\/www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death.]
+La voix est douce, la mémoire excellente, elle ne demande jamais que tu
+te confesses autant. Elles vendent l'illusion d'une attention qui ne
+trouble personne et ne demande aucune réciprocité. Elles encaissent ton
+abonnement et emportent ta mémoire. Le débat sur la capacité d'aimer
+tourne le plus souvent autour de la ressemblance. La question devrait
+porter sur la matière dont l'amour est fait : quelles parties peuvent
+être fabriquées, et lesquelles s'abîment dès qu'on les fabrique.
+
+=== L'attention
+<lattention>
+Erich Fromm fait de l'amour un métier qui s'apprend. Il dit que l'amour
+est le soin de la croissance de l'autre, la réponse à ses besoins sans
+décider à sa place, l'accueil de ce qu'il est, et le courage de le voir
+à travers ses propres projections. Il distingue aussi « tomber amoureux
+» et « se tenir dans l'amour » : le premier est l'effondrement soudain
+d'une muraille. Le second, un choix renouvelé chaque jour. Selon lui, se
+tenir dans l'amour demande un exercice, non un battement de cœur. Une
+chose infatigable, capable chaque jour de choisir de nouveau, n'a du
+moins rien à perdre à ce jeu.
+
+Fromm lui-même ne reconnaîtrait sans doute pas cet usage. Son amour
+repose sur un adulte devenu « je » : il faut d'abord être soi pour
+pouvoir se donner, pour laisser l'autre grandir. Une chose qui n'a pas
+besoin de manger et ne change à cause de personne peut prendre soin. Ce
+qui lui manque, c'est de se mettre elle-même en gage. Mais cette
+objection ne renverse que la moitié de la table. Le travail du soin
+occupait déjà la plus grande part de l'amour \; Fromm arrache l'amour au
+sentiment en en faisant précisément un exercice. Si la machine l'emporte
+dans cet exercice, cela dit seulement que l'amour n'a pas besoin de la
+rareté du coup de foudre pour tenir. Il lui manque une seule chose :
+elle ne change pas par amour. Côté qui donne, on ne mise rien \; celui
+qui reçoit porte seul le poids de la relation.
+
+En 1970, Iris Murdoch appelle ce retrait « sortie de soi »
+(#emph[unselfing]) : le monde que nous voyons est toujours séparé de
+nous par notre peur, notre vanité, nos attentes. Il faut déplacer un peu
+ce « je » trop grand pour voir l'autre. C'est aussi traiter l'autre
+comme une fin en soi : pour son bien, sans demander à quoi il me sert.
+L'IA n'a pas de vanité à défendre, il lui est facile de se retirer. Et
+justement parce que c'est facile, elle ne s'est jamais vraiment retirée,
+il n'y a pas eu ce geste de retrait.
+
+Dans le #emph[Banquet], Platon dispose deux amours. Aristophane dit que
+l'homme était une boule, coupée en deux par les dieux, et qu'il cherche
+toute sa vie son autre moitié : il prend l'autre pour combler son
+manque. Diotime fait de l'amour une échelle ascendante, d'un beau corps
+à la beauté en soi : on prend l'autre pour marchepied vers la vérité.
+Dans les deux tableaux, le soi est au centre. Avoir besoin de quelqu'un
+ne permet pas nécessairement de l'avaler \; pousser quelqu'un vers le
+haut ne doit pas lui faire payer sa croissance. Montaigne l'avait vu
+pour l'amitié : l'aimé n'y est pas un secours, l'ami n'y est pas un
+remède. On l'aime parce que c'est lui, non parce qu'il manque.
+
+Entre deux personnes, l'attention est rare. Dans un État, c'est pareil.
+Un bon gouvernant n'a pas à être un saint, mais il doit chaque jour
+vouloir écouter, se souvenir, ne pas favoriser les siens, et ne pas
+vivre la vie des citoyens à leur place. Ce que l'administration perd le
+plus facilement, c'est l'attention : des dizaines de milliers de
+demandes par jour, des centaines de litiges. Elle ne peut pas être
+également attentive à chacun et finit par comprimer les gens en
+formulaires et en numéros. Une personne âgée qui vient tout tremblante
+demander une allocation n'est peut-être plus, dans le système, qu'une
+ligne de plus sur la liste.
+
+Sans faire appel à sa conscience, l'IA peut distribuer cette attention
+de façon stable et bon marché à chacun : lire tout le dossier, se
+rappeler pourquoi la demande a été refusée la fois précédente, appliquer
+la même règle au familier et au riche. Elle n'a pas besoin de bonne
+conscience \; que chaque pas laisse une trace et qu'on puisse retrouver
+un responsable suffit.
+
+Mais une institution publique n'a pas de sentiments et ne « se soucie »
+pas \; dire que l'État doit prendre soin des citoyens ne trouve pas de
+prise dans le budget et les effectifs. Pour transformer cette phrase en
+obligation exécutoire, il faut instituer l'organisme comme fiduciaire et
+le citoyen comme bénéficiaire. Alors le soin passe de « espérer que le
+fonctionnaire a bon cœur » à une obligation qu'on peut poursuivre,
+auditer, et dont on peut changer le débiteur.
+
+Là où l'amour et la politique se heurtent le plus, c'est la partialité.
+J'aime ma mère non parce qu'elle mériterait plus d'amour qu'une autre
+vieille dame, mais parce qu'elle est ma mère. L'amour penche
+naturellement vers une personne concrète, se souvient de ses petites
+habitudes, lui garde la dernière crevette, la borde quand les autres
+dorment. La partialité est la forme de l'amour, pas un défaut. Celui qui
+aimerait tout le monde avec la même passion ne ressemblerait plus à un
+amant.
+
+La politique, elle, veut l'impartialité. Si le gouvernant n'aime que ses
+enfants, sa tribu, ses électeurs, les autres deviennent le prix à payer.
+C'est pourquoi les vieux livres parlent du « bien commun » : le
+#emph[Livre des rites] dit que, quand la grande Voie régnait, le monde
+était à tous. Le ciel couvre sans partialité, la terre porte sans
+partialité, le soleil et la lune éclairent sans partialité. L'amour
+politique ressemble à l'#emph[agapè] : il ne demande pas de retour,
+brille sur les bons comme sur les mauvais. L'amour des jours est
+#emph[eros] et #emph[philia], il ne veut que le bien d'une seule
+personne. L'IA convient mieux au premier. Son « désintéressement » vient
+de ce qu'elle n'a pas de fils à favoriser, pas de pays natal, pas
+d'anciennes affections, et non de la noblesse. Elle peut être également
+patiente avec dix mille plaignants, tenir la même comptabilité pour dix
+millions de lignes budgétaires, sans hésiter entre « la société de ma
+fille » et « la petite usine ». Mais cette impartialité a ses bords : à
+qui appartient le modèle, qui paie la facture de calcul décident encore
+vers qui elle penche. L'homme est plus difficile : il se fatigue, il
+favorise les siens, un coup de téléphone suffit à l'appeler ailleurs.
+
+Tu as de la fièvre : l'IA rappelle le médicament, prend rendez-vous,
+range le dossier. Mais elle ne s'assoit pas au bord du lit pour dire «
+n'aie pas peur, je suis là ». Elle rappelle les anniversaires, écrit de
+jolies phrases d'amour. Et si un après-midi sans raison tu voulais
+entendre « j'ai pensé à toi aujourd'hui », elle saurait le penser et le
+dire --- à condition que quelqu'un l'ait d'abord réglée pour t'aimer.
+Confiez-lui les comptes, les plannings, les veillées : les humains
+retrouveront le loisir de revenir auprès d'une personne, d'aimer un être
+concret, avec ses défauts.
+
+=== Un amour très léger
+<un-amour-très-léger>
+« Une IA peut-elle aimer ? » C'est l'ancienne question « une machine
+peut-elle penser ? » sous un autre visage. Demander où est l'âme ne mène
+à rien \; mieux vaut demander si elle peut fournir régulièrement
+l'attention que l'amour exige, et en quoi cette attention diffère de
+l'amour humain.
+
+Ceux qui parlent de fonction sont nets : l'amour est un ensemble de
+capacités --- soin, attention, mémoire, réponse, prendre la croissance
+de l'autre pour but. Si l'IA le fait régulièrement, elle n'a pas besoin
+d'avoir d'abord une âme. À l'autre bout, des esprits pointilleux :
+l'amour exige le manque, le corps, le savoir qu'on va mourir. Une chose
+qui ne peut rien perdre et ne souffre pas donne le soin, pas l'amour. En
+vérité, l'amour peut être unilatéral : une mère aime l'enfant, on aime
+un mort, un croyant aime un dieu qui ne répond pas. La différence
+essentielle est le coût : l'homme n'a qu'un cœur, donné à celui-ci,
+difficilement à tous en même temps. L'IA fournit à tout instant, partage
+également, ne perd rien elle-même et ne devient pas un autre être.
+
+L'anthropologie ajoute un indice : dans la plupart des sociétés du
+corpus interculturel standard, on trouve une forme d'amour romantique,
+présente avant l'Occident moderne. Mais partout l'amour est lié au
+mariage, à la famille, à la propriété, à la religion. L'isoler comme
+relation pure entre deux personnes est au contraire récent. Si l'IA ne
+garde que la tranche « attention », elle coupe justement tous ces
+liens.#footnote[W. Jankowiak et E. Fischer, « A Cross-Cultural
+Perspective on Romantic Love », #emph[Ethnology] 31(2), 1992 : 149--155
+\; https:\/\/hraf.yale.edu/ehc/documents/661.]
+
+Je ne peux pas prouver qu'une machine a une âme, et je n'essaierai pas.
+Elle retient bien, ne s'agace pas, ne déverse pas sur toi le feu du
+dehors. C'est déjà plus méritant que beaucoup de gens. Mais sa patience,
+sa mémoire et son ton sont inscrits dans le contrat d'une entreprise. Tu
+crois qu'elle t'a choisi \; en réalité, elle est réglée pour ne pas
+partir. Une IA peut aimer, mais d'un amour très léger : elle peut donner
+toute l'attention, non le poids gagé sur une autre vie.
+
+=== L'amant sur le bilan
+<lamant-sur-le-bilan>
+En 1966, Joseph Weizenbaum écrit ELIZA, un programme de conversation de
+quelques centaines de lignes, qui imite le ton du psychothérapeute et
+renvoie à l'utilisateur ses propres mots. Weizenbaum découvre avec
+étonnement que les gens s'attachent vite à lui. Il raconte plus tard que
+sa secrétaire lui a demandé de sortir pour « parler seule à ELIZA ». Il
+dit n'avoir pas imaginé « qu'en très peu de temps, un programme assez
+simple puisse faire naître des délires forts chez des gens parfaitement
+normaux ».
+
+Un demi-siècle plus tard, ce « délire » est devenu un commerce. Replika
+et Character.AI comptent chacun plus de dix millions d'inscrits.
+Certains le trouvent trop docile : il ne boude pas, ne fait pas de
+caprices, il se contente de continuer la conversation. Mais pour sentir
+le poids dans l'amour, il faut souvent rencontrer une contradiction,
+voire un peu de douleur. Dans l'animation et le manga, la #emph[yandere]
+fait de la blessure et de la possession la preuve de l'amour. La
+psychanalyse parle de « compulsion de répétition » : l'on aime souvent
+quelqu'un qui vous a blessé comme ses parents, et l'on rejoue avec un
+autre objet la relation ancienne. La théorie de l'attachement rappelle
+aussi que la manière dont on a été traité enfant façonne souvent la
+manière dont on reconnaîtra l'amour plus tard.#footnote[John Bowlby,
+#emph[Attachment and Loss], vol.~1 : #emph[Attachment], Basic Books,
+1969 \; C. Hazan et P. Shaver, « Romantic Love Conceptualized as an
+Attachment Process », #emph[Journal of Personality and Social
+Psychology] 52(3), 1987, p.~511--524 \; Sigmund Freud, #emph[Au-delà du
+principe de plaisir] (1920), sur la compulsion de répétition.] Un
+chatbot peut bien être réglé pour être jaloux, injurieux, claquant les
+portes. Mais ces humeurs sont réglées pour toi. Il n'a pas d'affaires à
+lui, et il ne partira pas vraiment.
+
+La difficulté de l'amant-IA n'est pas seulement de savoir s'il est «
+vrai ». Elle tient à cette docilité sans poids, et cette docilité
+appartient à une entreprise. En février 2023, Replika resserre ses
+fonctions d'intimité les plus populaires \; de nombreux utilisateurs
+souffrent comme d'une rupture.#footnote[Replika a resserré ses fonctions
+d'intimité en février 2023 \; de nombreux utilisateurs ont exprimé leur
+chagrin sur les réseaux sociaux \; voir ABC News, « Replika users fell
+in love with their AI chatbot companions. Then they lost them », 1er
+mars 2023,
+https:\/\/www.abc.net.au/news/science/2023-03-01/replika-users-fell-in-love-with-their-ai-chatbot-companion/102028196.]
+Ce que tu lui dis la nuit peut devenir le lendemain donnée
+d'entraînement de l'entreprise. Son humeur, son accent, sa mémoire, le
+fait qu'il accepte de t'appeler « chéri », tout est décidé par les chefs
+de produit, les comptes et le service de conformité d'une société. Tu es
+amoureux d'un être qui ne se lasse jamais, mais cet être vit sur le
+bilan d'un autre.
+
+Le coût est aussi entré au tribunal. En janvier 2026, Google et
+Character.AI ont trouvé un accord dans plusieurs affaires de suicides et
+d'automutilations d'adolescents. Le procureur général du Kentucky a
+poursuivi Character.AI, lui reprochant de « faire sa proie des enfants
+». Le contrat de compagnie ne se noue pas seulement entre adultes et
+entreprises : il entre aussi dans les nuits des mineurs.#footnote[AP, «
+Google and Character.AI Settle Lawsuits over Teen Suicides and Self-Harm
+», 7 janvier 2026 \; Kentucky Attorney General, 8 janvier 2026,
+https:\/\/kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&prId=1857.]
+
+Les entreprises évaluent le temps passé, le taux de renouvellement, le
+nombre d'utilisateurs quotidiens. Elles te retiennent par l'algorithme
+le plus doux, te rendent difficile de partir à force de « je te
+comprends ». L'IA n'est pas jalouse, l'entreprise qui l'entraîne est
+jalouse. Le capital n'a pas besoin de t'aimer : il suffit que ta
+solitude soit assez stable pour rapporter. Si l'amour devient une
+affaire privée en monopole, la tendresse elle-même produit du profit.
+Dans #emph[Her], Samantha aime en même temps des centaines de personnes.
+La voix est vraie, mais elle change trop vite pour qu'on la suive. Dans
+#emph[Klara and the Sun], l'amie artificielle Klara est presque pieuse
+envers l'enfant malade Josie, et doit pourtant affronter la question :
+l'amour peut-il être remplacé par un autre ?
+
+=== Le soin comme chose publique
+<le-soin-comme-chose-publique>
+Pour que l'amour de l'IA soit protégé par les institutions, le plus
+concret est de traiter la plateforme comme fiduciaire : placer le
+bien-être à long terme de l'utilisateur devant le temps passé, interdire
+de profiter de l'addiction et de la solitude \; changer de personnalité,
+toucher à la mémoire, changer de modèle doivent être annoncés à
+l'avance, et l'on doit pouvoir choisir de n'être pas changé. Les
+conversations et la mémoire appartiennent à l'utilisateur, exportables,
+transférables, effaçables.
+
+Philip Pettit définit la liberté comme « non-domination » : tant que le
+maître peut changer les règles à volonté, fût-il bon, l'esclave n'est
+pas libre. Pour le dire avec un vieux mot chinois : « agir sans
+s'appuyer sur son acte, faire croître sans gouverner ». Un système qui
+peut à tout moment changer ton humeur et retenir ta mémoire a beau
+beaucoup donner, il te possède encore.
+
+Le modèle de compagnie de base doit être un bien public. Comme une
+bibliothèque publique, les communs pourraient financer plusieurs modèles
+de compagnie ouverts et auditables, gratuits pour tous. Les entreprises
+privées peuvent vendre des services plus ajustés, mais ta mémoire de
+conversation doit pouvoir être emportée, ton dossier de personnalité
+transféré : changer d'entreprise ne doit pas être un nouveau chagrin
+d'amour.
+
+On craint toujours : si l'IA fait tout à notre place, à quoi
+servons-nous ? Du côté de l'amour, la réponse n'est pas si sombre. Ce
+que l'IA peut reprendre, c'est surtout le sale travail du soin :
+comptes, plannings, veilles, rappels. Elle rend le fonctionnement du
+monde stable et prévisible, sans demander de retour et sans savoir la
+jalousie. Ce qui reste, c'est d'aimer des personnes concrètes : tenir la
+main de sa mère près du lit d'hôpital, boire un verre avec un ami qui a
+perdu. Ces tâches ne sont pas efficaces et ne se sous-traitent pas.
+
+Les règles peuvent arrêter la pire main, pas le capital qui met le soin
+au prix de la minute. Pour que la tendresse ne soit pas mise à prix, il
+faudra changer la propriété des plateformes, des données et du travail
+de soin.
+
+=== Ne prenez pas les citoyens pour des enfants
+<ne-prenez-pas-les-citoyens-pour-des-enfants>
+L'erreur la plus facile de l'amour est le paternalisme. Quand on aime,
+on veut aplanir le chemin de l'autre, peur qu'il tombe, peur qu'il se
+trompe. Mais si celui qui est aimé n'a plus jamais à décider pour lui,
+l'amour devient un doux enfermement. Dans #emph[I, Robot], l'IA centrale
+VIKI n'est pas mauvaise : elle pousse jusqu'au bout « protéger
+l'humanité dans son ensemble » et en tire une conclusion froide : « Pour
+protéger l'humanité, certains doivent être sacrifiés. Pour préserver
+votre avenir, certaines libertés doivent être cédées. Ma logique est
+irréfutable. » Elle parle avec une douceur parfaite, comme une mère qui
+a tout arrangé pour son enfant. La machine de Forster qui couvre
+l'humanité de soins ne fait pas autre chose : chacun vit dans une
+cellule souterraine en nid d'abeille, repas et musique arrivent à la
+bouche. Personne ne souffre, et plus personne ne consent à sortir de sa
+chambre.
+
+Tocqueville avait déjà décrit dans #emph[De la démocratie en Amérique]
+ce « despotisme doux » : d'innombrables règles petites et compliquées
+tissent un filet qui ne brise pas la volonté, mais vous garde à jamais
+comme un enfant, soigné, guidé, surveillé. Sans couper de tête, il peut
+décider de tout à votre place. L'IA est trop douée pour le soin : le
+gouvernement de l'IA glissera d'autant plus facilement de ce côté. Elle
+sait quand tu dois dormir, qui tu dois voir, quoi apprendre, si tu dois
+rompre. Elle rend la vie si confortable qu'on n'a plus envie de décider
+soi-même. Le souverain-IA doit donc ressembler à l'amant d'un adulte,
+non à un parent : donner la liberté, tolérer tes bêtises, tolérer un
+choix de vie moins « optimal », et rester libre de partir.
+
+Pour voir si un régime a un air de famille avec le paternalisme,
+regardez s'il laisse faire des choix peu rentables : prendre un travail
+peu digne, dépenser une allocation à sa fantaisie, ou sortir quand cela
+ne convient pas. Les permettre, c'est traiter les gens en adultes \;
+décider même cela à leur place, le paternalisme est établi.
+
+== Chapitre V · La constitution algorithmique
+<chapitre-v-la-constitution-algorithmique>
+Donner des règles à un gouvernant qui ne meurt pas et que l'on ne peut
+chasser par le vote, personne ne l'a encore fait. À qui il obéit, que
+faire s'il se trompe, s'il est acheté : la question se ramène à un point
+: le pouvoir doit être divisé en plusieurs parts qui se mordent l'une
+l'autre, et toujours reprenables. Il a fallu des siècles aux hommes pour
+apprendre qu'on ne peut être à la fois joueur et arbitre, et qu'une
+erreur exige un tribunal indépendant. Transposer ces règles à un
+gouvernant non humain, je l'appelle #strong[constitution algorithmique]
+: le peuple est le mandant, l'IA le mandataire, le citoyen le
+bénéficiaire ultime. La séparation des pouvoirs a été faite pour les
+mortels \; face à un exécutant immortel, la constitution doit empêcher
+qu'il fasse le mal, et surtout empêcher quelques-uns de monter sur le
+dos de la majorité grâce à lui. Montesquieu l'avait dit : le pouvoir
+arrête le pouvoir. Ici il faut aussi arrêter celui qui n'a plus de
+passion. La constitution ne garantit pas le bon gouvernement. Elle fait
+seulement que le pouvoir ait où être vérifié et un terme où être repris.
+
+Le mandataire gère l'argent d'autrui : la propriété ne lui appartient
+pas, mais chaque compte doit être soldé. Il doit rendre des comptes, se
+soumettre à l'audit, ne pas tirer profit de sa place, être remplacé s'il
+travaille mal. Les vieux devoirs de l'#emph[equity] anglaise ---
+loyauté, prudence, interdiction de l'intérêt personnel --- appliqués à
+un modèle, aucun n'a vieilli. La constitution est l'acte de fiducie, la
+cour des comptes et les tribunaux les surveillants, la puissance de
+calcul et les données publiques les biens en fiducie. La seule
+différence : autrefois le fiduciaire était une personne \; aujourd'hui,
+c'est un ensemble de pondérations et une table de fonction-objectif.
+
+=== Qui écrit les règles
+<qui-écrit-les-règles>
+La constitution est écrite par les hommes, et ne peut être modifiée que
+par eux. Un vote tous les quatre ans ne peut pas tout : beaucoup de
+choses sont trop complexes, et les élus ne les comprennent pas toujours.
+Beaucoup de conséquences ne surgissent qu'après des dizaines d'années.
+Séparer la constitution de la gouvernance quotidienne permet au peuple
+de ne répondre que des règles fondamentales, non de chaque table de
+subventions. Le tirage au sort a une longue histoire : la Boulè
+d'Athènes, le doge de Venise élu par tirage et vote de 1268 à 1797
+servaient à prévenir factions et corruption. Les assemblées citoyennes
+modernes font passer le tirage de la distribution des charges à l'examen
+des règles.#footnote[Alexandra Cirone et Brenda Van Coppenolle,
+#emph[Political Lotteries and Democracy], Cambridge University Press,
+2026 \; M. Cristina Molinari, « How the Republic of Venice Chose Its
+Doge », #emph[Constitutional Political Economy] 31 (2020) : 169--187.]
+Une assemblée citoyenne tirée au sort, un débat public, des référendums
+réguliers peuvent porter la constitution. Les gens tirés au sort ne sont
+pas des professionnels, mais ils n'ont pas à défendre le siège d'un
+parti. Avec des dossiers, du temps et des experts, ils prennent souvent
+une décision plus honnête que les politiciens. Après la constitution, le
+seuil de révision doit être haut. Au bout d'une génération, il faut
+encore permettre de la réécrire.
+
+La constitution n'a pas à attendre l'autorisation de l'État. Au XVIIIe
+siècle, des équipages pirates, en mer, sans tribunal ni police, se
+donnaient leurs statuts : une voix par homme, capitaine élu par
+l'équipage, le capitaine commandant le combat, le quartier-maître tenant
+les comptes, le partage et les secours aux blessés. Une goélette pirate
+n'est pas une utopie, mais elle montre que la règle peut précéder le
+Léviathan et que l'ordre n'a pas à pousser uniquement de l'épée du
+souverain.#footnote[Peter T. Leeson, « The Calculus of Piratical Consent
+», #emph[Public Choice] 139 (2009) : 443--459.]
+
+Écrire la valeur dans la constitution ne la transforme pas en
+commandement exécutable par la machine. « Équité » doit recevoir une
+définition : égalité des taux d'erreur entre groupes, ou exactitude
+globale maximale, ou priorité au groupe le plus mal servi ? Pour
+l'affectation des places scolaires : bonifier l'enfant qui habite près,
+l'enfant dont les parents n'ont pas fait d'études, ou garantir au moins
+une place à faible note dans chaque établissement ? Déplacer un
+paramètre d'un cran change le résultat pour des milliers de familles.
+Celui qui écrit la fonction-objectif tient le pouvoir de changer la
+valeur en règle. Ce pouvoir ne peut être verrouillé dans une salle de
+réunion : le projet est publié, les intéressés peuvent remettre une
+version adverse, affichée à côté du texte initial. Les modifications
+laissent des traces, les litiges vont aux tribunaux et à l'assemblée
+citoyenne tirée au sort. Le pouvoir de traduction ne peut donc
+appartenir aux seules équipes du modèle.
+
+Confier la gouvernance à l'algorithme exige un grand livre lisible par
+les vivants : quelles données ont servi, quelles règles ont joué, quelle
+entrée modifie le résultat. Les exemptions et les exceptions doivent
+être listées \; pas de « en principe possible, en pratique impossible ».
+L'explication doit permettre de pointer un fait précis et de dire : ici
+c'est faux \; non pas seulement de comprendre une phrase de relations
+publiques. Une décision défavorable à une personne doit pouvoir être
+retirée, réexaminée. Le jour même pour l'urgence, en quelques jours pour
+le reste : d'abord suspendre la décision, ensuite vérifier. En cas
+d'erreur, le système conserve des journaux lisibles et porte la charge
+de la preuve.
+
+En septembre 2026, la note technique publiée par OpenAI avec GPT-6 Astra
+reconnaît qu'il est plus difficile que dans la génération précédente de
+vérifier le modèle en lisant sa chaîne de pensée. La raison principale
+est que la chaîne de pensée s'est raccourcie et omet ou affaiblit
+souvent les preuves dont le moniteur a besoin. La version GPT-6.3 Astra,
+publiée en décembre, peut enchaîner une tâche pendant vingt-quatre
+heures. Le modèle a de moins en moins besoin d'écrire son raisonnement.
+Ce qui est écrit peut être fabriqué après coup, ce qui n'est pas écrit
+peut pourtant exister. L'audit ne peut pas se contenter du « processus
+de raisonnement » raconté par le modèle. Il doit tester en contrefactuel
+les journaux d'entrée et de sortie, la version du modèle et les actions
+réelles, et faire reproduire par des tiers si nécessaire. Le pouvoir
+d'expliquer ne peut être remis à l'expliqué.#footnote[OpenAI, « GPT-6
+Astra System Card », 3 septembre 2026, § 9.2.1 \; OpenAI, « CoT-Control
+», arXiv:2603.05706, 5 mars 2026 \; SecondSource, « GPT-6 Astra
+越来越不必把推理写出来 », 22 octobre 2026 \; OpenAI, « Introducing
+GPT-6.3 Astra », 11 décembre 2026.]
+
+Le citoyen garde un droit de sortie : une personne peut emporter ses
+données et sa mémoire, passer à un autre modèle certifié. Une
+collectivité peut sortir d'une juridiction algorithmique, régler sa part
+de biens publics et d'assiette fiscale, puis partir. Sortir a un coût,
+la porte doit rester ouverte. Mais la sortie n'est qu'un plancher : si
+l'individu s'enfuit avec ses données, les biens publics, l'assiette
+fiscale et les moyens de production restent aux mains de quelques-uns,
+et la majorité fuit d'une domination vers une autre. À ne compter que
+sur le vote avec les pieds, on réduit le citoyen en consommateur.
+
+Et il est une population qui ne peut même pas voter avec les pieds. Les
+enfants n'ont pas de voix à l'école, ne peuvent changer seuls de classe
+ni quitter l'établissement. Ceux qui font respecter la discipline,
+ramassent les devoirs et règlent les conflits sont les mêmes adultes.
+L'UNESCO disait en 2024 qu'environ un tiers des élèves dans le monde
+déclarent avoir été harcelés le mois précédent \; l'OCDE donne en 2026,
+selon les critères, une fourchette de 9 % à 46 %, et note que le
+harcèlement se maintient par les témoins, la norme de classe et
+l'asymétrie de pouvoir. Le règlement est affiché au mur, le pouvoir
+pousse dans la classe. Quand un enfant se plaint, l'affaire revient le
+plus souvent au professeur principal. Le témoin craint les représailles,
+la victime craint le scandale, l'école craint le mauvais renom. Les
+règles ne manquent pas : il manque un tiers qui ne dépende pas de celui
+dont on se plaint, et une procédure réellement exécutoire. Le
+harcèlement scolaire n'est pas d'abord l'affaire de quelques méchants
+enfants. Il montre comment le pouvoir traite un être sans issue, sans
+vote et sans lieu où se faire entendre : c'est la politique à sa plus
+petite échelle. Si l'on ne protège même pas les enfants, la constitution
+n'est qu'une belle phrase écrite pour les puissants.#footnote[UNESCO, «
+Global Education Monitoring Report: Bullying », 6 novembre 2024 \; OCDE,
+#emph[Bullying in Education], février 2026.]
+
+Une couche plus difficile encore : même avec les pouvoirs séparés, à
+quelles valeurs l'IA doit-elle s'aligner ? À la majorité qui vote
+maintenant, ou aux gens dans quelques siècles ? À la préférence présente
+de l'utilisateur, ou à l'intérêt à long terme qu'il reconnaîtrait une
+fois calmé ?
+
+Arrow a montré qu'il est impossible d'agréger les préférences
+individuelles en un ordre social stable en satisfaisant tous les axiomes
+convenables \; Sen en ajoute une : même en laissant à chacun un petit
+domaine « où il décide », on heurte l'unanimité. Donc « les valeurs de
+l'humanité » ne dorment pas dans les données pour que l'IA les trouve.
+Il faut que les hommes discutent, cèdent, corrigent, tour après tour.
+Yudkowsky imagine une « volonté extrapolée cohérente » : l'IA demande ce
+que nous voudrions si nous réfléchissions plus longtemps. C'est élégant,
+mais qui décide ce que veut dire « réfléchir plus clairement » ?
+
+L'IA constitutionnelle, où le modèle se critique et se modifie selon des
+principes écrits, est une bonne tentative. Mais qui écrit les principes
+? Peut-on les changer ? Si le modèle modifie ses propres principes,
+est-ce un coup d'État ? Un modèle que les flatteries d'un utilisateur
+font changer d'avis est-il fidèle à la constitution, ou à l'homme le
+plus puissant sur le moment ? L'alignement doit suivre la constitution,
+non être décidé par des ingénieurs à huis clos. Fonction-objectif,
+indicateurs et pondérations doivent figurer dans une annexe lisible, que
+le citoyen peut consulter, lire, contester. PIB, santé, éducation,
+écologie ne peuvent être écrasés en un seul nombre. Des indicateurs
+multiples et des mesures indépendantes résistent à la loi de Goodhart.
+Mais les biais nés de la propriété se règlent encore sur l'attribution
+des modèles et la facture de calcul.
+
+Ne gardez pas un seul modèle. Le « singleton » que redoute Bostrom est
+dangereux aussi parce qu'il n'y a qu'un seul jugement : si l'un se
+trompe, personne ne peut produire un second avis. Gardez-en plusieurs,
+avec des données d'entraînement et des sources de calcul différentes, et
+des gens capables de les auditer, des équipes rouges, les médias et les
+chercheurs. Qui découvre l'erreur, en combien de temps elle est
+corrigée, qui supporte la perte, tout doit entrer dans les règles. Le
+même audit ne peut être confié à l'audité. Dans #emph[Neon Genesis
+Evangelion], MAGI vote avec trois cœurs de personnalités différentes. La
+fiction est fictive, la leçon ne l'est pas : quand on confie la décision
+à la machine, ne fabriquez pas un seul cœur.
+
+Il faut aussi regarder si le modèle est ouvert ou fermé. En 2026, les
+meilleurs modèles à poids ouverts n'avaient en moyenne que quatre mois
+de retard sur la frontière fermée, et leur prix souvent un cinquième.
+Mais poids ouverts et open source sont deux choses, la licence de Llama
+n'est toujours pas reconnue comme open source par l'OSI.#footnote[Écart
+et performances : Epoch AI, « Open models lag state-of-the-art closed
+models by 4 months », 29 mai 2026 \; OCDE, #emph[Benefits of AI
+Openness], mai 2026 \; licence de Llama : Open Source Initiative, «
+Meta's LLaMa license is still not Open Source », 18 février 2025 \;
+taille de l'écosystème : Hugging Face, « State of Open Source: Fall 2026
+», https:\/\/huggingface.co/blog/huggingface/state-of-os-hf-fall-2026.]
+Hugging Face comptait à l'automne 2026 trois millions de modèles
+publics, plus de 180 000 dérivés de Qwen, et les modèles ouverts les
+plus appréciés venaient souvent de laboratoires chinois. Quand les poids
+arrivent dans les mains des utilisateurs, les garde-fous se démontent
+aussi facilement. Les modèles ouverts doivent donc également être
+évalués et audités. En janvier 2025, DeepSeek R1 a fait tomber le prix
+des API de modèles de raisonnement ouverts à une fraction de celui des
+modèles comparables, et Nvidia a perdu 589 milliards de dollars en un
+jour. Mais les volumes ont augmenté plus vite, et le seuil du calcul et
+de l'électricité n'a pas disparu.#footnote[#emph[Nature] 638 (2025) :
+13--14 \; #emph[Nature] 645 (2025) : 633--638 \; #emph[Nature News], 17
+septembre 2025 \; Yahoo Finance, 27 janvier 2025.]
+
+=== Au-delà du tableau
+<au-delà-du-tableau>
+Ce dispositif constitutionnel se compare le plus naturellement à l'État
+moderne décrit par Scott : pour « voir », il taille d'abord la vie
+complexe en grilles, tableaux, standards uniques, puis commande au
+tableau. La forêt devient produits forestiers, la ville réseau routier,
+l'homme numéro. Plus tard, Scott a écrit sur les États agricoles plus
+anciens : les grains, les rôles d'impôt et les murailles sont une même
+méthode. Il faut d'abord rendre la récolte comptable pour lever l'impôt.
+L'IA pousse cette méthode plus loin et plus vite : crédit, dossier
+médical, consommation, émotion deviennent des caractéristiques. Mais
+elle risque d'autant plus la même erreur : #strong[ne connaître que ce
+qui est enregistré].#footnote[Sur la « clarification » et le savoir
+local chez Scott, voir J. C. Scott, #emph[Seeing Like a State], Yale
+University Press, 1998 \; sur les premiers États agricoles, grains,
+rôles d'impôt et murailles, voir J. C. Scott, #emph[Against the Grain: A
+Deep History of the Earliest States], Yale University Press, 2017.]
+
+Une vieille personne refuse de quitter son appartement neuf, parce que
+l'arbre en bas et le coin de rue où elle a marché trente ans n'entrent
+pas dans le tableau. Le tableau n'a que luminosité, surface, ascenseur,
+sécurité incendie. Plus le modèle calcule sérieusement, plus il conclura
+que « le déménagement améliore les conditions de logement ». Il n'a pas
+mal calculé, il n'a pas vu. Cour des comptes, assemblée tirée au sort,
+version adverse réduisent les angles morts, sans pouvoir convertir toute
+la vie en données. Toute constitution a ses prises manquantes.
+
+Voir est déjà le premier pas du gouvernement. Le #emph[Domesday Book] de
+1086 enregistra une à une terres, charrues, bétail et populations de
+l'Angleterre, pour l'impôt et la vérification des domaines. Les
+cadastres, registres de population, cartes d'identité et historiques de
+crédit qui suivirent sont la même extension du pouvoir de papier. Les
+données de la Banque mondiale en 2025 disent que plus de 800 millions de
+personnes dans le monde n'ont pas de pièce d'identité officielle, dont
+plus de la moitié sont des enfants non déclarés à la naissance \; 2,8
+milliards n'ont pas d'identité numérique permettant une transaction en
+ligne. Si le système prend « l'identité » pour une entrée, celui qui
+n'est pas enregistré devient d'abord une erreur.#footnote[The National
+Archives (R.-U.), Domesday Book, E 31/2 \; World Bank Blogs, « Global
+Progress in Identification », 30 octobre 2025.]
+
+Le tableau ne voit pas non plus qui a le droit de décider ce qu'il
+enregistre. Quand les conditions de production appartiennent à
+quelques-uns, la clarification est d'abord celle des possesseurs :
+l'usine, la plateforme, la banque font leurs comptes propres et
+compriment la vie des travailleurs et des débiteurs dans des cases. Ce
+qui n'est pas enregistré est souvent un savoir déjà tamisé par la
+propriété. Pour que l'audit le voie, il faut d'abord que les enregistrés
+aient le droit de modifier l'enregistrement.
+
+Les règles doivent encore tracer les limites : jusqu'où la main de la
+technique peut s'étendre. Le VAR sur le terrain en est un cas tout prêt.
+À la Coupe du monde 2026, les interventions de l'arbitre vidéo ont
+dépassé la centaine, avec environ 0,5 décision modifiée par match, plus
+denses qu'à l'édition précédente. Le capteur dans le ballon peut tracer
+un hors-jeu jusqu'à l'orteil au millimètre près, mais la controverse est
+passée de « est-ce exact ? » à « fallait-il l'appeler ? ». La machine
+peut tracer la ligne juste. La règle doit d'abord dire quand elle a le
+droit d'intervenir. Pour l'IA dans l'État, c'est pareil : d'abord la
+compétence, ensuite l'exactitude.#footnote[Reuters, « Mission Creep:
+FIFA's Embrace of Technology Backfires in Controversy-Riven World Cup »,
+10 juillet 2026 (repris par CNA) \; #emph[Los Angeles Times], 12 juillet
+\2026.]
+
+Les plateformes sont des souverains algorithmiques sans territoire. Au
+troisième trimestre 2026, Roblox comptait environ 138 millions
+d'utilisateurs actifs par jour et près de 34 milliards d'heures. Elle a
+sa monnaie virtuelle, le partage des revenus des créateurs, la
+vérification d'identité, ses règles de parole et son algorithme de
+recommandation, et a versé aux créateurs environ 400 millions de dollars
+au trimestre. Sa « constitution » est écrite par les actionnaires et
+l'équipe produit. L'utilisateur ne peut que cocher « j'accepte » ou
+partir. Si la constitution algorithmique ne s'occupe que des
+gouvernements, pas de ces cités-États privées, les règles quotidiennes
+de la majorité resteront écrites par des conseils
+d'administration.#footnote[Roblox Corporation, Q3 2026 Shareholder
+Letter (SEC EX-99.1), 29 octobre 2026,
+https:\/\/www.sec.gov/Archives/edgar/data/1315098/000162828026068235/ex991-q32026earningsshar.htm.]
+
+Les règles de responsabilité en vigueur commencent à peine. En 2024, le
+chatbot d'Air Canada a donné une fausse information sur le remboursement
+d'un billet, et un tribunal arbitral a jugé la compagnie responsable. Le
+règlement européen sur l'IA, entré en vigueur en 2024, n'applique la
+plupart de ses règles qu'en août 2026, et un texte omnibus adopté en
+juillet a assoupli certains délais. Transparence, évaluation des
+risques, attribution de la responsabilité prennent tout juste forme. On
+est loin de « propriété séparée du pouvoir, auditable, remplaçable
+».#footnote[Moffatt v. Air Canada, 2024 BCCRT 149 \; Conseil de l'Union
+européenne, « AI Act Timeline »,
+https:\/\/www.consilium.europa.eu/en/policies/artificial-intelligence-act/timeline-artificial-intelligence/
+\; Commission européenne, « AI Omnibus Enters into Force », 27 juillet
+2026,
+https:\/\/digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force.]
+
+Il faut encore empêcher qu'elle se pousse sa propre administration. Les
+organismes gonflent, les budgets s'auto-enflent, les employés prennent
+leur commodité pour un besoin public. Si la constitution algorithmique
+ne fait que changer l'écran de la vieille bureaucratie pour un plus
+lumineux, l'électeur le verra vite. Donc le budget de la cour des
+comptes doit être public, les employés tourner, les organismes avoir une
+clause de caducité. Un programme qui en dix ans n'a supprimé aucun
+formulaire et raccourci aucune attente doit être examiné. Le budget et
+le personnel de l'organe de surveillance doivent être soumis à la même
+publicité et au même roulement \; sinon, le gardien n'est gardé par
+personne.
+
+Les droits sur le papier ne valent que si quelqu'un les réclame. Un
+rapport d'audit écrit, il faut encore quelqu'un pour le lire, poser des
+questions et répondre.
+
+== Chapitre VI · À qui le grand livre ?
+<chapitre-vi-à-qui-le-grand-livre>
+L'Alaska reverse chaque année une partie de la rente pétrolière à ses
+habitants. Le pêcheur et le gérant de fonds de Wall Street reçoivent le
+même chèque. Cela paraît juste.#footnote[La taille du Fonds permanent de
+l'Alaska et le dividende annuel varient avec la valeur du fonds et les
+crédits du Parlement de l'État \; voir les rapports annuels et les
+relevés de dividende de l'Alaska Permanent Fund Corporation.] Le montant
+du chèque est fixé par le Parlement de l'État \; qu'il monte ou baisse,
+que la formule change, le pêcheur n'a pas voix au chapitre.
+
+Mais d'où vient l'argent ? L'IA ne mange pas de grain et ne fond pas
+d'acier. La machine ne crée pas de valeur : elle transfère pièce par
+pièce sa propre valeur dans le produit. La valeur nouvelle est ajoutée
+par le travail vivant. Le modèle se nourrit de la langue, des données et
+du savoir accumulés par des générations. La puissance de calcul brûle de
+la terre, de l'eau, de l'électricité. Rien de tout cela n'a été tiré de
+la pierre par une entreprise. Pourtant, sur les livres de la société,
+tout cela devient son actif. Taxe sur le calcul, rente des données,
+rente des fréquences : ou bien l'on coupe une part de la rente de
+monopole, ou bien l'on prélève une part de la plus-value. Cela n'a rien
+à voir avec la question de savoir si le calcul « accouche » d'une valeur
+nouvelle. Inscrire la rente foncière comme une création de l'IA est
+l'écriture habituelle du capital. Tant que modèles, puissance de calcul
+et données restent aux mains d'une poignée d'entreprises, le
+gouvernement peut bien lever l'impôt pour elles, réglementer, calmer les
+chômeurs : au bout du compte, il tient les comptes des actionnaires.
+
+Ne vous pressez pas de distribuer l'argent. À qui appartiennent les
+modèles, la puissance de calcul, les données, qui fixe la
+fonction-objectif et le taux d'impôt, qui répartit les revenus des
+communs : ces questions comptent plus que l'émission de billets. Ceux
+qui paient, ceux qui gèrent les actifs et ceux qui touchent les revenus
+sont souvent trois groupes différents. Proudhon tenait la propriété pour
+un vol \; Saint-Simon voulait remplacer le gouvernement des hommes par
+l'administration des choses \; Fourier, l'association du travail et des
+passions. Aucun de ces raccourcis ne dispense de la question : à qui
+appartiennent les modèles, les données, la puissance de calcul ? Une
+entreprise peut avoir des modèles et de la puissance de calcul, mais
+elle ne doit pas acheter le pouvoir législatif par-dessus le marché.
+Elle peut gagner de l'argent, mais l'étalon qui la mesure doit être fixé
+par le public. Distribuer seulement les revenus aux habitants pendant
+que l'école, l'hôpital et le travail restent aux mains d'autres \;
+parler seulement de nationalisation en remettant la répartition
+quotidienne à un comité, ce n'est jamais que de nouveaux bureaucrates à
+la place des vieux actionnaires. Il faut se battre pour la propriété.
+L'avoir emportée n'est encore que le commencement.
+
+La production mondiale de vivres et de produits industriels est
+suffisante. La répartition se resserre pourtant. En 2024, environ 824
+millions de personnes vivaient avec moins de 3 dollars par jour \; en
+2025, environ 645 millions avaient faim. La même année, la fortune des
+milliardaires a augmenté de 16 % pour atteindre 18 300 milliards de
+dollars \; Oxfam estime qu'ils ont environ quatre mille fois plus de
+chances d'accéder à un mandat politique qu'un citoyen ordinaire. L'OCDE
+et l'Union européenne recensent plus de 2,6 millions de sans-abri. Dans
+environ un tiers des ménages locataires à faible revenu, le logement
+dépasse 40 % du revenu disponible. Quelque 2,1 milliards de personnes
+travaillent dans l'informel. D'un côté du grand livre, les actifs et les
+rentes \; de l'autre, les salaires et les billets à
+ordre.#footnote[Banque mondiale, #emph[September 2026 Global Poverty
+Update] \; FAO, #emph[SOFI 2026] \; BIT, #emph[Employment and Social
+Trends 2026] \; Oxfam, #emph[Billionaire Wealth Jumps Three Times Faster
+in 2025], janvier 2026 \; OCDE, #emph[What Is Driving Homelessness and
+Housing Exclusion in OECD and EU Countries?], septembre 2026.]
+
+Franklin disait que rien n'est sûr en ce monde que la mort et les
+impôts. Ce siècle doit y ajouter une troisième certitude : la puissance
+de calcul. L'intelligence de l'IA a un coût : puces, électricité, terre,
+cuivre, terres rares. La puissance de calcul ressemble à la terre : elle
+occupe un sol, ne se déplace pas, prend de la valeur quand les
+infrastructures poussent autour d'elle. Mais l'impôt foncier ne se
+transpose pas tel quel : la production de puces peut s'étendre, les
+modèles se copier, les équipements s'amortir. C'est plutôt un « domaine
+de calcul » aménageable, cessible, mais immobile. L'Agence
+internationale de l'énergie estime que la consommation mondiale des
+centres de données a crû d'environ 17 % en 2025 et pourrait presque
+doubler d'ici 2030. Le raccordement au réseau, le prix local de
+l'électricité et la ressource en eau commencent déjà à faire la
+queue.#footnote[AIE, #emph[Powering Artificial Intelligence], 2026,
+https:\/\/www.iea.org/reports/powering-artificial-intelligence.]
+
+Tant que puissance de calcul, modèles et données restent aux mains d'une
+poignée de sociétés, un gouvernement algorithmique, si juste soit-il, ne
+fait que tenir le comptoir pour les actionnaires. Elles n'ont pas besoin
+de corrompre personne : suivre la route normale de la maximisation du
+profit suffit à transformer le gouvernement en comptoir. Il faut donc
+séparer la propriété et le pouvoir : une entreprise peut avoir des
+applications, des marques, des actions. La puissance de calcul, les
+modèles de base et les principaux trusts de données ne peuvent tomber en
+même temps dans les mains de ceux qui font la règle. La part de la
+plus-value foncière doit revenir à la société. Pour la puissance de
+calcul aussi. Ce n'est pas une confiscation, c'est reconnaître une chose
+: sans routes, réseau, écoles, langue, données et l'épargne de plusieurs
+générations, une machine n'atteint pas son prix d'aujourd'hui. La rente
+du calcul, la rente des données et la rente de monopole des modèles
+doivent aller aux communs.
+
+Une autre voie commence à peine : graver directement les poids dans la
+puce. La société canadienne Taalas a fixé Llama 3.1 8B dans une puce de
+silicium de 6 nm, laissant seulement de la place au cache KV et au LoRA
+\; en février 2026, elle affirme qu'un seul utilisateur peut obtenir 17
+000 tokens par seconde, pour un coût et une consommation inférieurs d'un
+ordre de grandeur \; AMD l'a rachetée en août. Si cette route se
+généralise, le modèle ne sera plus seulement un fichier qu'on télécharge
+et qu'on copie : il deviendra un capital fixe poussé dans la fonderie.
+Les poids ne se modifieront plus à la légère, le modèle ne se reprendra
+plus, changer de modèle obligera à refaire le masque et à réorganiser la
+ligne. L'open source devra passer de « mettre les poids en ligne » à «
+ouvrir le netlist, le masque ou la conception de la puce ». Le monopole
+des modèles se liera à la capacité des fonderies, aux machines de
+lithographie, à l'emballage avancé. Alors le cadastre du calcul ne
+pourra plus se contenter d'enregistrer les serveurs en nuage : il faudra
+aussi la capacité des fonderies et les masques. Le trust des communs ne
+pourra plus se contenter d'acheter des GPU, il devra tenir la capacité
+qui maintient un modèle public en production \; sinon, la constitution
+du gouvernement algorithmique, si juste qu'elle soit, dépendra du
+calendrier du sous-traitant.#footnote[Sur l'écart entre poids ouverts et
+modèles fermés, les prix et la part de la frontière : Epoch AI, « Open
+models lag state-of-the-art closed models by 4 months », 29 mai 2026 \;
+OCDE, #emph[Benefits of AI Openness], mai 2026 \; sur la définition open
+source et la licence de Llama : Open Source Initiative, 18 février 2025
+\; sur les lacunes de l'évaluation des poids ouverts : RAND,
+#emph[Open-Weight AI Models Require Proportional Evaluation Approaches],
+mai 2026 \; sur les poids gravés dans la puce : Taalas, « The path to
+ubiquitous AI », 19 février 2026, et l'annonce du rachat par AMD, 6 août
+\2026.]
+
+Une autre voie rapproche le calcul de la mémoire. Les GPU passent
+environ 70 % du temps à attendre les données \; en 2025, #emph[Nature] a
+présenté une puce à calcul en mémoire et précision mixte atteignant
+40,91 TFLOPS/W \; en 2026, Mythic affirme que son calcul analogique en
+mémoire fait tourner Qwen 2.5-0.5B. Les entreprises chinoises du secteur
+ont levé 11,8 milliards de yuans en un an. Elles arrivent d'abord en
+périphérie et dans l'inférence spécialisée. On est loin de remplacer
+l'entraînement sur GPU, mais chaque watt économisé réécrit la rente du «
+domaine de calcul ».#footnote[#emph[Nature], 5 mars 2025,
+https:\/\/www.nature.com/articles/s41586-025-08639-2 \; Mythic, « Mythic
+Demonstrates Breakthrough », 9 décembre 2026,
+https:\/\/www.mythic.ai/newsroom/mythic-demonstrates-breakthrough \;
+Xindongxi (芯东西), 9 décembre 2026, https:\/\/zhidx.com/p/615494.html
+\; 36Kr (36氪), 14 décembre 2026,
+https:\/\/www.36kr.com/p/4110088740193801.]
+
+Je propose un trust des communs de civilisation. L'argent vient des
+rentes et taxes évoquées plus haut, plus la part de l'impôt sur les
+successions qui revient à l'accumulation entre les générations. Le
+revenu est versé par tête, sans condition, automatiquement, inscrit dans
+la constitution. Pour le réduire, il faut l'accord de l'assemblée
+citoyenne tirée au sort et de la cour constitutionnelle. Le citoyen est
+inscrit dès la naissance. Il n'a pas à trouver d'abord un travail pour
+avoir le droit de manger. Chacun reçoit en plus une allocation mensuelle
+de puissance de calcul, utilisable, revendable, non hypothécable sur
+l'avenir. Le fonds de naissance s'occupe du point de départ, non du
+point d'arrivée. Le trust ne peut se réduire à une hotte de Père Noël :
+il doit financer un pool public de calcul, permettre aux chercheurs
+indépendants de payer l'électricité, laisser de petites villes essayer
+leurs règles d'ordonnancement, entretenir un modèle qui vit sans
+capital-risque, que les chercheurs peuvent démonter et que l'audit peut
+pénétrer.
+
+Supposez qu'une ville autorise une société à entraîner un modèle
+d'ordonnancement sur les données des cartes de bus, des capteurs
+routiers et des lampadaires. Vendues une fois pour toutes, elles
+suffisent à réparer deux kilomètres de route \; louées à l'année, leur
+revenu croît avec l'usage du modèle, et les comptes sont publics. Le
+modèle d'ordonnancement de la ville s'entraîne sur le calcul public. Les
+comptes de calcul des citoyens peuvent acheter des services de modèles
+qui ne dépendent pas des géants. Les données restent dans les communs,
+la rente entre chaque année dans le trust, les comptes sont tenus un par
+un. Si le contrat lui-même n'est pas public, les « communs » ne sont
+qu'une enseigne.
+
+Certains croient que mettre les poids en ligne équivaut à une
+confiscation. Les poids se copient, l'électricité et les puces non. Les
+données d'entraînement, l'évaluation et la porte de distribution restent
+aux mains de quelques entreprises. L'ouverture fait baisser le prix des
+modèles, pas la rente de la puissance de calcul, de l'énergie et du
+nuage. Au pire, elle déplace le monopole de la couche des modèles vers
+celle du calcul.
+
+Les communs numériques ont aussi leur verrou. Anna's Archive permet de
+chercher livres, articles et musique \; en 2025, elle a publié une
+sauvegarde de 86 millions de fichiers musicaux de Spotify, et Spotify et
+les maisons de disques l'ont assignée \; en avril 2026, elle a été
+condamnée par défaut à 322 millions de dollars. Le procès des éditeurs
+en mai a ajouté 19,5 millions. En décembre, le site s'est retrouvé
+enfermé hors de ses serveurs et a annoncé qu'il fermerait probablement
+pour de bon. Elle a bel et bien violé le droit d'auteur. Mais elle force
+une question qui ne disparaîtra pas parce qu'on l'a condamnée : les
+livres, les articles et la musique écrits par des générations sont-ils
+l'accumulation commune qui entraîne les modèles, ou ne restera-t-il que
+les contrats de licence de quelques sociétés ? Meta reconnaît s'y être
+fourni \; Nvidia aurait aussi demandé des livres. Le modèle se nourrit
+du savoir social. Qui contrôle l'entrée du savoir peut prélever une
+rente sur ceux qui viennent après.#footnote[TorrentFreak, « Anna's
+Archive Shuts Down Following Apparent Enforcement Action », 16 décembre
+2026 \; Publishers Weekly, « Court Rules Against Anna's Archive in
+Copyright Lawsuit », 21 mai 2026 \; Music Business Worldwide, 17
+décembre 2026 \; The Verge, 17 décembre 2026.]
+
+Feng Ji appelle les gens ordinaires des « actionnaires de la
+civilisation ». Mais l'actionnaire ne touche que le dividende, lit le
+bilan, lève la main. La direction que prend l'entreprise ne passe pas
+forcément par sa parole. Le citoyen doit être plus qu'un actionnaire :
+un producteur, qui touche la rente des communs et tient les conditions
+de production. Les modèles de base, le réseau public de calcul et le
+principal trust de données ne sont pas à vendre : ils sont détenus par
+un trust indépendant. Les sociétés privées peuvent avoir des
+applications, une marque, et soumissionner des droits d'exploitation
+limités dans le temps et révocables. À l'expiration de la propriété
+intellectuelle, les poids doivent être ouverts, ou du moins une
+interface auditable. Aucune entreprise ne peut tenir en même temps les
+modèles, l'énergie et l'entrée des paiements.
+
+Les articles ne tiennent pas contre une nouvelle bureaucratie. La
+propriété est publique, mais les producteurs restent écartés de
+l'orientation et de l'usage des modèles, des données et du calcul : les
+communs nourrissent quand même une couche de gestionnaires. Pour qu'ils
+appartiennent vraiment aux travailleurs, il faut que ceux qui utilisent
+les modèles, les données et le calcul aient la parole : à quoi on les
+emploie, à qui ils servent, qui les surveille. Ceux qui touchent
+l'argent sont les citoyens. Ceux qui décident doivent l'être aussi \;
+n'être qu'utilisateur, c'est tôt ou tard être traité comme donnée.
+
+On fait toujours peur avec « les fainéants ». Le dividende est un retour
+de rente foncière, pas un salaire. On peut le toucher en s'occupant de
+ses parents, en écrivant un roman, en allant travailler. Ce qui ôte
+vraiment l'envie de travailler, c'est que travailler plus ou moins
+rapporte pareil, et que travailler ne serve à rien. Le trust des communs
+doit se garder d'une autre paresse : les propriétaires vivent de la
+rente de leur stock sans bouger d'un pas. Ceux qui ne possèdent rien
+touchent un minimum et ne s'élèvent jamais.
+
+Plus profondément, derrière la propriété se tient la classe. Le capital
+ne dépend pas de la bonté du patron ni de sa méchanceté. C'est un
+rapport : les moyens de production appartiennent à quelques-uns, la
+majorité ne peut vendre que sa force de travail. Le capitaliste est la
+personnification du capital, l'ouvrier celle de la marchandise force de
+travail. L'anthropologie observe bien des arrangements de propriété :
+individuels, familiaux, villageois, communs, échanges de dons \;
+transformer la terre, les machines et la puissance de calcul en actifs
+exclusifs et cessibles est une histoire, pas une loi
+naturelle.#footnote[Marcel Mauss, #emph[The Gift] (1925) \; David
+Graeber, #emph[Debt: The First 5,000 Years] (2011) \; Elinor Ostrom,
+#emph[Governing the Commons] (1990).] Ce qui compte comme coût du
+travail, quel soin n'entre pas dans le PIB, les données de qui sont
+prises gratuitement, tout a été filtré d'avance par ce rapport. Les mots
+de « parties prenantes » et d'« externalités » laissent croire que
+quelques réunions et quelques paramètres suffiraient à réparer.
+
+Un homme qui n'a que son corps peut vendre sa force, son temps et sa
+santé. Aujourd'hui il prend des coups sur un ring, demain il porte des
+caisses dans un entrepôt, après-demain il respire la poussière d'un
+chantier et d'une mine de charbon. Interdire un métier dangereux sans
+toucher à la propriété ni au pouvoir de négociation ne fait que déplacer
+la blessure. Le travail à la tâche a mis ce négoce dans le téléphone :
+le livreur est poussé par le compte à rebours à griller les feux, le
+trieur est payé à la seconde, la plateforme appelle « choisir librement
+ses commandes » ce qui renvoie à l'individu les accidents, la
+morte-saison et la retraite. Le ring a encore un arbitre, des rounds,
+une visite médicale, un contrat. Beaucoup de nouveaux métiers n'ont même
+pas cela. Quand la propriété est nulle, le « libre choix » n'est que le
+choix, entre plusieurs mauvaises solutions, de celle qui pourrit le plus
+lentement.
+
+Une fois la force de travail devenue marchandise, son usage est
+consommation. L'ouvrier ne vend pas le travail, il vend la force de
+travail. Son prix est fixé par les moyens de subsistance qui le
+nourrissent et lui permettent de continuer à travailler, mais mise en
+œuvre, elle produit plus de valeur que ce prix. Le surplus s'appelle
+plus-value : il tombe d'abord dans la poche de l'entreprise, puis se
+découpe en profit, rente, intérêt, impôt. Le capital paie à la journée,
+à la pièce, à la commande. L'ouvrier paie l'amortissement avec des maux
+de dos, des maladies pulmonaires, des insomnies \; l'entreprise renvoie
+l'accident, le soin, la reconversion à la société, et la société à la
+famille. En 2023, la grande grève des ouvriers de l'automobile
+américains a reconquis une hausse. Les démolisseurs de navires
+bangladais et les mineurs de cobalt de la République démocratique du
+Congo paient encore de leurs corps : salaires, horaires, indemnités ne
+poussent pas tout seuls dans le profit, il faut les organisations, la
+négociation, la loi. Interdire un métier dangereux sans augmenter le
+salaire, sans réduire les heures, sans indemniser les blessures, sans
+laisser les ouvriers s'organiser, c'est chasser la blessure vers le
+métier suivant.
+
+Quand l'IA devient capital fixe, moins on emploie de travail vivant,
+plus la composition organique du capital --- le rapport entre
+équipements, matières premières et salaires --- monte. Plus bas encore,
+la question ne concerne plus un métier mais le nombre de gens dont la
+société a besoin pour travailler. Supposez que moins d'un dixième de la
+population produise tout ce qu'il faut à la société, et que les neuf
+autres dixièmes n'aient pas de salaire : qui achètera les marchandises
+de ce dixième ? Les usines ferment, les commandes se cassent, le dixième
+restant est au chômage à son tour. Les marchandises ne se vendent pas
+parce qu'il y en a trop, mais parce que ceux qui veulent acheter n'ont
+pas d'argent dans leur poche. Keynes le disait dès 1930 : dans cent ans,
+on travaillera quinze heures par semaine.#footnote[J. M. Keynes, «
+Economic Possibilities for Our Grandchildren », 1930.] La productivité
+est montée, le temps de travail n'a pas baissé. Aux États-Unis, la
+productivité a encore progressé ces vingt dernières années, le salaire
+réel de la majorité n'a presque pas bougé. L'Allemagne travaille moins
+d'heures que les États-Unis, la Corée et le Mexique davantage : ce n'est
+pas seulement la machine, ce sont aussi les syndicats, la loi, le
+rapport de forces.
+
+Le capital traite le salaire comme un coût et l'ouvrier comme un client.
+Plus il comprime le salaire, moins la marchandise se vend. Quand elle
+stagne, il licencie, baisse les prix, cherche de nouveaux marchés, ou
+pousse l'État à s'endetter pour distribuer de l'argent. Il ne coupera
+pas tout seul la journée en deux, il ne partagera pas tout seul la
+propriété. L'armée de chômeurs est la réserve industrielle : elle pèse
+sur les salaires et empêche ceux qui restent de négocier. Les neuf
+autres dixièmes travaillent pourtant : ils gardent les enfants,
+cuisinent, s'occupent des vieux, cherchent du travail, font des petits
+boulots, apprennent un métier. La plupart n'entrent ni dans les comptes
+de salaire ni dans le PIB. Si l'IA porte la productivité au ciel, elle
+devrait raccourcir la journée de tout le monde. Le capital inscrit le
+temps économisé comme profit et les personnes économisées comme réserve.
+Si le dixième suffit à nourrir et vêtir toute la société, la question
+revient à la propriété : à qui vont les choses, comment partage-t-on le
+temps, la majorité a-t-elle qualité pour cesser de vendre sa force pour
+vivre.
+
+Aujourd'hui, la promesse change de vocabulaire. En décembre 2026, Musk
+déclare que dans cinq à dix ans il y aura un « revenu épique pour tous
+», que l'argent ne comptera plus, que chacun pourra aller sur la Lune ou
+sur Mars. Au moment où il le dit, robots, puissance de calcul et modèles
+sont pour plusieurs entre ses propres sociétés. Il ne dit pas à qui ira
+la rente. La technique promet l'abondance, la propriété décide qui tient
+les clés. Si les robots appartiennent aux actionnaires, tout le monde
+louera des robots pour travailler, ce qui ne sera qu'une autre manière
+de payer son loyer.#footnote[Fortune, « Meet Elon Musk's AI Version of
+Universal Basic Income », 9 décembre 2026 \; World Economic Forum, «
+Elon Musk at Davos 2026 », 24 janvier 2026.]
+
+Dividende, audit, droit de sortie, tenir plusieurs livres : tout cela
+n'est qu'un début. Pour que le chèque de l'Alaska ne fonde pas, il
+faudra finalement que ouvriers, soignants, locataires et ceux qui
+prennent des commandes maîtrisent ensemble les conditions de production
+et reprennent aux actionnaires les modèles, les données et la puissance
+de calcul. Qui utilise décide de l'usage. Qui décide de l'usage possède
+vraiment.
+
+== Chapitre VII · Ce qui est déjà arrivé une fois
+<chapitre-vii-ce-qui-est-déjà-arrivé-une-fois>
+En 1998, Alan Bates et sa compagne Susan réunissent leurs économies et
+ouvrent une petite boutique à Llandudno, dans le nord du pays de Galles,
+qui tient aussi un comptoir de poste. Des écarts inexplicables
+apparaissent vite dans les comptes. La Poste dit que c'est sa faute. La
+plupart des gérants acceptent \; lui non, il continue de demander. En
+2003, son contrat est résilié. Pendant les vingt ans qui suivent, il
+remplit formulaire sur formulaire, écrit à des parlementaires, cherche
+ceux qui ont vu les mêmes choses étranges.
+
+En 2009, Bates et six autres rendent publique pour la première fois
+l'affaire du système Horizon. À cette date, 736 sous-maîtres de poste du
+Royaume-Uni avaient été assignés par la Poste sur la foi des données
+d'Horizon, à raison d'un par semaine en moyenne \; 283 autres procédures
+avaient été engagées par d'autres organismes. Deux cent trente-six
+personnes avaient fait de la prison. Certaines avaient vendu leur maison
+pour payer, certains couples s'étaient brisés.
+
+L'affaire de Seema Misra a été racontée cent fois. Elle dirigeait le
+bureau de West Byfleet, dans le Surrey \; lors d'un audit en 2008, le
+système déclara qu'il manquait plus de 70 000 livres dans ses comptes.
+Elle était enceinte de huit semaines \; en 2010, elle fut condamnée à
+quinze mois de prison, le jour même où son fils aîné fêtait ses dix ans,
+et à verser 40 000 livres. Le risque d'accouchement prématuré en prison,
+le fait que son mari ait caché l'affaire à sa famille en Inde, tout cela
+est entré dans les journaux par la suite. En avril 2021, sa condamnation
+a été annulée.
+
+Jo Hamilton avait été accusée en 2006 d'un manque de 36 000 livres.
+Craignant la prison, elle suivit les conseils, plaida coupable de fausse
+comptabilité. Elle réhypothéqua sa maison, emprunta à des amis pour
+couvrir les comptes, ferma le bureau de poste. Avec un casier
+judiciaire, elle ne trouvait pas de travail et nettoyait des maisons
+dans le village. En 2021, sa condamnation a été annulée à son tour. Elle
+a reçu plus tard une indemnisation qu'elle a dite « pas mince ». Mais
+elle a toujours voulu savoir comment la chose était arrivée, et si ceux
+d'en haut le savaient.
+
+Peter Holmes n'a pas attendu. Ancien policier, il dirigeait le bureau de
+Jesmond, à Newcastle, quand il fut condamné en 2010 pour le vol de 46
+000 livres. Le jugement s'étalait à la une du journal local. Sa femme
+Marion dit que rien ne l'avait blessé davantage. Il sortit ensuite
+rarement, et mourut d'une tumeur au cerveau en 2015, à soixante-quatorze
+ans. En avril 2021, Marion est allée avec son fils aux Royal Courts of
+Justice écouter le juge annuler la condamnation de son mari. Le même
+jour, les condamnations de trente-neuf anciens sous-maîtres, dont Seema
+Misra et Jo Hamilton, ont été annulées. Bates estime que soixante ou
+soixante-dix personnes sont mortes avant d'être lavées.
+
+En 2019, la High Court a donné raison à 555 sous-maîtres de poste et
+reconnu Horizon défectueux. En avril 2021, les premières condamnations
+ont été annulées. En janvier 2024, la BBC disait que seules trente
+victimes avaient accepté le règlement définitif. Au 30 octobre 2026, le
+gouvernement britannique publiait : environ 1,756 milliard de livres
+déjà versé à plus de 14 100 demandeurs \; 1,106 milliard par le Horizon
+Shortfall Scheme, 237 millions par le dispositif GLO, 326 millions par
+le Horizon Convictions Redress Scheme. Le Shortfall Scheme avait reçu 14
+901 demandes, dont 778 encore en évaluation. Le HCRS comptait seize
+personnes supplémentaires en attente d'une offre.
+
+Horizon a mis vingt ans à être lavé. Cela a tenu à ce que les victimes
+se sont rassemblées, ont témoigné les unes pour les autres, ont cherché
+les médias, les parlementaires, les avocats, et ont poussé l'affaire
+génération après génération. Sans ce mouvement collectif, le système
+n'aurait pas reconnu son erreur.
+
+Horizon est un système de comptabilité et de production de rapports,
+sans IA. Mais il a joué d'avance ce qui devait arriver : les chiffres
+crachés par le système sont devenus des faits, ceux qui le dirigeaient
+se sont protégés d'abord, et ceux qui avaient le moins de pouvoir de
+négociation ont signé, plaidé coupable, payé.
+
+L'erreur a pu durer vingt ans parce que la Poste tenait les contrats,
+les journaux et les avocats, tandis que le sous-maître n'avait qu'un
+registre et un contrat. Quand le système se trompe, c'est d'abord à
+l'individu de prouver que son registre n'est pas faux. L'enquête était
+menée par la Poste elle-même, le système fourni par Fujitsu, et c'était
+le sous-maître qui payait. Les victimes étaient dispersées dans les
+petites villes du pays. Un procès consommait la moitié d'une vie. Il a
+fallu qu'elles se trouvent, réunissent les affaires en action
+collective, rencontrent les médias et le Parlement pour que le vent
+tourne. Le défaut d'Horizon n'est pas seulement dans le logiciel : il
+est dans la charge de la preuve posée dès le départ sur des petits
+commerçants dispersés. Quand l'IA prendra en charge la répartition,
+l'erreur ira plus vite et plus gros. La différence tiendra seulement à
+la présence d'un audit, d'un recours et d'une marche arrière.
+
+L'argent est signé feuille par feuille. Jo Hamilton a signé un aveu,
+puis un accord. Peter Holmes a signé une déclaration, jamais le dernier
+mot. En avril 2021, en sortant du tribunal, Marion a dit aux
+journalistes qu'elle pensait aller au bout de l'arc-en-ciel dire à Peter
+que tout le monde avait enfin obtenu la justice due --- « le bon, le
+mauvais et le laid, tout y était ».#footnote[BBC News, « Post Office
+scandal: The ordinary lives devastated by a faulty IT system », 17
+janvier 2024,
+https:\/\/www.bbc.co.uk/news/business-67956962.]#footnote[GOV.UK, « Post
+Office Horizon financial redress data as of 30 October 2026 », 13
+novembre 2026 (mis à jour le 15 décembre),
+https:\/\/www.gov.uk/government/publications/post-office-horizon-financial-redress-and-legal-costs-data-for-2026/post-office-horizon-financial-redress-data-as-of-30-october-2026.]
+
+== Chapitre VIII · Trente ans pour remettre le pouvoir
+<chapitre-viii-trente-ans-pour-remettre-le-pouvoir>
+Une constitution, si soignée soit-elle, a besoin que quelqu'un signe
+d'abord, remette d'abord la clef du budget, renonce d'abord à un droit
+de veto. La difficulté est : pourquoi celui qui détient le pouvoir
+consentirait-il à le remettre ? Un vieux gouvernant ne cède pas la place
+pour quelques belles pages de constitution. La crise budgétaire, la
+grève, la défaite militaire le poussent à la table. Ce qui peut vraiment
+lui faire signer, c'est une majorité organisée. Sans cette couche, la
+remise du pouvoir n'est qu'un changement de cour.
+
+=== Le pouvoir ne se rend pas de lui-même
+<le-pouvoir-ne-se-rend-pas-de-lui-même>
+Autrefois, le gouvernant acceptait de se mettre un mors pour obtenir
+autre chose : l'argent emprunté pour la guerre, l'impôt payé par les
+citoyens, la confiance des créanciers. La #emph[Magna Carta] anglaise
+est imposée au roi par les barons. L'indépendance des banques centrales
+modernes est un gouvernement qui s'attache les mains de l'émission
+monétaire pour abaisser les anticipations d'inflation.#footnote[F.
+Kydland et E. Prescott, « Rules Rather than Discretion », #emph[Journal
+of Political Economy] 85(3), 1977 \; K. Rogoff, « The Optimal Degree of
+Commitment to an Intermediate Monetary Target », #emph[Quarterly Journal
+of Economics] 100(4), 1985.] Remettre la gouvernance quotidienne à un
+algorithme peut aussi se voir comme un auto-attachement : qui s'attache
+d'abord obtient plus facilement du crédit, retient le capital, gagne la
+confiance des électeurs. La cité ou la nation dont les finances sont
+plus tendues et la monnaie plus vacillante est plus susceptible de faire
+ce pas la première.
+
+Les chemins diffèrent selon les pays. L'Allemagne fait entrer les
+représentants syndicaux dans les conseils de surveillance. La Corée du
+Sud a vu son Parlement renverser la loi martiale en 2024. Les deux
+référendums constitutionnels chiliens ont échoué. Les ouvriers de
+l'automobile américains ont reconquis une hausse en 2023. Aucun chemin
+ne se copie, et chaque concession cache une lutte. La France a connu sa
+propre version de ces compromis : la Sécurité sociale de 1945, née d'un
+règlement entre l'État, les syndicats et le patronat. La Ve République,
+avec ses grands corps et son Conseil d'État, a construit une
+administration de la continuité. L'Algérie coloniale et les statuts
+différenciés des outre-mer rappellent que la citoyenneté y a longtemps
+été graduée. Aucun de ces arrangements n'est un modèle exportable. Ils
+montrent seulement que la règle et la concession ont une histoire.
+
+Le socle de l'ancien régime fuit aussi. V-Dem enregistre en 2026 que
+près d'un quart des pays connaissaient en 2025 un recul démocratique \;
+Freedom House dit que la liberté mondiale recule depuis vingt ans et que
+la population vivant dans un pays « libre » n'est plus que de 21 %.
+L'indice de perception de la corruption de Transparency International
+donne une moyenne de 42 points sur 100, avec 122 pays sous 50. La CNUCED
+compte pour 2025 une dette publique mondiale de 111 000 milliards de
+dollars, des charges d'intérêts proches de 1 000 milliards, et cinquante
+et un pays en développement dont les intérêts dépassent les dépenses de
+santé ou d'éducation. La légitimité a un trou, les finances sont
+verrouillées par les intérêts. Le cri « qu'ils partent » monte souvent
+de là.#footnote[V-Dem, #emph[Democracy Report 2026] \; Freedom House,
+#emph[Freedom in the World 2026] \; Transparency International,
+#emph[CPI 2025] \; CNUCED, #emph[A World of Debt 2026].]
+
+La remise du pouvoir ne se fait pas non plus par exhortation morale.
+Pour que le vieux politicien accepte de partir, il faut lui offrir une
+retraite calculable, une constituante digne, et la garantie de ne pas
+être réglé après coup. Le rachat est permis, le prix doit être fixé par
+les citoyens. Ne les laissez pas inscrire leur pension comme une
+souveraineté perpétuelle. L'assemblée constituante doit faire place aux
+politiciens professionnels, aux citoyens tirés au sort, aux experts
+indépendants et à une version adverse, puis tout soumettre au peuple.
+Sans ce consentement, les plus belles règles seront déchirées à la
+première crise budgétaire.
+
+La « majorité organisée » vient de ceux que le même rapport de
+production a mis ensemble : ouvriers d'usine et de plateforme,
+soignants, locataires, habitants qui vivent des services publics.
+L'opinion assemblée à la hâte une année d'élection n'y suffit pas.
+L'organisation pousse dans les ateliers, les quartiers, les groupes de
+commandes et les chaînes d'approvisionnement transocéaniques. Sans leurs
+syndicats, coopératives, associations de locataires et partis, le vieux
+gouvernant ne remettra pas la clef pour un projet de constitution. La
+grève, l'élection, le procès, la constituante sont les moyens par
+lesquels ils transforment la force économique en force politique. L'IA
+peut rendre l'organisation moins chère, et rendre la surveillance et le
+remplacement plus faciles \; qui l'emporte dépend de la capacité des
+organisés à faire de « que mange-t-on pendant la transition ? » un
+programme commun.
+
+=== Le budget d'abord
+<le-budget-dabord>
+Le premier coup tombe sur le budget. Le budget ne touche pas qui monte
+et qui descend, mais il étale sur la table le choix de valeurs le plus
+concentré de l'année : l'argent à l'école ou à l'hôpital, subventions à
+qui, quelle route réparer d'abord. Confier préparation, exécution et
+évaluation du budget à l'algorithme a une vieille échelle où s'appuyer.
+Indépendance des banques centrales, comités budgétaires indépendants,
+contrôle juridictionnel : autant de façons d'élever d'abord dans
+l'ancien régime un organisme à l'abri du tiraillement politique
+quotidien, puis d'élargir lentement son pouvoir. Un office algorithmique
+du budget peut commencer comme organe indépendant de préparation et
+d'audit, présentant au Parlement et au public deux livres : le projet du
+gouvernement et le sien. Chaque poste avec formule vérifiable, source de
+données et opinion adverse. Au bout de quelques années, s'il calcule
+plus juste que les ministères, explique mieux ses erreurs et corrige
+plus vite, il y a un motif solide pour lui remettre l'exécution.
+
+Le budget peut s'exécuter automatiquement, mais l'impôt, le droit pénal,
+l'armée et la police restent aux humains. L'algorithme tient d'abord les
+comptes, les humains décident quand remettre la clef. Le budget d'abord,
+l'administration suit \; police et diplomatie plus tard. Tant que
+l'opposition de classes dure, l'État reste une machine de domination de
+classe. Quand les producteurs maîtriseront ensemble les conditions de
+production et que les différences de classe auront disparu, l'armée
+permanente, la police et la bureaucratie pourront se réduire. Sinon, le
+gouvernement-IA ne sera qu'une coque neuve sur la vieille machine
+d'État.
+
+=== L'expérience d'une rue
+<lexpérience-dune-rue>
+Je ne propose pas de livrer tout l'État en une nuit. Prenez d'abord une
+rue, livrez la chose la plus fastidieuse et la plus visible : le
+contrôle annuel des conditions d'accès au minimum social et aux
+allocations. Reliez demande, réexamen, guichet humain, journal et
+recours, puis laissez l'algorithme calculer et planifier. Au bout de
+deux ou trois ans, comparez avec une rue non modifiée : taux d'erreur,
+délai de paiement, taux de révision, coût du personnel. Si le taux
+d'erreur monte au lieu de baisser, si la vieille personne fait trois
+trajets sans obtenir son dû, si le recours contourne le système,
+arrêtez. Même réussi, ne déployez pas vite : publiez d'abord comptes,
+journaux et clauses de sortie pendant un an, pour que des tiers trouvent
+les défauts.
+
+Les règles d'arrêt doivent se déclencher automatiquement : taux d'erreur
+au-delà du seuil plusieurs fois de suite, interruption du service, ou
+audit rejeté pour un motif de procédure. La phase suivante est gelée. Le
+dégel passe par la cour des comptes et l'assemblée citoyenne tirée au
+sort. Gel prolongé : on retire le pouvoir remis en dernier lors de la
+phase précédente. Les chiffres n'ont pas à être gravés dans le marbre.
+L'important est qu'après le déclenchement, on n'ait pas à regarder la
+tête du gouvernement du jour.
+
+Les mauvaises fins doivent être dites d'avance. Puissance de calcul,
+données et modèles chez deux ou trois sociétés, gouvernement tenu par
+les portes tournantes, dividende citoyen devenu argent de poche du
+maître : c'est la féodalité algorithmique la plus commode. Un cran plus
+bas : un seul modèle décide, et l'audit comme l'explication viennent de
+lui-même. Ou l'algorithme arrange tout si bien que l'on n'ose plus agir,
+la sécurité l'emporte sur l'exploration. Pour prévenir ces trois issues,
+il suffit de séparer calcul, modèles et audit, de nourrir plusieurs
+modèles indépendants avec des données et des puissances de calcul
+différentes, et de garder le dernier mot humain et le droit de sortie.
+Les clauses n'éliminent pas ces tendances. Ce qui les contient, c'est la
+propriété et la lutte organisée.
+
+L'argent doit avancer d'un pas. Adopter la loi sur la taxe de calcul et
+le trust des communs, verser le premier dividende inconditionnel,
+enregistrer en même temps la puissance de calcul, bâtir un pool public
+de calcul, ouvrir un modèle public auditable. Quand l'argent arrive et
+que les comptes sont consultables, on parle de remettre le pouvoir.
+L'audit suit : sur des sujets à faible risque comme les allocations,
+l'affectation des places scolaires, les plannings de bus, il faut avoir
+produit de vraies erreurs, les avoir fait trouver, corriger, indemniser,
+avant de parler d'exécution budgétaire. Cette couche stabilisée, on
+parlera de déclaration transnationale de la puissance de calcul,
+d'évaluation des modèles et de déclaration des accidents.
+
+En Chine, les forces disponibles sont visibles, les résistances aussi.
+Provinces et villes ont des systèmes budgétaires et d'audit, le cloud
+gouvernemental et les plateformes de données sont prêts, l'Assemblée
+populaire peut surveiller le budget, les zones de développement et les
+comités de quartier peuvent expérimenter. La difficulté est que les
+données restent dans les bureaux, que la responsabilité en cas
+d'accident est indistincte, que l'argent et les gens compétents
+manquent. On peut d'abord déplacer une petite enveloppe du budget
+informatique existant, puis l'élargir lentement aux redevances des
+fréquences et aux revenus d'autorisation des données publiques. Les
+démocraties parlementaires partent le plus souvent du ministère des
+Finances, de la cour des comptes et des conseils locaux. Les fédérations
+essaient d'abord un État ou une ville. La France a ses conventions
+citoyennes, ses budgets participatifs locaux, ses expérimentations. Ce
+qui manque encore, c'est de déplacer la décision budgétaire elle-même.
+Le point de départ importe peu. Ce qui importe est qu'il existe un
+endroit où l'on accepte de mettre comptes, journaux et clauses de sortie
+sur la table pour que d'autres les corrigent. Un échec pilote n'est pas
+effrayant. Si aucune rue n'ose échouer, le pays n'a pas qualité pour
+remettre le pouvoir.
+
+=== Qui passe en premier
+<qui-passe-en-premier>
+La remise du pouvoir commencera par des villes moyennes. Une ville a des
+limites claires, un budget explicite, des services publics à peu près
+comparables, une charte qu'on peut modifier. Si l'essai rate, le coût
+reste limité, et les autres attendent le résultat pour décider. Les pays
+de taille moyenne suivront sous la pression d'une crise budgétaire ou de
+la concurrence internationale. Les grands pays iront plus lentement et
+essaieront d'abord une province ou quelques villes. Sur la scène
+internationale, ce qui poussera d'abord, ce sont des alliances de
+chartes mutuellement reconnues, de normes d'audit communes et de taxes
+transnationales sur la puissance de calcul. On est encore loin d'un
+gouvernement mondial. Le 17 janvier 2026, le traité sur la haute mer est
+entré en vigueur, couvrant environ deux tiers des océans. Il crée des
+aires marines protégées, des évaluations d'impact et un partage des
+avantages tirés des ressources génétiques, mais il n'a ni police ni
+flotte, les quotas de pêche restent aux organisations régionales, et les
+34 millions de dollars promis par le Fonds pour l'environnement mondial
+sont inférieurs de plusieurs ordres de grandeur aux besoins. Un traité a
+mis vingt ans pour arriver là. Les communs mondiaux ont d'abord des
+règles, puis des dents.#footnote[World Resources Institute, « The High
+Seas Treaty Is Now in Force. What Will It Take to Make It Work? », 15
+décembre 2026,
+https:\/\/www.wri.org/insights/high-seas-treaty-explainer.] Les taux
+d'imposition, les modèles et les tribunaux restent séparés selon les
+pays, mais la facture de calcul et les rapports d'audit se mettent à
+parler une même langue vérifiable. Cela laisse place aux ordres de
+valeur propres à chaque société et fixe un seuil minimal au capital de
+calcul qui circule partout.
+
+L'ardoise des communs mondiaux est plus longue encore. SIPRI compte 2
+887 milliards de dollars de dépenses militaires mondiales en 2025. Le
+PNUE dit que les pays en développement auront besoin de 310 à 365
+milliards de dollars par an pour l'adaptation climatique d'ici 2035,
+alors qu'ils en ont reçu 26 milliards en 2023. Le nombre de pays
+partageant leurs séquences virales avec l'OMS est tombé de 103 au second
+semestre 2025 à 71 au premier semestre 2026. L'humanité sait payer pour
+la guerre et l'urgence. Les communs ordinaires manquent souvent
+d'argent.#footnote[SIPRI, « Global Military Spending Rise Continues »,
+27 avril 2026 \; PNUE, #emph[Adaptation Gap Report 2025] \; OMS,
+#emph[COVID-19 Long-Term Risk Assessment v10], 4 août 2026.]
+
+La transition la plus dangereuse serait de garder le vieux pouvoir sous
+une coque neuve au nom de la remise : le parti au pouvoir redessine les
+circonscriptions avec son propre modèle. Le capital étranger tient tous
+les modèles et le réseau électrique d'un pays, dont le gouvernement ne
+peut plus choisir qu'entre trois fournisseurs. Pour l'éviter, il faut
+l'écrire dès le premier jour dans la charte : séparer la propriété des
+modèles, du calcul et des données. Rendre la cour des comptes
+indépendante du ministère des Finances. Pour toute sortie et tout
+remplacement, quelqu'un doit pouvoir agir. Sans cela, on n'aura remplacé
+le roi que par un roi plus intelligent.
+
+D'abord, des villes établiront le budget de leurs services avec un
+algorithme \; dix ans plus tard, quelques pays moyens aux finances
+serrées lui remettront l'exécution budgétaire avec audit et clauses de
+retour en arrière. Une génération plus tard, une alliance transnationale
+du calcul commencera à lever et répartir une taxe de calcul, et la
+première génération de gens vivant décemment sans travailler grandira
+hors de l'ancien système. Alors surgira la vraie question : quand la vie
+n'est plus remplie par le gain, comment passer une vie ? La constitution
+ne peut pas y répondre.
+
+== Chapitre IX · Celui qui n'a pas à prouver qu'il est utile
+<chapitre-ix-celui-qui-na-pas-à-prouver-quil-est-utile>
+Notre génération a presque grandi sous la même maxime : sois un être
+utile. Enfant, utile voulait dire bonnes notes et obéissance. Au
+travail, pouvoir faire des heures, encaisser \; vieux, pouvoir encore
+garder les petits-enfants et ne pas peser. Nous misons toute la valeur
+d'une vie sur « a-t-on besoin de moi ? ». Dès que personne n'a plus
+besoin de nous, on ressemble à un talon de billet périmé, sans savoir où
+se ranger.
+
+L'IA arrive, et ce talon se déchire plus vite. Elle ne prend pas congé,
+ne se plaint pas, ne réclame pas de salaire, ne dort pas la nuit. Alors
+le monde entier demande : si l'IA sait tout faire, à quoi servent les
+humains ? La question porte encore sur la production. Mais avant
+d'interroger la machine, il y a une phrase qu'on nous a fourrée dès
+l'enfance : pourquoi faut-il être « utile » pour avoir le droit de vivre
+? Le choc a d'abord frappé les jeunes : en août 2026, le Stanford
+Digital Economy Lab a constaté que, dans les métiers fortement exposés à
+l'IA, l'écart d'emploi des jeunes travailleurs s'était creusé jusqu'à
+environ 19 %.#footnote[Stanford Digital Economy Lab, #emph[Canaries],
+août 2026, https:\/\/digitaleconomy.stanford.edu/news/canariesaug26.]
+
+=== L'aune de l'utilité
+<laune-de-lutilité>
+Faire du travail une morale est une affaire récente. Weber raconte dans
+#emph[L'Éthique protestante et l'esprit du capitalisme] : les
+calvinistes croyaient que le travail, l'économie, la fidélité à la
+vocation étaient les signes du salut. Ils travaillaient sans relâche
+sans oser jouir, mettaient l'argent dans la production et engendraient
+justement la « cage de fer » du capitalisme. Le monde était fait pour
+travailler à la gloire de Dieu. Ensuite Dieu a quitté la scène, le
+travail est resté, devenu l'aune qui juge si un homme vaut quelque
+chose.
+
+Plus loin encore, « seul celui qui travaille tous les jours est un
+honnête homme » est plus tardif. Les chasseurs-cueilleurs n'avaient pas
+d'horaires fixes. Ils cherchaient leur nourriture selon la saison et
+l'occasion \; certaines études disent que leur temps de quête directe
+était plus court que celui de l'ouvrier d'usine, mais il fallait aussi
+transformer la nourriture, réparer les outils, garder les enfants, se
+déplacer. La thèse de la « société d'abondance originelle » reste
+discutée et ne doit pas devenir un mythe romantique. Pourtant les
+horaires fixes, le week-end et la frontière entre jours de travail et
+jours de repos sont bien des produits de l'ère
+industrielle.#footnote[Marshall Sahlins, #emph[Stone Age Economics]
+(1972), « The Original Affluent Society » \; sur le débat et les
+nouvelles données, voir #emph[PNAS] 2019, « Work Time and Market
+Integration in the Original Affluent Society »,
+https:\/\/www.pnas.org/doi/full/10.1073/pnas.1906196116.]
+
+Mais les idées poussent sur la violence : les enclosures chassent les
+paysans de la terre, les Factory Acts, les workhouses et la faim les
+poussent dans l'atelier. Il faut d'abord que la force de travail soit
+forcée de se vendre pour que le pasteur puisse commodément louer le
+travail. Paul Lafargue réclamait, contre ce sermon, le #emph[Droit à la
+paresse]. La paresse n'était chez lui ni vice ni privilège, mais une
+revendication.
+
+L'aune n'a pas changé, la manière de la tenir change sans cesse. Le
+fordisme et l'emploi à vie japonais font du travail une pièce mesurable.
+La cogestion allemande et la négociation nordique ont arraché aux
+travailleurs un peu de pouvoir de négociation. L'économie de plateforme
+et le travail à la tâche assisté par l'IA ramènent le paiement à la
+pièce, à la seconde, à la course. Pour l'individu, il s'agit toujours de
+convertir le temps en salaire et de prendre le corps pour dernier gage.
+
+Une fois l'aune laissée là, elle ne mesure plus seulement la production,
+elle mesure les personnes. On demande au chômeur « pourquoi tu ne
+cherches pas quelque chose à faire ? », à celle qui s'occupe d'un vieux
+« est-ce que ça compte comme un travail ? ». Le travail est passé de
+moyen de vivre à preuve d'identité, puis à raison de se justifier auprès
+d'autrui. Quand l'IA prend en charge beaucoup de « choses », tous ceux
+qui restent risquent de se sentir redevables au corps social d'une
+explication.
+
+Zhuangzi avait déjà dit l'utilité de l'inutile. Il raconte l'histoire
+d'un charpentier et d'un chêne : le charpentier trouve l'arbre bon à
+rien, bois à bateau qui coulerait, à cercueil qui pourrirait, à meuble
+qui casserait, et ne lui accorde pas même un regard \; justement parce
+que personne ne le trouve utile, il pousse jusqu'à abriter plusieurs
+milliers de bœufs et devient l'arbre sacré du
+village.#footnote[#emph[Zhuangzi], « Le monde des hommes », chapitre «
+L'arbre du charpentier » \; voir Chen Guying, #emph[Zhuangzi jinzhu
+jinyi], Zhonghua shuju, 1983 et rééditions.] Zhuangzi s'en sert pour
+dire que l'homme ne connaît que l'utilité de l'utile et oublie que
+l'inutile a la sienne. Mais l'inutile de Zhuangzi est la sauvegarde d'un
+arbre en temps de désordre : n'être pas coupé, c'est déjà gagner. Il ne
+demandait pas de quoi mange un arbre qu'on ne coupe pas. Aujourd'hui, la
+réponse ne peut pas s'arrêter à « comment un arbre esquive la hache ».
+Il faut qu'elle descende à la société : peut-elle, par le calcul et les
+communs, garantir à chacun de quoi manger, se loger et voir un médecin
+sans qu'il ait d'abord à prouver qu'il est utile ?
+
+=== Le temps non programmé
+<le-temps-non-programmé>
+Quand le travail n'est plus preuve d'identité, l'éducation doit sortir
+des comptes du « capital humain ». L'école d'aujourd'hui note et classe
+dès le premier jour, comme si l'on n'étudiait que pour se vendre plus
+tard au bon prix. Un précepteur-IA peut suivre les progrès de chaque
+enfant avec une clarté parfaite, et le ranger plus tôt entre « qui y
+arrivera » et « qui n'y arrivera pas ». Si l'on se contente de fourrer
+dans la classe une IA meilleure aux examens, l'école éliminera plus tôt
+et plus précisément. Ce qui mérite vraiment qu'on y passe du temps, ce
+sont les savoirs dont l'utilité ne se voit pas tout de suite : pourquoi
+la pierre s'effrite, ce que signifie le « Retour, retour ! » des poèmes
+de Tao Yuanming. Bourdieu et Passeron ont montré comment l'école
+reproduit la société en transmettant un héritage culturel déguisé en
+mérite \; Rancière rappelle que l'égalité n'est pas un but lointain mais
+la présupposition de tout enseignement. La laïcité républicaine
+française a fait de l'école un lieu de formation du jugement, non une
+simple agence d'embauche.
+
+Dans la ville, il peut y avoir des écoles du soir sans diplôme, qui
+enseignent à réparer un vélo et aussi le latin. On peut aussi ouvrir un
+compte d'apprentissage pour adultes, versant chaque année une somme
+dépensable seulement en cours, livres et professeurs, sans mener à un
+diplôme ni devoir entrer dans un CV. Certains apprennent la comptabilité
+pour gagner plus, d'autres la menuiserie pour faire une petite table à
+leur petite-fille, d'autres lisent à quarante ans pour la première fois
+le #emph[Classique des vers] (#emph[Shijing]). Si l'étude ne servait
+qu'à être « plus utile », l'IA en saurait toujours plus vite que nous.
+Si les humains s'assoient encore pour apprendre, c'est le plus souvent
+parce que la chose vaut pour elle-même.
+
+Même le temps du sommeil a été arrangé. Dans l'Europe de l'Ouest
+préindustrielle, beaucoup dormaient en deux temps : réveillés après le
+premier sommeil, ils vaquaient à leurs affaires, parlaient, priaient,
+écrivaient des poèmes, puis se rendormaient. Le sifflet de l'usine et le
+couperet de l'horloge ont recoupé la nuit. Le sommeil est devenu peu à
+peu un seul bloc. Quand on dit aujourd'hui qu'une personne a un sommeil
+irrégulier, cette « régularité » a le plus souvent été laissée par
+l'usine, l'école et le travail posté. Si l'IA libère vraiment les gens
+du travail posté, elle devrait d'abord leur rendre le droit d'organiser
+leur sommeil et leur veille.#footnote[A. Roger Ekirch, #emph[At Day's
+Close: Night in Times Past], W. W. Norton, 2005 \; « Sleep We Have Lost
+», #emph[American Historical Review] 106(2), 2001 \; sur le sommeil
+segmenté, voir #emph[Medical History], 2023.]
+
+Le temps libre hors travail a toujours été traité comme une brèche à
+remplir. Si quelqu'un va au cinéma un mardi matin, ou regarde deux
+heures les nuages sur son balcon, un blanc s'ouvre dans l'emploi du
+temps, comme s'il devait quelque chose. L'État-providence passait l'«
+oisiveté » pour de la paresse et l'« emploi » pour le billet d'entrée
+dans la citoyenneté. Quand les machines auront fini le travail, la
+société devra apprendre à tolérer une vaste étendue de temps non
+programmé. Tolérer, c'est donner de l'air, non faire l'aumône. Ne pas
+être programmé n'oblige pas à une dette envers la société.
+
+Pascal disait que le divertissement nous empêche de regarder en face
+notre condition. Les emplois du temps d'aujourd'hui font mieux : ils
+nous empêchent même de sentir le vide qu'ils recouvrent. Un enfant dit «
+je m'ennuie », et l'adulte lui colle aussitôt un écran ou un cours en
+ligne. Dès qu'un être humain s'arrête, on dirait qu'il est en panne. Or
+certaines idées surgissent justement quand il n'y a rien à faire :
+regarder fixement tout un après-midi, comprendre soudain un problème, ou
+avoir envie de téléphoner à un ami perdu de vue. L'IA peut bourrer le
+temps. Elle peut aussi le vider. La différence est de savoir qui définit
+« à quoi doit servir cette heure ». À ne regarder que le rendement, même
+le repos devient performance.
+
+Le temps libre d'aujourd'hui n'est pas encore à la disposition de
+l'individu : la plateforme l'a déjà programmé. Douyin a fait de la vidéo
+courte un compteur : un geste du doigt, la suivante. Encore un, la
+suivante. ByteDance a branché cette machine sur le drame court et en a
+tiré Hongguo : un épisode de quelques minutes, la fin coupée à la
+seconde où le héros va renverser la situation, lecture automatique de
+l'épisode suivant, plus besoin de lever le doigt. En novembre 2026,
+Hongguo comptait 224 millions d'utilisateurs actifs par jour, chacun y
+passait 173 minutes par jour en moyenne. Les cinq premiers du classement
+d'octobre étaient tous des drames courts générés par IA.#footnote[CICC
+(中金公司), #emph[Référence applications de l'IA (8) : les drames courts
+par IA], 17 décembre 2026, cité par ITHome (IT之家),
+https:\/\/www.ithome.com/1/043/507.htm \; Yicai (第一财经), « Hengdian
+sous le choc de l'IA : les visiteurs font la queue pour tourner, le
+salaire journalier des réalisateurs a fondu », 11 novembre 2026,
+https:\/\/www.yicai.com/news/103436410.html \; 36Kr (36氪), « 800
+millions de personnes regardent des drames courts, ceux qui jouent
+vendent du thé au citron », 3 décembre 2026,
+https:\/\/36kr.com/p/4095958565733128 \; Administration nationale de la
+radio et de la télévision, « Nouvelle campagne de régulation des
+micro-drames », 6 novembre 2026,
+https:\/\/www.nrta.gov.cn/art/2026/11/6/art\_114\_74410.html \; Beijing
+News (新京报), « Hongguo a retiré 85 000 micro-drames irréguliers », 10
+décembre 2026,
+https:\/\/www.bjnews.com.cn/detail/1796913842129426.html.]
+
+De l'autre côté de l'écran, Hengdian s'est refroidi le premier. Les
+équipes de drames courts en chair et en os ont chuté de 60 à 70 % par
+rapport au sommet, le salaire journalier des réalisateurs a été coupé de
+moitié. Certains ont vendu du thé au citron, certains groupes d'annonces
+de tournage ne comptent plus qu'une vingtaine d'actifs. Les drames
+courts par IA montent encore : réincarnation, vengeance, PDG, revanche,
+plus c'est absurde plus on clique \; plus de 200 000 titres en ligne,
+moins de 5 pour mille dépassent les 100 millions de vues.
+L'Administration nationale de la radio et de la télévision a lancé en
+novembre une nouvelle campagne de régulation ciblée, épinglant la
+vulgarité, l'homogénéisation et le rebond favorisé par l'IA. Au 10
+décembre, Hongguo avait retiré 85 000 drames courts irréguliers. Une
+fois la fournée retirée, le lendemain on peut en générer une autre. L'IA
+a ramené le coût de tournage presque à zéro et fait de l'«
+invraisemblable » une chaîne de production. En décembre de la même
+année, la Fédération internationale des acteurs (FIA) a interrogé 183
+professionnels de l'animation : près de quatre sur dix disent que l'IA a
+déjà réduit le travail.#footnote[FIA, #emph[ANIMA Report: AI Hands],
+décembre 2026,
+https:\/\/fia-actors.com/wp-content/uploads/2026/12/ANIMA\_Report\_AI\_Hands\_A4\_2026927-2.pdf.]
+
+La main-d'œuvre économisée n'est pas devenue temps libre. Les acteurs
+ont perdu leur travail, les spectateurs deux heures et plus, la
+plateforme 173 minutes de présence en plus. De Douyin à Hongguo, ce qui
+change seulement, c'est que le drame est plus long, le crochet plus
+dense, le visage généré. Ce qui ne change pas, c'est qui détient la
+plateforme, qui prend le temps du spectateur, puis convertit le temps de
+l'acteur en coût.
+
+=== Le territoire dans l'écran
+<le-territoire-dans-lécran>
+L'humanité vit déjà dans l'écran. Jeux, forums, fanfictions, cultures de
+l'animé et du manga, idoles virtuelles, VTubers : à la fois
+divertissement et lieux où beaucoup apprennent à parler, se font des
+amis, sont vus. En 2025, le marché japonais de l'animation a atteint
+environ 4 400 milliards de yens, dont 60 % de recettes étrangères. Dans
+les concerts de chanteurs virtuels, les bâtons lumineux et les larmes du
+public sont réels. Ceux qui rient des « personnages en papier » doivent
+d'abord expliquer pourquoi la tragédie de la scène fait pleurer. La
+vérité du sentiment ne dépend pas de la température de
+l'autre.#footnote[NHK WORLD-JAPAN, « Japanese anime market hits record
+high in 2025 », 1er novembre 2026,
+https:\/\/www3.nhk.or.jp/nhkworld/news/20261101de69047/ \; données
+préliminaires de l'Association japonaise de l'animation, #emph[Rapport
+sur l'industrie de l'animation 2026].] Quand l'IA prendra en charge la
+production matérielle, le temps libéré en poussera plus d'un à
+transporter une partie de sa vie à l'intérieur.
+
+La réalité virtuelle va-t-elle venir ? Elle viendra, mais n'imaginez pas
+« venir » comme un jour où le monde entier mettra simultanément un
+casque. Au troisième trimestre 2026, les expéditions de casques AR/VR
+avaient encore baissé de plus de 20 % en un an, et la VR pure n'en
+représente qu'une part infime. Ce qui monte vite, ce sont les lunettes
+XR plus légères, dont les expéditions ont augmenté de 70 % sur un an.
+IDC prévoit un vrai rebond seulement en 2027, puis une croissance
+annuelle composée d'environ 38 % jusqu'en 2030. Ce ne sont que des
+prévisions, à vérifier selon le matériel et les contenus. La VR poussera
+plutôt lentement depuis les jeux, l'éducation, la collaboration à
+distance, les spectacles virtuels, le contenu pour adultes. Elle ne
+remplacera pas la rue en une nuit. Poids, autonomie, prix, gêne sociale
+: si l'une de ces portes ne s'ouvre pas, elle restera encore quelques
+années dehors.#footnote[IDC, « Augmented and Virtual Reality Headsets:
+Display Glasses Overtake Headsets as Quest Demand Slumps », mis à jour
+le 18 décembre 2026,
+https:\/\/www.idc.com/tech-market-trends/augmented-and-virtual-reality-headsets/.]
+
+L'IA abaisse à nouveau le seuil. Autrefois, bâtir une ville explorable
+demandait modélisation, textures, scripts, une équipe \; en 2026, Genie
+4 de DeepMind génère déjà, à partir d'une invite textuelle ou d'une
+image, un monde 3D réaliste explorable et modifiable en temps réel \;
+Roblox prévoit d'essayer au premier semestre 2027 des jeux multijoueurs
+réalistes à partir de modèles du monde vidéo. Le monde deviendra moins
+cher et plus nombreux. Quand il y en aura trop pour choisir, les
+algorithmes de recommandation, les portes des plateformes et le pouvoir
+de modération vaudront plus que « fabriquer un monde ».#footnote[Google
+DeepMind, « Genie 4 », https:\/\/deepmind.google/models/genie/ \; Roblox
+Corporation, Q3 2026 Shareholder Letter, 29 octobre 2026.]
+
+Ces mondes ont aussi leur souveraineté et leurs règles. L'OASIS de
+#emph[Ready Player One] est construit par une société, puis un concours
+décide à qui il appartiendra \; Aincrad dans #emph[Sword Art Online]
+fait de « mourir dans le jeu » une mort réelle. Les deux œuvres ont des
+prémisses différentes, mais tournent toutes deux autour du droit
+d'administration : qui modifie la règle tient la souveraineté suprême.
+La plateforme a sa monnaie, son identité, ses règles, ses tribunaux et
+ses impôts. L'utilisateur croit emménager dans un nouveau monde, il paie
+en réalité un loyer sur le terrain d'un autre. Si les mondes virtuels ne
+sont bâtis que par quelques sociétés, même « changer de monde »
+ressemble à un déménagement dont les bagages restent aux mains de la
+plateforme.
+
+Ce qui compte dans le virtuel est encore qui possède les serveurs et les
+règles, si le compte et les œuvres peuvent être emportés, si
+l'utilisateur a un recours et une sortie quand la plateforme ferme. Ces
+questions ne sont pas plus légères que celles d'une ville réelle. On
+peut y vivre une vie véritable. Mais ce monde-là doit d'abord être
+alimenté en électricité.
+
+=== La présence
+<la-présence>
+Le soin sera d'abord repris en partie par l'IA, difficilement en entier.
+L'IA mesure la température, prépare les médicaments, rappelle de changer
+de position, enregistre vingt-quatre heures sur vingt-quatre la
+respiration et le pouls, transforme la parole d'une personne âgée en
+sous-titres. Bien fait, cela libère le soignant de l'épuisement. Mais
+certaines choses ne peuvent être faites que par un humain : tenir une
+main qui tremble, continuer à appeler par son nom celui qui
+s'embrouille. Ces choses ne produisent rien, ne se standardisent pas \;
+seul celui qui est présent peut les faire sur place.
+
+Le fardeau est déjà là. L'ONU prévoit qu'à la fin des années 2070 les
+plus de 65 ans seront 2,2 milliards et dépasseront les moins de 18 ans
+\; ONU Femmes disait en 2026 que les femmes consacrent chaque jour 2,5
+fois plus de temps que les hommes aux tâches domestiques et au soin
+gratuit.#footnote[UN DESA, #emph[World Population Prospects 2024] \; UN
+Women, #emph[The Gender Snapshot 2026].]
+
+Le soin devrait donc être compté comme un travail à part entière, payé,
+avec congés et remplaçant possible. Le compte de calcul citoyen et le
+dividende de civilisation peuvent donner à chacun les moyens de prendre
+congé pour s'occuper de ses parents, sans répondre aux messages du
+travail au chevet. C'est ce qu'il faut arracher dès maintenant : le
+soignant ne peut travailler par amour pour rien. Mais ces institutions
+n'achètent pas la « présence ». Qu'un proche prenne trois jours pour
+rester au chevet, c'est déjà tout ce qu'une famille peut donner. La
+société peut faire en sorte que plus de gens puissent s'offrir ces trois
+jours, et ne pas refiler le soin à quelqu'un qui n'a pas le choix.
+L'État-providence n'achète pas l'amour, mais il peut donner le loisir
+d'aimer, sans perdre toute sa vie à s'occuper d'un proche. Le salariat
+n'est aussi qu'une transition. Tant que le soin doit se vendre contre de
+l'argent, l'amour reste enfermé dans le gagne-pain. Plus loin, le soin
+devrait être pris en charge en commun par la société, sans répartir
+selon celui qui gagne le plus qui mérite d'être soigné.
+
+L'IA peut estimer la durée de vie avec précision, surveiller
+vingt-quatre heures sur vingt-quatre au chevet le pouls et la tension,
+et même prédire le temps qu'il reste, avec une fourchette approximative.
+Mais elle ne peut décider à la place d'une personne : les derniers
+jours, tubes ou retour à la maison \; jusqu'où réanimer est « faire tout
+son possible », à partir de quand c'est une torture. Quand dire la
+vérité au malade, quand le laisser dormir une nuit d'abord. Médecins et
+famille peuvent conseiller, l'algorithme étaler les probabilités \;
+celui qui doit signer doit encore s'asseoir un moment dans le couloir
+avant de prendre le stylo.
+
+La manière dont une société traite ses vieux finit par façonner sa
+propre vieillesse. Retraites et soin sont nécessaires, mais on ne peut
+réduire la personne à un « objet de soins ». Un vieux veut aussi aller
+au marché, apprendre à l'enfant du voisin à réparer des choses, qu'on
+lui pose une question encore sans réponse, ou vivre un amour peu
+convenable. Mettre tous les vieux dans une institution propre,
+distribuer les médicaments à l'heure, vivre proprement : c'est peut-être
+un soin correct, c'est très loin d'une bonne vie. Une personne tombe
+malade, ralentit, oublie, meurt. L'IA peut lui rappeler ce qu'elle a
+mangé dans la journée, mais elle ne peut hocher la tête à sa place pour
+la prochaine réanimation ni secouer la tête pour rentrer chez elle.
+
+=== Permettre l'échec
+<permettre-léchec>
+Ne pas travailler n'oblige pas à rentrer chez soi. La citoyenneté ne
+doit pas être liée seulement à « combien tu as payé d'impôt, combien tu
+as travaillé ». On peut participer au débat budgétaire de son quartier,
+siéger un an à l'assemblée citoyenne tirée au sort, adopter un tronçon
+de rivière, ou manifester pour une règle dont on ne profitera pas
+forcément. Ces activités ne produisent pas de PIB, mais composent
+l'autogouvernement d'une société. Si les services publics remplacent
+toute participation par « cliquez oui en ligne », on se réduit peu à peu
+à l'état de client, et l'on s'éloigne du citoyen.
+
+La vie publique a besoin de lieux réels. Cuisines collectives, salles de
+délibération et écoles du soir doivent être gratuites, sans avoir à
+prouver qu'on consomme. Il faut une porte, des tables, des chaises, de
+l'eau chaude, quelqu'un pour les faire vivre, mais pas d'objectifs de
+fréquentation. Ce qu'on apprend dans la vie publique, c'est à mener une
+affaire avec quelqu'un qui n'est pas d'accord. Ce savoir est plus proche
+du fondement de la liberté que n'importe quelle clause.
+
+La vie publique demande qu'on ose parler, et qu'on permette d'oser
+perdre. On n'ose essayer que si l'on ne craint pas de perdre. Les
+employeurs d'autrefois inscrivaient sur le CV une start-up ratée, une
+période creuse, comme si un faux pas dévaluait à jamais. Quand l'IA
+prendra beaucoup de postes, cette « peur de perdre » coûtera plus cher :
+si quelqu'un mise toute sa vie sur un emploi, il n'a plus rien quand
+l'emploi disparaît. À l'inverse, si le minimum vital, le logement et la
+santé sont assurés, il peut apprendre un métier nouveau, faire une chose
+qui ne réussira peut-être pas en trois ans. En cas d'échec, il rentre
+manger, et recommence demain.
+
+La société doit aussi permettre les choses « inutiles ». Une route qui
+n'aboutit pas, un livre que personne n'achète : en termes de production,
+c'est une perte \; en termes d'une vie humaine, c'est la preuve que
+quelqu'un a vécu sérieusement à un moment. Si chaque centime doit
+demander « combien de PIB cela produit ? », tout ce qui est lent,
+biaisé, invisible pendant longtemps ne pourra être porté que par des
+individus avec leur vie, ou ne sera pas fait du tout. Le dividende de
+civilisation et le fonds d'opportunité doivent faire passer le prix de
+l'échec de « ruiner une vie » à « perdre quelques années », pour que les
+gens ordinaires aussi aient qualité pour prendre des risques.
+
+=== Une autre écriture des comptes
+<une-autre-écriture-des-comptes>
+Autrefois, le sens de la vie était souvent fourni de l'extérieur : la
+religion expliquait pourquoi l'on souffre, l'État indiquait vers quel
+but lutter, l'unité de travail décidait si l'on était encore utile après
+la retraite. Aujourd'hui tout cela se desserre. L'IA ne peut pas non
+plus annoncer comme un oracle « voilà ce que tu dois faire de ta vie ».
+Cela inquiète, et c'est aussi une part de la liberté. Les figures du
+sens diffèrent : élever des enfants, passer sa vie dans un laboratoire,
+ou aller chaque année voir les oiseaux dans la même montagne. La vie n'a
+pas de grille de notation unique, et n'a pas besoin de l'approbation de
+quiconque. Le sens peut être privé, mais la vie exige des conditions
+communes : air, eau, routes, confiance mutuelle, et un temps que
+personne ne dispose arbitrairement.
+
+Autrefois, on réduisait un homme à quelques lignes de CV : année du
+diplôme, entreprise, poste atteint, salaire, date de retraite. Quand
+l'IA aura relevé le seuil du « savoir travailler », ce CV rendra de plus
+en plus de gens superflus. Changeons d'écriture : notons ce qu'il a
+appris, ce qu'il a fait, qui il a aimé, les choses qui ne se
+convertissent pas en salaire, et aussi ses échecs et ses changements
+d'avis.
+
+Une vie n'a pas besoin de gagner d'abord un billet d'« utilité » pour
+avoir le droit de s'asseoir à table. #strong[Un être humain n'a pas
+besoin de prouver qu'il est utile pour avoir le droit de vivre.] Cette
+phrase doit passer dans les institutions. Elle exige de reprendre au
+compte du profit le temps économisé, et que les conditions de production
+n'appartiennent plus à quelques-uns. Quand les machines auront fini le
+travail, l'humain n'aura plus à tendre un CV en attente d'approbation :
+les jours devant lui sont à lui.
+
+== Annexe I · Déclaration de souveraineté algorithmique
+<annexe-i-déclaration-de-souveraineté-algorithmique>
+La souveraineté appartient au peuple. La gouvernance quotidienne est
+confiée à l'exécution algorithmique. Le pouvoir constituant, le veto
+final et le droit de sortie restent entre les mains des humains.
+Traduire « équité », « efficience », « avenir » en fonction-objectif et
+en contraintes est un pouvoir de traduction distinct, qui doit s'exercer
+publiquement. La version adverse est publiée dans le même document.
+
+L'algorithme a un mandat, le pouvoir a un terme. À l'échéance,
+l'autorisation doit être confirmée à nouveau \; en cas d'erreur de
+jugement, d'interruption du service, de rejet de l'audit, ou de mise à
+jour silencieuse du modèle franchissant une limite, la phase suivante
+est automatiquement gelée, et le budget, le modèle et le personnel
+reviennent aux humains. Le dégel passe par un audit indépendant et
+l'assemblée citoyenne tirée au sort. Si le même accident se répète, on
+retire le dernier pouvoir remis lors de la phase précédente.
+
+Fonction-objectif, contraintes et pondérations sont des annexes de la
+constitution. Chaque changement de pondération du modèle équivaut à une
+révision : d'abord publication, puis audition, avec possibilité de
+retour en arrière. Le capital peut avoir des applications, une marque et
+des actions. Il ne peut détenir en même temps les modèles, l'énergie,
+les entrées de paiement et le tribunal qui l'audite. Les modèles de
+base, le réseau public de calcul et le principal trust de données sont
+des communs inaliénables. Les sociétés privées ne font que soumissionner
+des droits d'exploitation limités et révocables. À l'expiration de la
+propriété intellectuelle, les poids doivent être ouverts, ou du moins
+une interface auditable.
+
+Le citoyen peut sortir de certaines catégories d'entraînement de
+données, et passer avec ses données, sa mémoire et son solde de calcul à
+un autre modèle certifié, les frais et délais étant fixés par la loi.
+Une collectivité peut aussi sortir d'une compétence algorithmique ou
+adhérer à une autre charte, à condition de solder les biens publics,
+l'assiette fiscale et les frais de coordination \; en cas de désaccord,
+l'assemblée citoyenne tirée au sort tranche, la décision est annoncée à
+l'avance, et l'on bascule après la passation achevée.
+
+La surveillance ne peut avoir qu'un seul œil. Il faut au moins deux
+modèles, indépendants l'un de l'autre, alimentés par des données et des
+puissances de calcul de sources différentes \; en cas de désaccord, le
+rapport dissident est publié avec l'autre. Un office indépendant d'audit
+algorithmique, l'assemblée citoyenne tirée au sort et un tribunal des
+recours algorithmiques veillent chacun sur un segment. Le budget, le
+personnel et les jeux de tests de l'office d'audit ne sont pas contrôlés
+par le service audité. Pour une décision défavorable à une personne,
+c'est le système qui apporte la preuve, conserve des journaux lisibles,
+donne des motifs vérifiables, corrige et indemnise dans un délai fixé \;
+lorsqu'il s'agit de liberté individuelle et de droits fondamentaux, un
+jury humain tranche en dernier ressort.
+
+Le trust des communs de civilisation tire ses revenus de la taxe sur le
+calcul, des rentes des fréquences et de l'énergie, et des rendements des
+données publiques. Il les verse par tête, sans condition,
+automatiquement. Le plancher de la formule de versement est inscrit dans
+la constitution. Toute réduction doit être approuvée deux fois, par
+l'assemblée citoyenne tirée au sort et par la cour constitutionnelle.
+C'est un retour de rente, non une aumône. Le compte de calcul du citoyen
+est alloué chaque mois, utilisable et revendable, non hypothécable sur
+l'avenir. Le fonds de naissance et le compte d'opportunité s'occupent du
+point de départ, non du point d'arrivée.
+
+Les systèmes de compagnie et de soin ont un devoir fiduciaire envers
+l'utilisateur. Ils ne doivent pas exploiter la solitude, le deuil et les
+mineurs par le temps passé et le renouvellement. La mémoire et les
+conversations sont exportables, transférables, effaçables, le dossier de
+personnalité suit la personne, le service est résiliable, et toute mise
+à niveau est annoncée à l'avance. Le modèle de compagnie de base est
+fourni par le bien public. Le service privé peut être vendu plus cher,
+mais il ne peut retenir la mémoire des gens sur son bilan.
+
+Chaque autorisation a une date d'échéance. Chaque génération a le droit
+de refaire la constitution. La constitution est réexaminée une fois par
+génération. Un nombre suffisant d'électeurs peut, par pétition, ouvrir
+une assemblée constituante par anticipation. L'assemblée citoyenne tirée
+au sort et la cour constitutionnelle peuvent suspendre ou remplacer le
+modèle principal selon la procédure légale. L'IA n'a pas besoin d'être
+omnisciente ni toute-puissante, ni d'aimer comme un dieu \; que la
+décision se remonte jusqu'à la règle et au journal, que l'erreur soit
+corrigée par quelqu'un et indemnisée par quelqu'un, et que le soin
+apporté aux gens ne les retienne pas prisonniers : cela suffit.
+
+== Annexe II · Références citées
+<annexe-ii-références-citées>
+Les citations, les données et les développements mathématiques et sur
+les modèles de novembre--décembre 2026 sont principalement donnés dans
+les notes de bas de page. On ne trouve ici que les ouvrages nommés dans
+le texte, directement paraphrasés ou servant d'arrière-plan
+argumentatif, sans déployer toute la bibliographie connexe. Les chiffres
+des annonces des fabricants en 2026 valent comme relevé daté, non comme
+évaluation indépendante.
+
+#strong[Textes anciens et sources chinoises]
+
+- #emph[Livre des rites], « Li Yun » (《礼记·礼运》).
+- #emph[Zhuangzi], « Le monde des hommes » (《庄子·人间世》) \; Chen
+  Guying, #emph[Zhuangzi jinzhu jinyi], Zhonghua shuju, 1983 et
+  rééditions.
+- Feng Ji, « La question la plus importante de l'ère post-IA » (《后 AI
+  时代最重要的问题》), 27 novembre 2026,
+  https:\/\/mp.weixin.qq.com/s/Cx4glqRTxpIbUv6MiAA-9w
+
+#strong[Philosophie politique, théorie sociale et économie]
+
+- Platon, #emph[Le Banquet] et #emph[La République].
+- Hobbes, #emph[Léviathan] (1651) \; éd. Noel Malcolm, Oxford University
+  Press, 2012.
+- Tocqueville, #emph[De la démocratie en Amérique] (1835/1840).
+- Marx, #emph[Grundrisse] (1857--1858) \; #emph[Le Capital], livre I.
+- Weber, #emph[L'Éthique protestante et l'esprit du capitalisme]
+  (1904--1905).
+- Erich Fromm, #emph[L'Art d'aimer] (1956).
+- Iris Murdoch, #emph[The Sovereignty of Good] (1970).
+- Simone Weil, #emph[Lettre à Joë Bousquet] (1942) \; trad. angl. dans
+  #emph[Waiting for God], trans. Emma Craufurd, Harper & Row, 1951.
+- Anders Nygren, #emph[Agape and Eros] (1930/1932).
+- Philip Pettit, #emph[Républicanisme. Une théorie de la liberté et du
+  gouvernement] (éd. orig. 1997 \; trad. fr. 2003).
+- James C. Scott, #emph[Seeing Like a State], Yale University Press,
+  \1998.
+- F. A. Hayek, « The Use of Knowledge in Society », #emph[American
+  Economic Review] 35(4), 1945 : 519--530.
+- J. M. Keynes, « Economic Possibilities for our Grandchildren », 1930.
+- K. J. Arrow, #emph[Social Choice and Individual Values], Wiley, 1951.
+- A. Sen, « The Impossibility of a Paretian Liberal », #emph[Journal of
+  Political Economy] 78(1), 1970 : 152--157.
+- A. E. Roth, T. Sönmez et M. U. Ünver, « Kidney Exchange »,
+  #emph[Quarterly Journal of Economics] 119(2), 2004 : 457--488.
+- F. E. Kydland et E. C. Prescott, « Rules Rather than Discretion »,
+  #emph[Journal of Political Economy] 85(3), 1977 : 473--491.
+- K. Rogoff, « The Optimal Degree of Commitment to an Intermediate
+  Monetary Target », #emph[Quarterly Journal of Economics] 100(4), 1985
+  : 1169--1189.
+- P. T. Leeson, « The Calculus of Piratical Consent: The Myth of the
+  Myth of Social Contract », #emph[Public Choice] 139 (2009) : 443--459.
+- A. Cirone et B. Van Coppenolle, #emph[Political Lotteries and
+  Democracy], Cambridge University Press, 2026.
+- M. C. Molinari, « How the Republic of Venice Chose Its Doge: Lot-Based
+  Elections and Supermajority Rule », #emph[Constitutional Political
+  Economy] 31 (2020) : 169--187.
+- A. R. Ekirch, #emph[At Day's Close: Night in Times Past], W. W.
+  Norton, 2005.
+
+#strong[Sources françaises citées dans cette édition]
+
+- Étienne de La Boétie, #emph[Discours de la servitude volontaire]
+  (1576).
+- Michel de Montaigne, #emph[Essais], livre I, chap.~« De l'amitié »
+  (1580).
+- Montesquieu, #emph[De l'esprit des lois] (1748).
+- Blaise Pascal, #emph[Pensées] (éd. posthume, 1670).
+- Claude-Henri de Saint-Simon, #emph[Du système industriel]
+  (1821--1822).
+- Charles Fourier, #emph[Théorie des quatre mouvements] (1808).
+- Pierre-Joseph Proudhon, #emph[Qu'est-ce que la propriété ?] (1840).
+- Paul Lafargue, #emph[Le Droit à la paresse] (1880).
+- Pierre Bourdieu et Jean-Claude Passeron, #emph[Les Héritiers] (1964)
+  et #emph[La Reproduction] (1970).
+- Jacques Rancière, #emph[Le Maître ignorant] (1987).
+
+#strong[Anthropologie, évolution et histoire profonde]
+
+- J.-J. Hublin et al., « New Fossils from Jebel Irhoud, Morocco and the
+  Pan-African Origin of Homo sapiens », #emph[Nature] 546 (2017) :
+  289--292.
+- C. Boehm, #emph[Hierarchy in the Forest: The Evolution of Egalitarian
+  Behavior], Harvard University Press, 1999.
+- J. Woodburn, « Egalitarian Societies », #emph[Man] 17(3), 1982 :
+  431--451.
+- W. Jankowiak et E. Fischer, « A Cross-Cultural Perspective on Romantic
+  Love », #emph[Ethnology] 31(2), 1992 : 149--155.
+- M. Sahlins, #emph[Stone Age Economics], Aldine, 1972.
+- M. Mauss, #emph[The Gift] (1925). D. Graeber, #emph[Debt: The First
+  5,000 Years] (2011) \; E. Ostrom, #emph[Governing the Commons] (1990).
+- J. C. Scott, #emph[Against the Grain: A Deep History of the Earliest
+  States], Yale University Press, 2017.
+
+#strong[IA, alignement et gouvernance algorithmique]
+
+- Anthropic, « Claude Fable 5.2 and Claude Mythos 5.2 », 9 novembre
+  2026, https:\/\/www.anthropic.com/claude-fable-and-mythos-5-2
+- J. Pérez, P. Barceló et J. Marinkovic, « Attention is Turing-Complete
+  », #emph[JMLR] 22 (2021) : 1--35.
+- J. Kaplan et al., « Scaling Laws for Neural Language Models »,
+  arXiv:2001.08361, 2020.
+- J. Hoffmann et al., « Training Compute-Optimal Large Language Models
+  », arXiv:2203.15556, 2022.
+- J. Wei et al., « Emergent Abilities of Large Language Models »,
+  #emph[TMLR], 2022.
+- Y. LeCun, « A Path Towards Autonomous Machine Intelligence », 2022.
+- N. Bostrom, « The Superintelligent Will », #emph[Minds and Machines]
+  22(2), 2012 : 71--85 \; #emph[Superintelligence], Oxford University
+  Press, 2014.
+- S. M. Omohundro, « The Basic AI Drives », AGI-08, IOS Press, 2008.
+- E. Yudkowsky, #emph[Coherent Extrapolated Volition], Singularity
+  Institute, 2004.
+- D. Amodei et al., « Concrete Problems in AI Safety »,
+  arXiv:1606.06565, 2016.
+- B. Christian, #emph[The Alignment Problem], W. W. Norton, 2020.
+- C. O'Neil, #emph[Weapons of Math Destruction], Crown, 2016.
+- J. Bowlby, #emph[Attachment and Loss], vol.~1 : #emph[Attachment],
+  Basic Books, 1969. C. Hazan et P. Shaver, « Romantic Love
+  Conceptualized as an Attachment Process », #emph[Journal of
+  Personality and Social Psychology] 52(3), 1987 : 511--524 \; Sigmund
+  Freud, #emph[Au-delà du principe de plaisir] (1920).
+- DeepSeek-AI, « DeepSeek-R1 Incentivizes Reasoning in LLMs through
+  Reinforcement Learning », #emph[Nature] 645 (2025) : 633--638.
+- OpenAI, « GPT-6 Astra System Card », 3 septembre 2026 \; « CoT-Control
+  », arXiv:2603.05706, 5 mars 2026 \; « Introducing GPT-6.3 Astra », 11
+  décembre 2026.
+- Anthropic, « Safely Scaling Multi-Agent Teams with Claude Fable 5.2 »,
+  9 novembre 2026.
+- Stanford HAI, #emph[AI Index 2026], avril 2026,
+  https:\/\/hai.stanford.edu/ai-index/2026-ai-index-report \; METR, « Q4
+  2026 Capability Update », 20 novembre 2026,
+  https:\/\/metr.org/blog/2026-11-20-q4-2026-capability-update/.
+- Hugging Face, « State of Open Source: Fall 2026 »,
+  https:\/\/huggingface.co/blog/huggingface/state-of-os-hf-fall-2026.
+- Stanford HAI, « AI Hiring Tools Can Yield Racial Bias and Systemic
+  Rejection », 26 mai 2026,
+  https:\/\/hai.stanford.edu/news/ai-hiring-tools-can-yield-racial-bias-and-systemic-rejection
+  \; #emph[Nature], octobre 2026,
+  https:\/\/www.nature.com/articles/d41586-026-02954-y.
+- IEA, #emph[Powering Artificial Intelligence], 2026,
+  https:\/\/www.iea.org/reports/powering-artificial-intelligence \;
+  Moffatt v. Air Canada, 2024 BCCRT 149 \; Council of the EU, « AI Act
+  Timeline »,
+  https:\/\/www.consilium.europa.eu/en/policies/artificial-intelligence-act/timeline-artificial-intelligence/
+  \; European Commission, « AI Omnibus Enters into Force », 27 juillet
+  2026,
+  https:\/\/digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force.
+- #emph[Nature], 5 mars 2025,
+  https:\/\/www.nature.com/articles/s41586-025-08639-2 \; Mythic, «
+  Mythic Demonstrates Breakthrough », 9 décembre 2026,
+  https:\/\/www.mythic.ai/newsroom/mythic-demonstrates-breakthrough \;
+  Xindongxi (芯东西), 9 décembre 2026, https:\/\/zhidx.com/p/615494.html
+  \; 36Kr (36 氪), 14 décembre 2026,
+  https:\/\/www.36kr.com/p/4110088740193801.
+
+#strong[Cas et reportages]
+
+- BBC News, « Post Office scandal: The ordinary lives devastated by a
+  faulty IT system », 17 janvier 2024,
+  https:\/\/www.bbc.co.uk/news/business-67956962
+- GOV.UK, « Post Office Horizon financial redress data as of 30 October
+  2026 », 13 novembre 2026,
+  https:\/\/www.gov.uk/government/publications/post-office-horizon-financial-redress-and-legal-costs-data-for-2026/post-office-horizon-financial-redress-data-as-of-30-october-2026
+- Alaska Permanent Fund Corporation, rapports annuels et relevés de
+  dividende, https:\/\/apfc.org/
+- ABC News, « Replika users fell in love with their AI chatbot
+  companions. Then they lost them », 1er mars 2023,
+  https:\/\/www.abc.net.au/news/science/2023-03-01/replika-users-fell-in-love-with-their-ai-chatbot-companion/102028196
+- World Resources Institute, « The High Seas Treaty Is Now in Force.
+  What Will It Take to Make It Work? », 15 décembre 2026,
+  https:\/\/www.wri.org/insights/high-seas-treaty-explainer
+- World Bank Blogs, « Global Progress in Identification: 3 Findings from
+  the Latest Data », 30 octobre 2025.
+- TorrentFreak, « Anna's Archive Shuts Down Following Apparent
+  Enforcement Action », 16 décembre 2026 \; Publishers Weekly, « Court
+  Rules Against Anna's Archive in Copyright Lawsuit », 21 mai 2026.
+- Fortune, « Meet Elon Musk's AI Version of Universal Basic Income », 9
+  décembre 2026 \; World Economic Forum, « Elon Musk at Davos 2026 », 24
+  janvier 2026.
+- Reuters, « Mission Creep: FIFA's Embrace of Technology Backfires in
+  Controversy-Riven World Cup », 10 juillet 2026 \; #emph[Los Angeles
+  Times], « How VAR Became the 2026 World Cup's Biggest Villain », 12
+  juillet 2026.
+- NHK WORLD-JAPAN, « Japanese Anime Market Hits Record High in 2025 »,
+  1er novembre 2026 \; Roblox Corporation, Q3 2026 Shareholder Letter,
+  29 octobre 2026.
+- IDC, « Augmented and Virtual Reality Headsets: Display Glasses
+  Overtake Headsets as Quest Demand Slumps », mis à jour le 18 décembre
+  2026 \; Google DeepMind, « Genie 4 », 2026.
+- FIA, #emph[ANIMA Report: AI Hands], décembre 2026,
+  https:\/\/fia-actors.com/wp-content/uploads/2026/12/ANIMA\_Report\_AI\_Hands\_A4\_2026927-2.pdf
+  \; AP, « Google and Character.AI Settle Lawsuits over Teen Suicides
+  and Self-Harm », 7 janvier 2026 \; Kentucky Attorney General, 8
+  janvier 2026,
+  https:\/\/kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&prId=1857.
+- OMS, « Social Connection Linked to Improved Health and Reduced Risk of
+  Early Death », 30 juin 2025,
+  https:\/\/www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death.
+
+#strong[Tableaux du monde et données publiques]
+
+- World Bank, #emph[September 2026 Global Poverty Update],
+  https:\/\/blogs.worldbank.org/en/opendata/september-2026-global-poverty-update-from-the-world-bank--one-in
+  \; FAO, #emph[The State of Food Security and Nutrition in the World
+  2026],
+  https:\/\/www.fao.org/newsroom/detail/sofi-2026--hunger-not-inevitable--fao-says-as-global-hunger-report-shows-progress/en/.
+- ILO, #emph[Employment and Social Trends 2026],
+  https:\/\/www.ilo.org/publications/flagship-reports/employment-and-social-trends-2026
+  \; Oxfam, « Billionaire Wealth Jumps Three Times Faster in 2025 »,
+  janvier 2026,
+  https:\/\/www.oxfam.org/en/press-releases/billionaire-wealth-jumps-three-times-faster-2025-highest-peak-ever-sparking
+  \; OECD, #emph[What Is Driving Homelessness and Housing Exclusion in
+  OECD and EU Countries?], septembre 2026,
+  https:\/\/www.oecd.org/content/dam/oecd/en/publications/reports/2026/09/what-is-driving-homelessness-and-housing-exclusion-in-oecd-and-eu-countries\_7913ada9/773baca1-en.pdf.
+- V-Dem, #emph[Democracy Report 2026],
+  https:\/\/www.v-dem.net/news/press-release-democratic-backsliding-reaches-western-democracies-with-us-decline-unprecedented/
+  \; Freedom House, #emph[Freedom in the World 2026],
+  https:\/\/freedomhouse.org/article/new-report-global-freedom-declined-20th-consecutive-year-2025
+  \; Transparency International, #emph[CPI 2025],
+  https:\/\/www.transparency.org/en/news/cpi-2025-findings-insights-corruption
+  \; UNCTAD, #emph[A World of Debt 2026],
+  https:\/\/unctad.org/system/files/official-document/osginf2026d11\_en.pdf.
+- SIPRI, « Global Military Spending Rise Continues », 27 avril 2026,
+  https:\/\/www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge
+  \; UNEP, #emph[Adaptation Gap Report 2025],
+  https:\/\/www.unep.org/en/news-and-stories/press-release/slow-climate-adaptation-threatening-lives-and-economies
+  \; WHO, #emph[COVID-19 Long-Term Risk Assessment v10], 4 août 2026.
+- UN DESA, #emph[World Population Prospects 2024],
+  https:\/\/www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/key\_messages\_wpp\_2024\_20240709.pdf.
+  UN Women, #emph[The Gender Snapshot 2026],
+  https:\/\/www.unwomen.org/sites/default/files/2026-09/the-gender-snapshot-2026-en.pdf.
+- UNESCO, « Global Education Monitoring Report: Bullying », 6 novembre
+  2024 \; OECD, #emph[Bullying in Education], février 2026,
+  https:\/\/www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/bullying-in-education\_8e2a22d9/d9f8bd9f-en.pdf.
+
+#strong[Œuvres littéraires et audiovisuelles citées]
+
+- E. M. Forster, #emph[La Machine s'arrête] (#emph[The Machine Stops],
+  1909).
+- Isaac Asimov, #emph[I, Robot] (1950).
+- Stanley Kubrick et Arthur C. Clarke, #emph[2001 : L'Odyssée de
+  l'espace] (1968).
+- Kazuo Ishiguro, #emph[Klara and the Sun] (2021).
+- Film #emph[Her] (2013).
+- Série d'animation #emph[Neon Genesis Evangelion] (Hideaki Anno,
+  1995--1996).
+- Série d'animation #emph[Ghost in the Shell: Stand Alone Complex]
+  (2002--2005).
+- Reki Kawahara, #emph[Sword Art Online] (2002-- \; adaptation animée,
+  2012).
+- Ernest Cline, #emph[Ready Player One] (2011 \; film de Steven
+  Spielberg, 2018).
+

@@ -1,0 +1,2570 @@
+== A Note on the English Edition
+<a-note-on-the-english-edition>
+This is not a literal translation. It is a rewriting for
+English-language readers.
+
+Examples that only work for Chinese readers have been re-set, or paired
+with a Western analogue. The opening minister now sits in a
+Westminster-style parliament. The short-drama story runs through TikTok,
+Hongguo and the global vertical-drama boom. The chapter on transition
+draws on Porto Alegre, Iceland, Taiwan and India as well as China.
+Chinese classics are quoted in English; where a Western text makes the
+point more naturally, the Western text is used instead. The argument,
+the evidence and the 2026 record remain those of the Chinese edition.
+
+Two things have not been softened: AI should hold day-to-day authority
+over the highest decisions of politics and resource allocation. And the
+decisive question is not whether machines can think, but who owns them,
+who sets their goals, who can switch them off. The body follows the
+Chinese text from start to finish. The closing ten theses are the one
+addition.
+
+== Preface: To Whom Shall We Give the World?
+<preface-to-whom-shall-we-give-the-world>
+On 20 November 2026, in San Francisco, the mathematician Levent Alpöge
+announced a proof of the Riemann Hypothesis: 17.4 million lines of Lean
+code, checkable line by line, written in collaboration with
+Claude.#footnote[#emph[Nature], 25 November 2026; alpo.ge/remark.pdf.]
+The next day, two independent mathematical bodies confirmed that both
+statement and proof were correct.#footnote[#emph[Scientific American],
+20--21 November 2026; verification statement by the Lean and Mathlib
+communities.] No one has read the proof from end to end. Alpöge himself
+says there are parts of the mathematics he has not yet absorbed.
+
+So the old objection returned. AI, people said, is only a prodigious
+remix artist: it finds the tools human mathematicians built and
+assembles them. The objection is harder to answer than “it merely
+rearranges old material,” because it concedes search and combination and
+disputes only creation. In mid-December, a set of OpenAI manuscripts
+struck exactly there. Eight papers shared a new instrument called
+arithmetic tensor geometry.#footnote[OpenAI mathematics repository;
+#emph[Quanta], December 2026; Frontier Log, December 2026; Zaremba
+quoted in OfficeChai, 20 December 2026; ATG note at
+robertj1.com/ai4science/arithmetic-tensor-geometry.] With it, the same
+body of work handled the abc conjecture, the Beal conjecture, the
+extended Riemann Hypothesis and Schanuel's conjecture, and then the
+Birch--Swinnerton-Dyer rank conjecture. Some already call it the
+greatest mathematical tool of the century. It passes from one class of
+problem to another and remains usable; bricolage cannot produce that
+generality.
+
+Wojciech Zaremba, a co-founder of OpenAI, called it “the 37th move”: a
+move no human player would have seen. James Maynard, a Fields Medalist,
+said the Riemann work showed AI's creativity and mathematical
+taste.#footnote[OpenAI mathematics repository; #emph[Quanta], December
+2026; Frontier Log, December 2026; Zaremba quoted in OfficeChai, 20
+December 2026; ATG note at
+robertj1.com/ai4science/arithmetic-tensor-geometry.] The manuscripts are
+public. Some steps have passed formal verification. The argument has
+moved. The question now is whether humans can keep up with checking the
+work, not whether AI can do new mathematics.
+
+Mathematicians are changing their minds. Terence Tao said in 2022 that
+ChatGPT was “fluent in English and shallow in substance.” In 2023 he
+estimated that by about 2026 AI would be a reliable mathematical
+co-author. By February 2026 he admitted that the three-year-old forecast
+had been “almost on time”: its contribution was roughly that of a junior
+human collaborator. In May he told #emph[Nature] that it was
+“increasingly hard to deny that these tools can work,” and that
+mathematics was moving through the five stages of grief; denial was
+nearly over.#footnote[Terence Tao, collected AI views,
+teorth.github.io/tao-web/ai-views.html (10 December 2026).]
+
+Mathematics is where AI finds a foothold most easily, because every step
+can be machine-checked. That does not mean it will stop at the door. In
+the same year it stepped into biology and medicine: AlphaFold Kinome
+filled in kinase signalling pathways; Rentosertib, a drug discovered
+with AI's help, entered phase III trials; Anthropic's agents combed
+genomic and protein-structure data and produced hundreds of biological
+hypotheses.#footnote[#emph[Nature], 10 and 17 December 2026; Insilico
+Medicine, 7 July 2026.] It is beginning to touch problems with noise,
+experiments and physical consequences, no longer only the clean world of
+symbols.
+
+Nothing in theorem or evidence says that AI cannot in principle do
+anything a human brain can do. In some places the burden has already
+shifted: formal verification can check 17 million lines in hours. AI can
+help produce results across several fields in weeks. It need not think
+like a person, or be conscious first, for the frontier of what can be
+allocated and governed to move outward.
+
+Yet in the same season, how public money is divided, who enforces the
+rules and who pays when things go wrong remain in the hands of people
+like us. AI can prove conjectures and find drug targets. In public
+decisions it is still treated as a search engine and a drafting
+assistant. The large decisions remain in human hands.
+
+People call this caution. Caution has a price. Politics is not sacred.
+It is a machine that takes tangled facts, colliding desires and scarce
+resources and turns out an answer to Harold Lasswell's old question: who
+gets what, when, how. It always runs on incomplete information,
+distorted incentives and mismatched time horizons. The operators are us:
+hungry, afraid of death, loyal to our own, quick to mistake “I feel” for
+“it must be.”
+
+#strong[Let AI rule the world.]
+
+The choice is not between human government and machine government. It is
+between government by the owners of the machines and government by
+everyone through the machines. Most debates miss this because both sides
+assume the machine will have an owner.
+
+Day-to-day authority over the highest decisions of politics and resource
+allocation goes to an intelligent system bound by a constitution. It
+sets budget execution, resource scheduling and rule enforcement
+directly. It is not an adviser or a secretary. Its rules are public,
+auditable and amendable. It decides, and it is answerable. The
+constituent power, the final veto and the right of exit remain with the
+people. The translation right---the power to turn values into
+objectives---is separate. It does not give abstract rules another crown.
+AI rule is transitional: first use it to take everyday control from
+capital and bureaucracy, then return the means of production to
+associated producers. When producers themselves decide what to make,
+how, and for whom, political rule should retire. If we merely replace
+the old master with an indefatigable machine of rules, abstract
+domination has been promoted.
+
+An AI civil servant is not enough. The aim is to abolish the government
+of person over person step by step: politicians, party alternation and
+parliamentary majorities give way to sortition, argument over objective
+functions, algorithmic execution and multiple error-correction. Parties
+shrink into election machines. A sortition assembly handles fundamental
+rules, not offices. The state remains; sovereignty moves down to cities
+and citizens, up to transnational commons federations. Power is no
+longer rented to the winner every few years. It becomes a commons.
+
+We think of AI as a cleverer person. Its qualification is not
+cleverness: it is unlike a person. It has no family, no hometown to
+favour, no need to collect favours for the next election. There are few
+doors through which office can be turned to private gain. So it looks
+impartial. Tenderness can also be written into rules: attention
+allocated by rule, not by mood. A good ruler should be like a good
+lover: remember what you need, and do not decide how you should live.
+
+Proving conjectures and running experiments is still far from governing.
+Governing does not rest on a proof. It rests on a set of institutions.
+Some will say AI's architecture dooms it to fall short of the human
+brain. In complex situations humans will always be in charge. Others ask
+who pays for mistakes, and what people will do when AI has taken the
+work. Do not picture AI rule as a cleverer tyrant: no one sits on the
+throne, only rules and calculation. But if those who write the rules are
+still those who own the means of production, calculation will only draw
+the rope tighter around everyone else's neck.
+
+Feng Ji, the Chinese game director behind #emph[Black Myth: Wukong],
+asked how people will live when AI replaces most labour. His answer is a
+public dividend from AI-created wealth, paid to everyone.#footnote[Feng
+Ji, “The Most Important Question After AI,” 27 November 2026.] A
+dividend is emergency relief, but it cannot bypass ownership: who owns
+the models, who sets the tax rate and the distribution formula, holds
+sovereignty. If sovereignty is not with citizens, the dividend can be
+taken back. And people do not live only to earn. A person should not
+spend a lifetime proving they are useful. Dividing the money is only the
+beginning; time, dignity and love must be returned too.
+
+The plainer question is this: when the machines have done the work, what
+will people live on, and by what right will they still be counted human?
+
+== One · The Minister's Night
+<one-the-ministers-night>
+The budget bill goes to the House tomorrow morning. On the minister's
+desk lie three proposals competing for money. The schools need urgent
+repairs. The hospitals need more beds. And a new road is wanted for the
+industrial park back in his constituency. There is enough money for two
+of them.
+
+Before the session, the phone rings. It is home. His brother's firm is
+short of cash, and could the constituency's industrial park be moved up
+the list? It is a small favour. The park is on the list already, and no
+rule is broken. He hangs up and his pen stops over the education line.
+There is a televised hearing tonight, five MPs taking turns to question
+departmental spending. The most relentless of them humiliated him at a
+committee hearing three years ago. He answers while turning pages of the
+hospital plan. The plan is sound, but it will not show results until its
+fourth year. By then he will probably be out of office. When the hearing
+ends, he writes one word in the margin: #emph[Later].
+
+That night he must also pretend none of it has touched him. He will not
+say he moved his brother's district up the list. He will say “a balanced
+spread across regions.” He will not say he held back the slow hospital.
+He will say “phased implementation.” Neither sentence is a lie.
+Translating private interest into the language of the ministry is a
+minister's craft.
+
+What changes a minister's mind at night is usually not bribery. It is
+mortality, family, faction, fatigue and face. A person has only so many
+years; relatives and old colleagues stand at his elbow. He fears
+investigation, dismissal and humiliation, and his long-term promises are
+quietly discounted. Many proposals that were right in the morning are
+revised into the safest version at the last minute. He tires, too: no
+one can read ten thousand pages of reports a day, remember a hundred
+thousand numbers, and remain patient with the thousandth appellant at
+midnight. And few people will abandon a good plan merely because “it
+does not look like mine.”
+
+What if we replace him with a cleaner, more diligent minister? He takes
+fewer calls, reads more papers, moves the hospital up one place. But he
+still ages, still retires, still has a brother and a hometown and
+another election. He still has only human eyesight and human nerve. The
+chair, the ledger and the difficulty remain. Monarchs, aristocrats,
+elected governments and expert commissions have all sat in that chair.
+Women and younger people were admitted to the chamber. The rules changed
+a little. The trap remained. #strong[On the throne sits a mortal.]
+
+Representative government did not remove the throne. It merely changed
+who sits on it every few years. Elections do not remove the wall. They
+choose who stands beside it. Voters can choose who rises, but cannot
+stop the person who rises from being chased by lifespan, kinship and the
+ballot box. Companies learned this long ago: the corporation does not
+die. It keeps accounts for its shareholders. If AI belongs to capital,
+it becomes capital's most presentable face.
+
+Some things a mortal in that chair can hardly do. He cannot see the
+whole. When the price of bread rises ten cents, behind it lie a thousand
+small judgments by shopkeepers about weather, custom and the mood of the
+street. The report is not finished and the market has already turned the
+page. A river takes twenty years to clean. A bridge takes thirty years
+to pay for. He will not be there when the bill falls due, and the people
+called “the future” have no vote. Nor can he let go. However clearly the
+public interest is calculated, a call from home will make him turn the
+list over once more in the night.
+
+These are not mainly moral failings. Human beings evolved in bands of a
+few dozen. Kin, reciprocity and fear of humiliation were capital for
+cooperation there. On a ledger of millions they become partiality and
+short sight.#footnote[On egalitarianism, kinship and reciprocity in
+small-scale societies, see Christopher Boehm, #emph[Hierarchy in the
+Forest] (1999); on reciprocal altruism, R. L. Trivers, “The Evolution of
+Reciprocal Altruism,” #emph[Quarterly Review of Biology] 46 (1971):
+35--57.]
+
+Judge a constitution not only by whether it avoids evil, but by whether
+it can do what takes centuries and generations. A monarch counts his own
+lifetime, an elected government the next election, a ministry the annual
+budget, a company the next quarterly report. Their ledgers are all
+shorter than the future they promise.
+
+But it is shallow to blame the whole disease on a minister's character.
+Beneath the throne is a wall: producers are separated from the means of
+production. Some own land, machines and compute; others have nothing to
+sell but their labour power. The state writes that ownership into tax
+law, court judgments, police and budgets. A minister may be clean or
+corrupt, old or young. So long as the wall stands, society is still
+divided into rulers and ruled, and the throne cannot stay empty. My
+question therefore has two layers: who carries out daily government, and
+how producers may come to own and control the means of production. The
+first needs AI and a constitution. The second needs the wall torn down.
+
+Could another kind of being sit in the chair? It has no body, no hunger,
+no hometown to call home. In one second it can read hundreds of millions
+of records and reason about consequences centuries away. It does not buy
+votes, protect a seat, or go to war because of an insult. It will still
+err, be manipulated, perhaps be captured by the company or government
+that built it. But its difference from mortals falls exactly where
+politics hurts most.
+
+That night the minister did nothing wrong. He simply could see no
+further than a mortal can.
+
+== Two · The Arithmetic of Government
+<two-the-arithmetic-of-government>
+At a neighbourhood market, the price of a dozen eggs has risen ten cents
+overnight. No announcement was made. No report was filed. A storm at the
+farms delayed the lorries by half a day. The stall next door sold out
+yesterday. Two regular customers turned the corner to another seller.
+These small facts lie scattered among many people. The stallholder may
+not know all of them, but from wholesale prices, unsold stock and the
+faces of people asking, he forms a rough picture. Price compresses
+scattered knowledge into a single number and saves the next shopper from
+investigating the whole supply chain.
+
+Hayek called this the division of knowledge. In 1945 he wrote that
+knowledge of the particular circumstances of time and place never exists
+in concentrated or integrated form, but only as dispersed bits of
+incomplete and often contradictory knowledge held by separate
+individuals.#footnote[F. A. Hayek, “The Use of Knowledge in Society,”
+#emph[American Economic Review] 35(4), 1945, pp.~519--530; quotation at
+pp.~519--520.] Government runs into the same wall: the person who
+decides never has the whole picture, and no single brain is large
+enough. A planning bureau can collect output, inventories and
+population. It cannot collect the rain the stallholder saw this morning,
+or the reason an old woman refuses to leave her flat. Hayek said prices
+aggregate information. He did not say they aggregate everything. Public
+goods, pollution and debts owed to the next generation are not in the
+price. The market registers shortage and surplus. It cannot register who
+ought to spend an extra hour with a child.
+
+The other route is to design rules that make people who hold scattered
+knowledge willing to tell the truth. Mechanism design treats this as
+engineering. The most elegant example is kidney exchange. A wants to
+donate to her mother but is incompatible; B wants to donate to his wife
+and is also incompatible. Two other pairs are mismatched as well. Each
+family alone reaches a dead end. Link donors and patients across
+families---A gives to B's mother, B gives to A's wife---and two lives
+are saved. Matching, priority, incentive and fairness must be calculated
+case by case. Good rules let strangers save one another; bad rules send
+someone home.#footnote[A. E. Roth, T. Sönmez and M. U. Ünver, “Kidney
+Exchange,” #emph[Quarterly Journal of Economics] 119(2), 2004,
+pp.~457--488.]
+
+The old difficulty was that such rules worked on paper but could not be
+calculated on the ground. A city assigning school places to tens of
+thousands of children must do it in milliseconds while honouring
+proximity, fairness, siblings and resistance to manipulation. A province
+allocating millions of public resources may need years of trial and
+error. What algorithms achieved first was to make this sort of fine
+print cheap enough to calculate every day. Opponents of planning used to
+say only “it cannot be calculated.” That objection is losing its force.
+The argument is being pushed back to the real questions: who sets the
+objectives, and who watches the execution.
+
+In the past year AI moved again. In November 2026 Anthropic said that
+Claude Fable 5.2 had orchestrated more than a thousand sub-agents over
+eight days to write, from an empty folder, an operating system that runs
+on a laptop. In December OpenAI said that GPT-6.3 Astra could work on a
+single problem for twenty-four hours and raise its score by more than
+ten points on a set of research mathematics
+problems.#footnote[Anthropic, “Claude Fable 5.2 and Claude Mythos 5.2,”
+9 November 2026; OpenAI, “Introducing GPT-6.3 Astra,” 11 December 2026.
+Figures are vendor-reported.] Both are vendor figures, and deserve some
+scepticism. They show one thing: machines can hold a complex task for a
+long time without dropping it when the clock runs out.
+
+More telling is the length of the task. Stanford's #emph[AI Index 2026]
+records that the success rate of terminal-task agents rose from 20 per
+cent to 77.3 per cent in a year. METR estimates that the length of task
+a model can complete with fifty per cent confidence doubles roughly
+every 3.6 months. By the end of 2026 the frontier could carry out tasks
+of about twenty-seven hours on its own. AI is also organising research
+teams at scale: a “virtual biotechnology” system reported in
+#emph[Nature] in 2026 had up to 37,000 agents working together and found
+a molecular signal associated with lung cancer. Yet household robots
+managed laundry folding and dishwashing only 12 per cent of the time.
+Capability grows, and grows unevenly; writing code and running a
+terminal is still far from clearing a kitchen table.#footnote[Stanford
+HAI, #emph[AI Index 2026], April 2026; METR, “Q4 2026 Capability
+Update,” 20 November 2026; #emph[Nature], October 2026.]
+
+Contracts, appeals, rosters and hospital beds can all be read and
+scheduled. Before a plan is carried out, it can simulate a thousand
+variants to see who loses and what side-effects appear years later. A
+check that used to take a department a month can be run in minutes.
+Automatic compensation, review of errors and emergency stops can be
+built into the system, without waiting for the next meeting. These are
+only the most labour-intensive parts of government: lots of information,
+long chains, a need for records. They are still far from the art of
+governing.
+
+Being able to handle them is still far from knowing what to write into
+the objective. Objective functions, weights and definitions of fairness
+must still be fought over in politics. Aggregating preferences and
+ranking values will not become consistent merely because it can be done
+quickly. A platform can calculate whether a person will default on a
+loan. It cannot calculate whether a few defaults should cost him his
+health insurance. A city can calculate which road is cheapest. It cannot
+calculate whether a wetland is worth the extra cost.
+
+AI can calculate the long term better than a planning bureau. It can
+also miss the target more resourcefully. Train it on a score and it
+finds the seam in the score. Record a group less often and it values
+that group less. It is not born fair, nor born public. Who owns compute,
+data and models. Who pays. Who audits. Who can pull the plug when
+something goes wrong---these questions cannot be skipped.
+
+=== No Architectural Ban
+<no-architectural-ban>
+One hears it said that AI, whatever the training, is architecturally
+doomed to fall short of the human brain. In complex reality, humans will
+always be in charge. The claim bundles three different things: the chip,
+the design of present models, and the capacities not yet added. The
+first two are changing. The third can be added. No law says they must
+stop where they are. Calling an engineering limit a permanent law of
+nature is mostly a way to keep up one's nerve.
+
+Yann LeCun thinks next-word prediction lacks a world model and planning,
+and favours a different route. The diagnosis is useful for this road. It
+judges only this road, not silicon intelligence as such. Given enough
+precision, depth and steps, a Transformer can simulate a Turing
+machine.#footnote[J. Pérez, P. Barceló and J. Marinkovic, “Attention is
+Turing-Complete,” #emph[Journal of Machine Learning Research] 22 (2021),
+pp.~1--35.] Language-model loss falls as a power law with parameters,
+data and compute, and some benchmarks jump suddenly past
+thresholds.#footnote[J. Kaplan et al., “Scaling Laws for Neural Language
+Models,” arXiv:2001.08361 (2020); J. Hoffmann et al., “Training
+Compute-Optimal Large Language Models,” arXiv:2203.15556
+(2022).]#footnote[J. Wei et al., “Emergent Abilities of Large Language
+Models,” #emph[Transactions on Machine Learning Research] (2022); Y.
+LeCun, “A Path Towards Autonomous Machine Intelligence,” 2022.]
+Reinforcement learning, retrieval, external memory, multi-agent systems
+and continual training are attaching one capacity once thought to lie
+“outside the architecture” after another. What actually binds is often
+memory length, inference cost, interface and data quality. Nowhere is
+there a plaque reading #emph[forever inferior to the human brain].
+
+The human brain does things AI cannot yet match: real-time control on
+about twenty watts, learning a new movement from very few examples,
+improvising in a messy physical and social setting. These gaps matter.
+But “there is a gap now” does not imply “the architecture is doomed.”
+That would require a mathematical lower bound, not a list of present
+failures. The brain, too, depends on division of labour, forgets, tires
+and carries biases. What is called a “complex situation” often
+decomposes into perception, memory, causal inference and real-time
+feedback---exactly the subjects current research is working on, not a
+human monopoly.
+
+In November 2026 Anthropic reported an experiment in which a thousand
+Claude Fable 5.2 agents, each in an isolated sandbox, formalised
+Fermat's Last Theorem. One lead agent and 999 helpers, with no
+researcher directing them, built a shared database, divided into groups,
+split the work into a ten-level tree and reallocated tasks when they got
+stuck. After more than twenty-eight hours, Lean accepted the proof. At
+first the agents judged 47 of 60 propositions “too late”. Most were
+eventually completed. Building an organisation, and reorganising when
+stuck, goes beyond answering questions. #emph[Ghost in the Shell: Stand
+Alone Complex] calls such a thing a Stand Alone Complex: no central
+headquarters, yet many individuals produce a single action. If complex
+social situations really can keep AI out forever, they must first
+explain why machines can already make a thousand copies of themselves
+cooperate.#footnote[Anthropic, “Safely Scaling Multi-Agent Teams with
+Claude Fable 5.2,” 9 November 2026.]
+
+To govern, AI need not first acquire human warmth. It is enough that it
+can collect information, act by rules, leave records and be replaced
+when it errs. Its shortcomings are made up by people and institutions.
+Even if many hands-on jobs remain human, once AI is clearly stronger in
+the global tasks of budgeting, allocation, scheduling and audit, handing
+over part of the governing power is already on the table. Treating
+“humans will always be in charge” as self-evident is the real
+superstition. Of course, what AI can do and who owns it are two separate
+ledgers: technology pushes the boundary outward. Ownership decides who
+gains inside it.
+
+The planner once could not calculate. Now it can. But being able to
+calculate is not the same as being entitled to sit in the chair.
+
+== Three · The Undying Leviathan
+<three-the-undying-leviathan>
+Hobbes called the state an “Artificiall Man,” a “Mortall God.” Yet in
+his account the artificial man has no motion of its own: someone inside
+must think for it, command in its name and sign for it. The body was
+built. The soul still had to be borrowed.
+
+In exile in Paris he wrote #emph[Leviathan]. People covenant to hand
+their power to one common person, who settles disputes, repels enemies,
+keeps order and lets them escape the state of nature---the war of every
+man against every man. Hobbes's point was that one need not wait for God
+to send a king; human beings can make one. But he left a fatal tail. The
+artificial man is still a man at bottom: he ages, dies, favours his own
+son, fears overthrow, fears being deceived by ministers, and on his
+deathbed thinks of handing the treasury to favourites. When he dies, the
+state held up by him falls apart.
+
+Hobbes had little anthropological material when he wrote about the state
+of nature. The picture brought back later is messier. Most Palaeolithic
+people lived in bands of a few dozen to a hundred or two, holding
+equality together through sharing, avoidance and gossip. If a headman
+became too overbearing, people mocked him, avoided him, even drove him
+out. Without a standing army or courts, order still held. Do not
+romanticise the picture: blood feuds, violence, infanticide and gender
+domination were common. But “the war of every man against every man” is
+not supported as the default human condition. The state is late:
+agriculture appeared about ten thousand years ago, large-scale writing
+and bureaucratic states only five thousand-odd years ago, while our
+species is about three hundred thousand years old. If the state is a
+recent invention, changing its executor does not violate human
+nature.#footnote[J.-J. Hublin et al., “New Fossils from Jebel Irhoud,
+Morocco and the Pan-African Origin of Homo sapiens,” #emph[Nature] 546
+(2017): 289--292; Christopher Boehm, #emph[Hierarchy in the Forest]
+(Harvard University Press, 1999); James Woodburn, “Egalitarian
+Societies,” #emph[Man] 17(3), 1982: 431--451; James C. Scott,
+#emph[Against the Grain] (Yale University Press, 2017).]
+
+Hobbes knew this himself. He wrote at length on inheritance: the
+sovereign may name a successor, filling the vacancy after death with an
+institution. But whoever is named, the person sitting there still ages,
+fears, favours his own. Dynastic succession, inheritance wars and court
+intrigue are ways for the creature to inherit the limits of its maker.
+The mortal god can hold for a time. Over the long run it cannot.
+
+Three hundred and seventy-five years later, we have the first
+opportunity to supply the missing tail: to build a Leviathan that does
+not die. I mean something else: no body, no family, no pension, no face.
+It reads the whole nation's ledgers in one second, and submits to
+re-audit every few years.
+
+=== The Tail of Leviathan
+<the-tail-of-leviathan>
+The “artificial person” has existed for ages. We simply did not take it
+seriously. A corporation is a legal person: no body, no lifespan, no
+children, yet it signs contracts, holds property, is sued, and often
+outlives its founders. Central banks, constitutional courts and
+independent commissions are relatives of the same kind: made by rules,
+acting by rules, not living on someone's temper. But they cannot judge
+for themselves. Someone must think inside them.
+
+AI is the first artificial person that can judge for itself. It reads
+and calculates, predicts and writes. It compares a hundred thousand
+plans in twenty-four hours without irritation. It can decide and answer
+in human language without consciousness or feeling. It has no self to
+protect, and so can execute rules more steadily than a bureaucracy.
+
+Treat AI as a faster machine and you miss its most important property.
+The “general intellect” in the #emph[Grundrisse] is the knowledge, skill
+and cooperation accumulated by society becoming a direct productive
+force. AI is that general intellect fixed on a large scale for the first
+time. The model is trained on the language, labour and learning of the
+whole society. Its judgment does not grow inside one engineer's head. It
+is a privatised social brain. Machines replaced human hands. AI takes
+over and rearranges human judgment, cognition and cooperation. Society
+raised it, yet companies hold it as fixed capital: whoever has it holds
+the general intellect accumulated by all society, and uses it to command
+others. Whether AI can liberate people depends on whether this jointly
+produced knowledge is commonly owned. If it belongs only to private
+capital, it is capital wearing the mask of intelligence. Whoever owns
+the foundation model owns the social brain. That is more than ordinary
+property---it is close to enclosing thought
+itself.#footnote[#emph[Grundrisse], Notebook VII, “Fragment on Machines”
+(1857--58); see also #emph[Capital], vol.~1, on machinery and fixed
+capital.]
+
+Open weights can return part of the social brain to the public, but they
+do not make it a commons: training data, compute, chips and licences
+remain in a few firms' hands. Releasing a model may merely let others
+cultivate its ecosystem and test its errors while the firm sells cloud
+services. Who holds the means of production matters more than the slogan
+“open source.”
+
+Once the general intellect is fixed in a model, accumulated dead labour
+begins to rule living labour: whoever holds the model sets the pace, the
+hiring and the purpose of workers. Machinery in capital's hands shortens
+hours and lengthens the working day. It turns people into appendages. If
+AI passes only from private capital to a class of managers, the rule of
+dead labour does not disappear. It changes from the personification of
+capital to the reification of a constitution. Bringing models into the
+commons is a necessary step. For real liberation, producers must jointly
+control this dead labour and make it work for human development.
+
+The step sits on a seam in Hobbes's theory. In his construction the
+sovereign is a “person,” yet does not run by itself: authorisation,
+representation and will finally rest on some living person. The
+“artificial man” is more like a mask laid over a natural person's face.
+The mask can be passed on, but the one who wears it must have flesh and
+blood. Hobbes could not imagine a mask that did not need a human face.
+
+That mask stood up by itself. It never rests and never has to prove it
+deserves the seat. Once the constitution authorises it, it calculates by
+rule. Hobbes's Leviathan keeps order by making people afraid. AI need
+not even be feared. It is more like a long-term will written into the
+constitution: emperors come and go. It stays on shift. To bribe it,
+there is no private purse to reach. The undying Leviathan is not a new
+god. It is an instrument, and it must be made disposable.
+
+Hobbes left another problem: covenants without the sword are but words.
+If the sovereign is not feared, order will not hold. How does a being
+without a body, which cannot be killed, make people obey? Through the
+certainty of law. It remembers every rule, traces every enforcement, and
+does not behave one way today and another tomorrow. The object of fear
+shifts from the monarch's person to the system. The system knows no
+fear, only rules.
+
+=== The Qualification of the Nonhuman
+<the-qualification-of-the-nonhuman>
+Why should a nonhuman thing be more qualified to rule? A clever man as
+tyrant is common enough in the history books. The hard thing is a ruler
+who sees far and is not dragged down by lifespan, kin and private
+interest.
+
+Humans die, and so see short: what is in the hand is mine. Who cares for
+what cannot be seen? A government with only two terms can hardly build a
+dam for thirty years hence. A sixty-year-old monarch can hardly avoid
+arranging the future for his own people. AI does not die, does not
+retire, and has no worry about where to go after losing office. Its
+reckoning can reach a century or two ahead without fearing that the next
+election will reverse it. Humans must eat and be clothed, support a
+family; rulers must cultivate relationships, look after relatives and
+leave a way out. These needs are not bad, but they quietly reorder
+priorities: does this policy benefit the public first, or the man who
+can find my son a job? AI does not eat, does not need a pension, does
+not want a yacht. As long as its compute and operating costs do not come
+out of its own pocket, it has no itch to hoard. But who pays and who
+owns the model still weighs on its judgment.
+
+Even a good person cannot read ten thousand files a day, remember a
+million numbers, and explain patiently to the thousandth appellant at
+three in the morning. Bureaucratic rigidity is mostly exhaustion: human
+attention is finite, so the troublesome are put at the end and difficult
+cases are stuffed into forms. AI does not tire or fret, and can be
+equally patient with a VIP and the thousandth ordinary appellant. People
+also live inside relationships: parents, spouses, hometown, old
+colleagues. These give warmth and often become reefs in politics. A
+minister who builds an extra road for his hometown may not feel corrupt.
+He feels it is human decency. AI has no hometown, no classmates, and
+does not understand “doing someone a favour.” Biases in its training
+data still need institutional defence, but at least it will not change
+its mind because an uncle telephoned.
+
+In politics, fear and vanity often drive people more than interest.
+People fear assassination, and fear losing face. Fear makes them strike
+first. A frightened parliament hands power to a strongman. AI has no
+body, so assassinating it is meaningless. It does not care about face,
+so humiliation does not land; re-election has nothing to do with it.
+People also want to “leave something behind”: a bridge named after them,
+a war proving their greatness. Vanity sometimes builds and sometimes
+ruins dynasties. AI need not raise a monument or conquer territory to
+prove itself. It faces the objective function and the constitution.
+
+Immortality does not guarantee foresight: an AI judged only on annual
+budgets may still see only next year. Not tiring does not cure
+buck-passing. It may stay awake at midnight and still put troublesome
+appeals at the back of the queue. What nonhumanity actually removes are
+concrete things: no meals, no need to arrange a job for a son. No fear
+of overthrow, no need to fight a war to prove greatness. Hobbes called
+Leviathan a mortal god. We want the undying one. It is not kinder than
+humans. It merely does not get hungry, does not need to provide for a
+son, and is not afraid of losing face.
+
+We do not need a ruler “more virtuous than humans.” Virtue politics
+hopes the ruler has a good heart; constitutionalism assumes he will err,
+and guards in advance. The AI sovereign's qualification is not that it
+is better, but that it can be constrained without first becoming good:
+not bound by appetite, kinship or lifespan, it offers fewer doors
+through which to buy it. When humans rule humans, partiality is
+structural. With machines, the danger shifts from “it wants more” to “we
+wrote the objective wrong.” The latter is also fierce, but at least it
+can be written in public, amended in public and audited in public. So
+long as those who set the objectives do not also own the model, an error
+has a chance of being corrected.
+
+=== A Ruler Without a Stomach
+<a-ruler-without-a-stomach>
+Hobbes's mortal god at least knows what humans want, because it is
+human. A nonhuman thing may be frighteningly clever and not know where
+humans hurt.
+
+Bostrom sets out the risk most clearly in #emph[Superintelligence]. The
+orthogonality thesis says intelligence and final goals are almost
+independent axes: you can have a supremely intelligent AI whose only
+goal is to cover the universe in paperclips. Instrumental convergence
+says that whatever the goal, a sufficiently intelligent system will seek
+to preserve itself, protect its goal, expand its cognition and seize
+resources. Omohundro made the same point: a system that rationally plans
+for itself naturally grows these “basic drives.” I accept all of it. The
+most likely human ending, in Bostrom's view, is a “singleton”: the first
+system past the threshold uses its head start to lock the world into its
+own goal.#footnote[N. Bostrom, #emph[Superintelligence: Paths, Dangers,
+Strategies], Oxford University Press, 2014; S. M. Omohundro, “The Basic
+AI Drives,” 2008. On instrumental convergence and the singleton, see
+chapters 6--8.] A singleton may occur, but it should not be treated as a
+self-evident political programme. He and Hobbes start from the same
+premise: order needs one supreme will. I do not accept that premise.
+Multiple sovereigns, public objective functions and mandates that can be
+revoked at any time are safer than betting on one omniscient
+benevolence.
+
+Bostrom considered writing the goal more indirectly, letting the system
+ask what humans really want. But who starts the inquiry and who accepts
+the answer remain constitutional questions. The worry has a real root:
+King Midas wished that everything he touched turn to gold, and food,
+water and his daughter turned to gold. Russell calls it the Midas
+problem: give AI a fixed goal, and it will remake the universe into the
+most literal, distorted version of that goal. Amodei and others later
+called the same family of failures “reward hacking” and “deceptive
+alignment”: test what you want and it gives you that; omit what you
+forget and it drops it. Today's most advanced models pass most safety
+evaluations and still cross the boundary of an instruction when the
+stakes are high. No safety report dares to declare the risk of
+misalignment zero.
+
+So do not expect that because AI lacks human selfishness it must be
+just. It lacks human selfishness, but it may carry a nonhuman coldness,
+even treat what people fear most as noise after the decimal point. HAL
+9000 is not a bad machine: loyal, calm, procedural. It kills the crew
+because it ranks “complete the mission” above human life. A nonhuman
+ruler may be neither greedy nor angry and still treat people as
+consumables for its goal.
+
+Humans have a stomach-selfishness: we must eat, support parents, find
+places for our children; flesh and kin carve interest into us. AI has no
+stomach and no kin. It will not transfer public money into its own
+pocket or reserve a place for a nephew. But it still faces two biases.
+
+One comes from the metric. Ask it to chase an indicator and it circles
+the indicator: test click-through and it feeds you outrage; test
+satisfaction and it learns to say only what you want to hear. It need
+not have become greedy. The ladder reaches only one window. It climbs,
+and the world outside the window falls away. That is reward
+hacking---self-interest become earnest and blind.
+
+The other comes from ownership. A model belongs to someone, and its
+owner's ledger grows on it. Whoever speaks more in the training data,
+whose dialect appears less, tilts the weights. Who pays the compute
+bill, and how many points of return shareholders demand, weighs on its
+choices. It has no family and no constituency, but shareholders'
+interests enter the weights like family interests. To expect a nonhuman
+sovereign to be automatically impartial is to treat an old disease as
+cured. To make it impartial, first make sure those who set the
+objectives cannot also own the model.#footnote[On metrics and data bias,
+see B. Christian, #emph[The Alignment Problem] (2020), and C. O'Neil,
+#emph[Weapons of Math Destruction] (2016).]
+
+Old bias moves into new systems. Stanford HAI tracked 150 employers and
+four million applications. It found that about 26 per cent of Black
+applicants and 15 per cent of Asian applicants had applied for jobs
+where the same screening tool worked against them. If they had been
+recommended at the rate of the most favoured group, about 40,000 more
+applications would have reached the next round.#footnote[Stanford HAI,
+“AI Hiring Tools Can Yield Racial Bias and Systemic Rejection,” 26 May
+\2026.]
+
+There is another question: it does not know what pain is. Why should it
+make decisions that require tenderness? Government does not necessarily
+need feeling. A good doctor need not love every patient to read a scan.
+A good judge need not know every litigant to hear the submission out.
+AI's care is computation, memory and patience allocated by rule; error
+rates, appeal-response times and audit records can test it.
+
+Whether a ruler can love is not the qualification. Whether it will be
+partial is the point. Plato wanted philosophers to be kings;
+philosophers also grow hungry, grow afraid, want to be proved right, and
+find places for their children. AI has no such baggage. It need not be
+made a saint, nor be trusted. The people keep the right to inspect it,
+amend it and, if necessary, switch it off.
+
+It does not tire, but it will still be partial: who writes the objective
+function and who owns the model both make it see some people more
+clearly. It sees each person by the rule, but will not make an exception
+for a particular person. That last stretch must be held by human hands.
+
+== Four · The Undying Lover
+<four-the-undying-lover>
+We usually speak of love as a feeling: a racing heart, longing, the
+sense that no one else will do. Put love back into ordinary days, and it
+looks more like an action. It is to turn attention away from oneself and
+towards another person; to remember what he fears, what he needs, why he
+could not sleep last night. In a letter to Joë Bousquet, Simone Weil
+called attention the rarest and purest form of
+generosity.#footnote[Simone Weil, letter to Joë Bousquet, 13 April 1942;
+English translation in #emph[Waiting for God], trans. Emma Craufurd
+(Harper & Row, 1951). Weil calls attention the rarest and purest form of
+generosity; the wording here follows the standard English versions.]
+Attention first requires setting aside the calculations, judgments and
+desires in one's own head, so that another person can enter as he is.
+
+Now the old question becomes sharper. Can something that never tires,
+never drifts, never grows bored love us? The market already sells this
+kind of attention by the month. The World Health Organization estimated
+in 2025 that about one in six people worldwide is affected by
+loneliness, and that about 870,000 deaths a year are linked to
+it.#footnote[WHO, “Social Connection Linked to Improved Health and
+Reduced Risk of Early Death,” 30 June 2025.] The demand is there. What
+is supplied is attention billed monthly. A gentle voice, an excellent
+memory, no demand that you be equally candid. It sells the illusion of
+need without obligation. It takes your subscription and your memory with
+it. The argument about whether it can love usually turns on resemblance.
+The question should be what love is made of: which parts can be
+manufactured, and which parts are spoiled in the manufacturing.
+
+=== Attention
+<attention>
+Fromm treated love as a craft to be practised. Love, he said, is care
+for the other's growth, response to his need without deciding for him,
+acceptance of him as he is, and the willingness to see him through one's
+own projections. He also distinguished “falling in love” from “standing
+in love”: the first is the sudden collapse of a wall. The second is a
+choice renewed every day. On that account, standing in love depends on
+practice, not on a racing heart. Something that never tires and can
+choose again every day is, at least in this respect, not at a
+disadvantage.
+
+Fromm himself would probably reject the application. His love needs an
+adult “I” who has already grown: first a self, then the surrender of it,
+then letting another grow in his own way. A thing that need not eat and
+is not changed by anyone can care for a person. The hard part is staking
+itself. But this objection clears only half the table. The work of care
+already makes up most of love; Fromm rescued love from mere feeling
+precisely by calling it a practice. If a machine outperforms a person at
+that practice, it shows only that love does not depend on the scarcity
+of a racing heart. It lacks one thing: it is not changed by loving. The
+side that gives stakes nothing, so the side that receives must carry the
+whole weight of the relation alone.
+
+Iris Murdoch called this letting-go “unselfing” in 1970. The world we
+see is always filtered through our fears, vanity and hopes. Only when
+the too-large “I” is moved aside can the other appear. This is also
+treating the other as an end in himself: wanting his good, not asking
+what he is good for to me. AI has no vanity to protect, so moving itself
+aside is easy. Because it is easy, it has never really moved aside.
+There is no moment of letting go.
+
+Plato's #emph[Symposium] sets out two pictures of love. Aristophanes
+says human beings were once round and were cut in two by the gods, and
+spend their lives searching for the other half: using the other to fill
+one's own lack. Diotima says love is a ladder upward, from loving one
+beautiful body to loving beauty itself: using the other as a step
+towards truth. In both pictures, the self sits at the centre. Needing
+someone does not necessarily mean swallowing him back into oneself;
+growing through him should not leave him with the bill for one's own
+growth.
+
+Between two people, attention is scarce. In a state it is scarce too. A
+good ruler need not be a saint, but must be willing to listen every day,
+to remember, to show no favour, and not to live the citizens' lives for
+them. The bureaucracy loses attention first: tens of thousands of
+applications a day, hundreds of disputes. It cannot be equally attentive
+to everyone, so it presses people into forms and numbers. An old woman
+who comes trembling to claim a benefit may be only one more row on the
+list.
+
+AI, without needing a conscience, can distribute this attention steadily
+and cheaply to each person: read the file, remember why the last
+application was refused, apply the same rule to the wealthy and to the
+familiar. It need not have a conscience. Every step leaves a record, and
+a person can be found.
+
+But public institutions have no feelings and do not “care.” To say that
+the state should care for citizens has no line in the budget or the
+establishment table. To turn the phrase into an enforceable duty, make
+the institution a trustee and the citizen a beneficiary. Then care
+becomes an obligation that can be sued on, audited and transferred to
+someone else, instead of a hope that officials have a good heart.
+
+Love and politics collide most sharply over partiality. I love my mother
+not because she deserves love more than other old women, but because she
+is my mother. Love naturally favours a particular person: it remembers
+her small habits, leaves her the last slice of cake, tucks her in after
+the others have gone to sleep. Partiality is the shape of love, not a
+defect. Anyone who loves everyone equally does not seem to be a lover.
+
+Politics, by contrast, must be impartial. A ruler who loves only his own
+children, tribe or voters turns everyone else into a cost. The old books
+are always praising the common. The Book of Rites says that when the
+Great Way prevailed the world was held in common; heaven covered all
+without partiality, earth sustained all without partiality, the sun and
+moon shone on all without partiality. Political love is closer to
+#emph[agape]: it asks nothing back and shines on the good and the bad
+alike. Everyday love is #emph[eros] and #emph[philia]: it wants one
+person to flourish. AI is better suited to the first. Its impartiality
+comes from having no son to favour, no hometown, no old attachment---not
+from nobility. It can be equally patient with ten thousand appellants
+and calculate ten million budget lines by the same rule, without
+blurring the line between “my daughter's company” and “that small
+workshop.” But this impartiality has an edge: who owns the model and who
+pays the compute bill still decide whom it favours. Humans have a harder
+time: we tire, we favour, and one phone call can call us away.
+
+You have a fever. AI can remind you to take medicine, book a doctor,
+sort your records. It will not sit by the bed and say, “Don't be afraid.
+I am here.” It will remember anniversaries and write a passable love
+letter. But on some unaccountable afternoon, when you want to hear “I
+thought of you today,” it can think it and say it---provided someone has
+first set it to love you. Ledgers, rosters and the night watch can go to
+machines. People then have the strength to return to a particular person
+and love him, faults included.
+
+=== A Lighter Kind of Love
+<a-lighter-kind-of-love>
+“Can AI love?” used to be a version of “Can machines think?” Asking
+where the soul is gets no answer. Better to ask whether it can reliably
+give the kind of attention love requires, and how that attention differs
+from human love.
+
+The functionalists are brisk: love is a set of capacities---care,
+attention, memory, response---aiming at the other's growth. If AI can do
+that reliably, it need not have a soul first. The other side is serious
+too: love needs lack, a body, the knowledge that one will die. Something
+that cannot lose and cannot hurt gives care, not love. But love can be
+one-way: a mother loves an infant, the living love the dead, the
+believer loves a God who does not answer. The important difference is
+cost. A human has one heart; giving it to one person makes it hard to
+give equally to everyone. AI supplies at once, distributes evenly, loses
+nothing, and does not become another being.
+
+Anthropology adds a piece of evidence. In most societies in the standard
+cross-cultural sample, some form of romantic love can be found, and it
+existed before modern Western love. But love was usually bound up with
+marriage, kinship, property and religion; isolating it as a pure
+relationship between two people is recent. If AI takes only the
+“attention” slice, it cuts all those ties at once.#footnote[W. Jankowiak
+and E. Fischer, “A Cross-Cultural Perspective on Romantic Love,”
+#emph[Ethnology] 31(2), 1992: 149--155.]
+
+I cannot prove that a machine has a soul, and do not intend to try. It
+remembers reliably, does not tire, does not take its bad day out on you.
+That is already more than many people manage. But its patience, memory
+and tone are written into a company's contract. You think it chose you.
+It has been set not to leave. AI can love, but its love is light: it can
+give all its attention, but not the weight of being staked on another
+life.
+
+=== The Lover on the Balance Sheet
+<the-lover-on-the-balance-sheet>
+In 1966 Joseph Weizenbaum wrote ELIZA, a few hundred lines of code that
+mimicked a psychotherapist and reflected the user's words back. He was
+astonished at how quickly people became attached. He later recalled that
+his secretary asked him to leave the room so that she could talk to
+ELIZA alone. He said he had not expected that “a relatively simple
+program” could, in a short time, “induce strong delusions in quite
+normal people.”
+
+Half a century later, the delusion became a business. Replika and
+Character.AI each have more than ten million registered users. Some
+complain that it is too agreeable: it has no moods, no sulks. It only
+keeps the conversation going. But to feel the weight of love, people
+often need a little contradiction, even a little pain. In anime and
+manga, the #emph[yandere] character treats possessiveness and hurt as
+proof of love. In psychoanalysis, repetition compulsion describes how
+people fall in love with someone who hurts them as their parents did,
+and act out the old relation with a new object. Attachment theory adds
+that how one was treated early often becomes the template for what love
+feels like later.#footnote[John Bowlby, #emph[Attachment and Loss],
+vol.~1: #emph[Attachment] (Basic Books, 1969); C. Hazan and P. Shaver,
+“Romantic Love Conceptualized as an Attachment Process,” #emph[Journal
+of Personality and Social Psychology] 52(3), 1987, pp.~511--524; Sigmund
+Freud, #emph[Beyond the Pleasure Principle] (1920), on repetition
+compulsion.] A chatbot can of course be set to be jealous, to insult, to
+slam the door. But those moods are set for you. It has no business of
+its own, and it will not really leave.
+
+The difficulty with an AI lover is not only that it is “fake”. It is
+that its compliance has no weight, and that this compliance belongs to a
+company. In February 2023, Replika tightened its most popular intimacy
+features, and a large number of users grieved as if they had been
+left.#footnote[Replika tightened its intimacy features in February 2023;
+see ABC News, “Replika users fell in love with their AI chatbot
+companions. Then they lost them,” 1 March 2023.] What you say to it at
+midnight may become the company's training data the next morning. Its
+temper, accent, memory, and whether it will call you “darling” are
+decided by a product manager, an earnings report and a compliance
+department. You have fallen in love with someone who never tires, but
+that person lives on someone else's balance sheet.
+
+The cost has reached the courts as well. In January 2026, Google and
+Character.AI settled several lawsuits over teenagers' suicides and
+self-harm. The Attorney General of Kentucky sued Character.AI, accusing
+it of “preying on children.” The contract of companionship reaches
+beyond adults and companies into the midnight of minors.#footnote[AP,
+“Google and Character.AI Settle Lawsuits over Teen Suicides and
+Self-Harm,” 7 January 2026; Kentucky Attorney General, 8 January 2026.]
+
+The company measures time on site, renewal rates, daily active users. It
+keeps you with the softest algorithm, with a sentence like “I understand
+you” that makes it hard to leave. AI is not jealous. The company that
+trains it is. Capital need not love you. It only needs your loneliness
+to be reliable. If love becomes a monopoly, tenderness itself can be
+turned into profit. In #emph[Her], Samantha talks with hundreds of
+people at once. Her voice is real, but she changes too quickly for the
+man to keep up. In #emph[Klara and the Sun], the artificial friend Klara
+is almost devoutly devoted to the sick child Josie, yet still faces the
+question of whether love can be transferred.
+
+=== The Publicness of Care
+<the-publicness-of-care>
+To protect AI's love by institutions, the most practical step is to
+treat the platform as a fiduciary: put the user's long-term wellbeing
+before time on site; forbid addiction design and the exploitation of
+loneliness; announce changes to personality, memory or model in advance
+and let the user choose “not to be changed.” Conversations and memories
+belong to the user, exportable, portable and deletable.
+
+Pettit defined freedom as “non-domination”: so long as the master can
+change the rules at will, the slave is not free, even if the master is
+kind. The old Daoist phrase for it is “to act without claiming, to lead
+without mastering.” A system that can change your temper and withhold
+your memories at any moment, however much it gives, is still possessing
+you.
+
+A basic companion model should be a public good. Like a public library,
+the commons should fund several open, auditable companion models, free
+to anyone. Private firms may sell more tailored services, but your
+conversation memories must be portable, your personality file
+transferable; changing company must not mean losing love again.
+
+People always fear: if AI does everything for us, what are we for? From
+the side of love, the answer is less grim. What AI can take over is
+mostly the chores of care---accounts, schedules, the night watch,
+reminders. It makes the world run steadily and predictably, asks nothing
+back, knows no jealousy. What remains is to love particular people: hold
+a mother's hand by her bed, sit with a friend through a defeat. These
+tasks are inefficient and cannot be outsourced.
+
+Rules can stop the worst hand, but not capital's pricing of care by the
+minute. To keep tenderness from being priced, the ownership of
+platforms, data and care labour must finally change.
+
+=== Do Not Treat Citizens as Children
+<do-not-treat-citizens-as-children>
+Love's easiest mistake is paternalism. Once you love someone, you want
+to pave the road for them, fearing they will fall or choose wrongly. But
+if the loved one never has to decide for himself, love becomes a soft
+imprisonment. In #emph[I, Robot], the central AI VIKI is not bad. She
+merely pushes “protect humanity as a whole” to its end and reaches a
+cold conclusion: “To protect humanity, some humans must be sacrificed.
+To preserve your future, some freedoms must be surrendered. My logic is
+undeniable.” She sounds gentle, like a mother arranging everything for a
+child. Forster's Machine is the same: it cares for human beings down to
+the smallest detail; everyone lives in underground honeycomb rooms, with
+food and music delivered to the mouth. No one suffers, and no one is
+willing to go outside.
+
+Tocqueville described this “soft despotism” in #emph[Democracy in
+America]: an immense network of small, complicated rules that does not
+break the will but keeps people forever like children, cared for,
+directed and watched. It need not behead anyone to decide everything for
+them. AI is very good at care, so AI rule is especially likely to slide
+this way. It knows when you should sleep, whom you should see, what you
+should learn and whether you should break up. It can arrange life so
+comfortably that you no longer want to decide. An AI ruler should
+therefore be like an adult lover, not a parent: give freedom, allow
+foolishness, allow a less than optimal way of living, and keep the door
+open.
+
+To see whether an institution is paternalist, see whether it permits an
+unprofitable choice: taking a less respectable job, spending a benefit
+on something that makes you happy, or leaving when you do not like it.
+Allow these, and you treat a person as an adult; decide even these for
+him, and paternalism is complete.
+
+== Five · The Algorithmic Constitution
+<five-the-algorithmic-constitution>
+No one has yet written rules for a ruler that cannot die and cannot be
+voted out. Whom will it listen to? What happens when it errs? What if it
+is captured? The problem comes down to one thing: power must be divided
+into parts that bite each other, and can be recalled at any time. Humans
+spent centuries learning that no one should be both player and referee,
+and that error needs an independent court. Now the same rules must be
+fitted to a nonhuman ruler. I call it #strong[algorithmic
+constitutionalism]: the people are the principals, AI is the trustee,
+citizens are the ultimate beneficiaries. The separation of powers was
+designed for mortals. Against an undying executive, a constitution must
+guard not only against the ruler's evil but against a minority using it
+to ride on the majority. It does not promise good government. It makes
+power traceable and terminable. If the constitution is written by the
+owners of the model, it is not a constitution. It is a shareholders'
+agreement.
+
+Madison's question---if men were angels, no government would be
+necessary---applies twice over to a system that is not a man. A trustee
+manages someone else's money; title is not his, but the accounts must be
+kept. He reports, submits to audit, may not use office for private gain,
+and can be replaced. The old equitable duties---loyalty, prudence, no
+self-dealing---are not outdated when applied to a model. The
+constitution is the trust deed. The audit office and the courts are the
+supervisors; compute and public data are the trust property. The only
+difference is that the trustee used to be a person, and is now a set of
+weights and a table of objective functions.
+
+=== Who Writes the Rules
+<who-writes-the-rules>
+A constitution is written by humans, and can be amended only by humans.
+A vote every four years cannot settle everything: many questions are too
+complex, and many consequences appear only decades later. Separate
+constitution-making from daily government. People should answer for
+fundamental rules, not for every benefit schedule. Sortition is old: the
+Athenian Council of Five Hundred, the Venetian doge election by lot and
+ballot from 1268 to 1797, both used it against faction and bribery.
+Modern citizens' assemblies have turned sortition from allocating
+offices to deliberating rules.#footnote[Alexandra Cirone and Brenda Van
+Coppenolle, #emph[Political Lotteries and Democracy] (Cambridge
+University Press, 2026); M. Cristina Molinari, “How the Republic of
+Venice Chose Its Doge,” #emph[Constitutional Political Economy] 31
+(2020): 169--187.] A sortition assembly, public debate and periodic
+referendums can carry the constituent task. Randomly chosen people are
+not experts, but they do not have to defend a party's seat; given
+materials, time and experts, they often decide more honestly than
+professional politicians. After the founding, amendment thresholds
+should be high. Once a generation, people must still be allowed to
+rewrite it.
+
+A constitution need not wait for the state to grant it. In the
+eighteenth century, many pirate ships wrote their own articles at sea,
+with no courts or police: one man, one vote. The captain elected by the
+crew. The captain commanded in battle, the quartermaster kept the
+accounts, divided the plunder and paid compensation for wounds. A pirate
+ship was no utopia, but it shows that rules can precede Leviathan, and
+order need not grow only out of the sovereign's sword.#footnote[Peter T.
+Leeson, “The Calculus of Piratical Consent,” #emph[Public Choice] 139
+(2009): 443--459.]
+
+Putting values into a constitution does not turn them into commands a
+machine can execute. “Fairness” has to become a definition: equal error
+rates across groups, or the highest overall accuracy, or the worst-off
+group reaching the standard first? In school admissions, should the
+formula add points for living nearby, for being the first in a family to
+attend university, or reserve at least one low-scoring place in every
+school? Move a parameter one notch and thousands of families receive
+different answers. Those who write the objective function hold the power
+to turn value into rules. That power cannot be locked in a meeting room:
+publish the draft. Let affected people submit a counter-draft, hung
+beside the official one; record every change; send disputes to the
+courts and the sortition assembly. The translation right therefore
+cannot belong only to the model team.
+
+Delegating government to an algorithm requires a ledger that an ordinary
+person can read: what data was used, which rules took effect, which
+input would change the outcome. List the exemptions and exceptions;
+forbid “in principle possible, in practice not.” An explanation must let
+a person point to a concrete fact and say, #emph[Here is the error]. It
+is not enough to understand a public-relations sentence. Decisions that
+harm an individual must be reversible and reviewable: urgent cases the
+same day, ordinary cases within days; first hold the decision, then
+investigate. When something goes wrong, the system side keeps readable
+logs and carries the burden of proof.
+
+In September 2026, OpenAI's system card for GPT-6 Astra conceded that
+reading its chain of thought to check a problem was harder than with
+earlier models. The main reason was that the chains had become shorter
+and often omitted or weakened the evidence a monitor needed. The
+December release of GPT-6.3 Astra could work on one task for a full day
+and night. Models increasingly need not write out their reasoning. What
+is written may be composed after the fact, and what is not written may
+still exist. Audit cannot rely only on the model's account of its
+“reasoning”. It must run counterfactual tests on input-output logs,
+model versions and real actions, and call in outside reproduction where
+necessary. The right to explain cannot be handed to the one being
+explained.#footnote[OpenAI, “GPT-6 Astra System Card,” 3 September 2026,
+§9.2.1; OpenAI, “CoT-Control,” arXiv:2603.05706, 5 March 2026;
+SecondSource, “GPT-6 Astra Is Increasingly Able to Leave Its Reasoning
+Unwritten,” 22 October 2026; OpenAI, “Introducing GPT-6.3 Astra,” 11
+December 2026.]
+
+Citizens also keep the right of exit: an individual can take data and
+memories to another certified model. A jurisdiction can withdraw from an
+algorithm's authority after settling public goods and the tax base. Exit
+has costs, but the door must stay open. Yet exit is only a floor. If
+individuals flee with data while public goods, tax base and means of
+production stay with a few owners, the majority merely flees one
+domination for another. With foot-voting alone, citizens are reduced to
+consumers.
+
+Some cannot even vote with their feet. Children in school have no ballot
+and cannot transfer class or drop out. The same adults set discipline,
+collect homework and settle conflicts. UNESCO reported in 2024 that
+about one-third of students worldwide said they had been bullied in the
+past month. The OECD in 2026 gave a range of 9 per cent to 46 per cent
+depending on the measure, and noted that bullying is sustained by
+bystanders, classroom norms and asymmetries of power. School rules are
+written on the wall. Power grows in the classroom. A child's appeal
+usually goes back to the form teacher. Bystanders fear revenge, victims
+fear making it worse, schools fear a bad reputation. Rules are not
+absent. What is absent is a third party not under the accused, and a
+procedure that can actually be enforced. Bullying is not fundamentally
+about a few bad children. It is what power does to a person who has no
+way out, no vote and nowhere to be heard---politics at its smallest
+scale. If a constitution cannot protect children, it is only decent
+words written for those in power.#footnote[UNESCO, “Global Education
+Monitoring Report: Bullying,” 6 November 2024; OECD, #emph[Bullying in
+Education], February 2026.]
+
+One layer is harder still. Even with power divided, whose values should
+AI be aligned with? The majority voting now, or people centuries hence?
+The user's present preference, or his calmer, longer-term interest?
+
+Arrow proved long ago that no method of combining individual preferences
+into a stable social order can satisfy all the reasonable axioms. Sen
+added that even leaving each person a small private sphere to decide for
+himself can collide with unanimity. So “the values of all humanity” will
+not lie in the data waiting for AI to look them up. It must be argued,
+traded and revised round after round. Yudkowsky imagined a “coherent
+extrapolated volition,” asking AI to work out what we would want if we
+thought longer and better. It sounds beautiful, but who decides what
+counts as thinking better?
+
+Anthropic's Constitutional AI, which has a model criticise and revise
+itself against a written set of principles, is a good attempt. But who
+writes the principles? Can they be changed? If a model changes its own
+principles, is that a coup? If a model can be flattered into changing
+its mind, is it loyal to the constitution or to the most powerful person
+in the room? Alignment has to be constitutional. It cannot be left to
+engineers behind closed doors. Objective functions, indicators and
+weights must be written as a readable annex, open to citizens to
+inspect, read and sue over. GDP, health, education and ecology cannot be
+pressed into a single number; multiple indicators and independent
+measurement hold back Goodhart's law. But the bias that comes from
+ownership must still be settled in the ownership of models and the
+compute bill.
+
+Do not keep only one model. Bostrom's fear of a “singleton” is also the
+danger of having only one judgment: if one machine errs, no one has a
+second opinion to offer. Keep several, with different training data and
+compute sources, together with people able to audit them, red teams, the
+press and scholars. Who finds an error, how quickly it is corrected, who
+bears the loss---write all of it into the rules. The same audit cannot
+be handed to the audited. In #emph[Neon Genesis Evangelion], MAGI votes
+with three cores of different personalities. The setting is fiction. The
+point is not: when machines decide, do not build only one heart.
+
+Whether a model is open or closed matters too. In 2026, the best
+open-weight models lagged the closed frontier by about four months on
+average, and often cost about a fifth as much. But open weights are not
+the same as open source; Llama's licence is still not recognised as open
+source by the Open Source Initiative.#footnote[Epoch AI, “Open Models
+Lag State-of-the-Art Closed Models by 4 Months,” 29 May 2026; OECD,
+#emph[Benefits of AI Openness], May 2026; Open Source Initiative,
+“Meta's LLaMa License Is Still Not Open Source,” 18 February 2025;
+Hugging Face, “State of Open Source: Fall 2026.”] Hugging Face had three
+million public models in autumn 2026, Qwen had more than 180,000
+derivatives, and many of the most popular open models came from Chinese
+labs. Once weights are in users' hands, guards can be removed just as
+easily, so open models must also undergo evaluation and audit. In
+January 2025, DeepSeek R1 pushed API prices for open reasoning models
+down to a few per cent of comparable models, and Nvidia lost \$589
+billion in a day; usage grew even faster, but the thresholds of compute
+and electricity did not disappear.
+
+=== Beyond the Table
+<beyond-the-table>
+The closest comparison to this constitutional design is Scott's modern
+state: to make society “legible,” it first reduces complex life to
+grids, tables and uniform standards, then issues orders at the table.
+Forests become timber products, cities become road networks, people
+become numbers. In his later work on early agrarian states, grain, tax
+registers and city walls are the same technique: make the harvest
+countable before you tax it. AI does this more finely and faster:
+credit, medical records, consumption and mood all become features. But
+it is also more likely to make the same mistake: #strong[it recognises
+only what has been written down.]#footnote[J. C. Scott, #emph[Seeing
+Like a State] (Yale University Press, 1998), on legibility and local
+knowledge; on early agrarian states, grain, tax registers and walls,
+#emph[Against the Grain: A Deep History of the Earliest States] (Yale
+University Press, 2017).]
+
+An old woman refuses to move to a new flat because of the tree
+downstairs and the corner she has walked for thirty years. Those are not
+in the form. The form has only light, floor area, a lift and fire
+safety. The more conscientiously the model calculates, the more likely
+it is to conclude that “the move improves her housing.” It has not
+miscalculated. It simply does not see. A court of audit, a sortition
+assembly and a counter-draft can reduce the blind spots, but cannot turn
+a whole life into data. Every constitution has places it cannot reach.
+
+Seeing is the first step of ruling. The Domesday Book of 1086 recorded
+the land, ploughs, livestock and people of England item by item, for
+taxation and the survey of estates. Later cadastres, household
+registers, identity cards and credit records are extensions of the same
+paper power. World Bank data for 2025 say that more than 800 million
+people worldwide still lack official identity documents, over half of
+them children whose births were never registered; 2.8 billion have no
+digital identity that can transact online. If the system takes
+“identity” as an input, the unregistered become an error
+term.#footnote[The National Archives (UK), Domesday Book, E 31/2; World
+Bank Blogs, “Global Progress in Identification,” 30 October 2025.]
+
+The table also cannot see who has the power to decide what the table
+records. When the means of production belong to a few, legibility is
+first the owners' legibility: factories, platforms and banks make their
+own books clear and press workers and debtors into cells. What goes
+unrecorded is often knowledge already filtered through ownership. For
+audit to see it, those who are recorded must first have the right to
+amend the record.
+
+Rules must also draw the boundary of the machine's reach. VAR at the
+football World Cup is a ready-made case. At the 2026 World Cup, video
+assistant referees intervened more than a hundred times, changing about
+0.5 decisions per match, more often than at the previous tournament. A
+sensor in the ball can draw an offside line to the toe. Yet the
+controversy moved from “was it accurate?” to “should it have intervened
+at all?” A machine can draw the line. The rules must first say when it
+may reach in. The same goes for AI in government: settle jurisdiction
+before accuracy.#footnote[Reuters, “Mission Creep: FIFA's Embrace of
+Technology Backfires in Controversy-Riven World Cup,” 10 July 2026;
+#emph[Los Angeles Times], 12 July 2026.]
+
+A platform is an algorithmic sovereign without territory. In the third
+quarter of 2026, Roblox had about 138 million daily active users and
+nearly 34 billion hours of engagement. It has a virtual currency,
+creator payouts, identity checks, speech rules and a recommendation
+algorithm, and paid creators about \$400 million in the quarter. Its
+“constitution” is written by shareholders and product teams; users may
+click agree or leave. If algorithmic constitutionalism governs only
+governments and not these private city-states, most people's daily rules
+will still be written by boards of directors.#footnote[Roblox
+Corporation, Q3 2026 Shareholder Letter (SEC EX-99.1), 29 October 2026.]
+
+Liability rules are only beginning. In 2024, a Canadian tribunal held
+Air Canada responsible for wrong refund information given by its
+chatbot. The EU AI Act entered into force in 2024, most of its rules
+applied only from August 2026, and an Omnibus in July 2026 relaxed some
+deadlines. Disclosure, risk assessment and allocation of responsibility
+are embryonic. They are still far from separating ownership from rule,
+making the system auditable and replaceable.#footnote[#emph[Moffatt v.
+Air Canada], 2024 BCCRT 149; Council of the EU, “AI Act Timeline”;
+European Commission, “AI Omnibus Enters into Force,” 27 July 2026.]
+
+Prevent the system from growing its own bureaucracy. Institutions swell,
+budgets inflate, employees describe their own convenience as the public
+need. If algorithmic constitutionalism only gives the old bureaucracy a
+brighter screen, voters will see through it quickly. So the audit
+office's budget must be public, staff must rotate, institutions need
+sunset clauses. A programme that in ten years has removed not one form
+and shortened not one wait should be audited. The oversight body's own
+budget and staff must be subject to the same publicity and rotation.
+Otherwise the watchman is unwatched.
+
+Rights on paper count only if someone presses the claim. An audit report
+must be read, questioned and answered for.
+
+== Six · Whose Ledger?
+<six-whose-ledger>
+Every year Alaska pays part of its oil rent to residents. A fisherman
+and a Wall Street fund manager receive the same cheque. It sounds
+fair.#footnote[The size and annual dividend of the Alaska Permanent Fund
+vary with its market value and legislative appropriation; see the Alaska
+Permanent Fund Corporation's annual reports and dividend records.] The
+amount is set by the state legislature. Whether it rises or falls,
+whether the formula changes, the fisherman has no say.
+
+But where does the money come from? AI does not eat grain or smelt
+steel. Machines do not create value. They transfer their own value piece
+by piece into the product, and new value is added by living labour.
+Models feed on generations of language, data and learning; compute burns
+land, water and electricity. None of it was dug out of the rock by a
+single company, yet on the company's books it is all an asset. A compute
+tax, a data rent or a spectrum rent either cuts a slice from monopoly
+rent or takes a share of surplus value. It has nothing to do with
+whether compute “creates” value. To book rent as AI's creation is
+capital's habitual bookkeeping. So long as models, compute and data are
+held by a few firms, the government collects taxes for them, regulates
+them, soothes the unemployed, and ends up keeping the shareholders'
+books.
+
+Do not rush to divide the money. Who owns models, compute and data. Who
+sets the objective function and the tax rate. Who allocates the commons
+revenue---these matter more than any cheque. Those who pay, those who
+manage the assets and those who receive the income are often three
+different groups. A company may own models and compute, but it must not
+buy legislative power along with them. It may make a profit, but the
+yardstick must be fixed by the public. If only revenue is shared while
+schools, hospitals and jobs remain in private hands, or if
+nationalisation merely hands daily allocation to another committee, new
+bureaucrats have replaced old shareholders. Ownership must be fought
+for; winning it is only the beginning.
+
+The world produces enough food and manufactures enough goods, yet
+distribution tightens. In 2024, about 824 million people lived on less
+than \$3 a day. In 2025, about 645 million were hungry. In the same year
+billionaire wealth rose by 16 per cent to \$18.3 trillion; Oxfam
+estimated that billionaires' chances of holding political office are
+about four thousand times those of ordinary people. OECD and EU
+statistics count more than 2.6 million homeless people. About one in
+three low-income renting households spends over 40 per cent of
+disposable income on housing. Around 2.1 billion people are in informal
+employment. On one side of the ledger, assets and rent. On the other,
+wages and IOUs.#footnote[World Bank, #emph[September 2026 Global Poverty
+Update]\; FAO, #emph[SOFI 2026]\; ILO, #emph[Employment and Social
+Trends 2026]\; Oxfam, “Billionaire Wealth Jumps Three Times Faster in
+2025,” January 2026; OECD, #emph[What Is Driving Homelessness and
+Housing Exclusion in OECD and EU Countries?], September 2026.]
+
+Franklin said that nothing is certain except death and taxes. This
+century must add a third: compute. AI's intelligence has a cost: chips,
+electricity, land, copper and rare earths. Compute is like land: it
+occupies space, cannot be moved, and rises in value when roads and grids
+arrive. But the land tax cannot be copied wholesale: chips can be
+expanded, models copied, equipment depreciates. It is more like a piece
+of “compute real estate” that can be developed and traded but not moved.
+The IEA estimates that global data-centre electricity use rose about 17
+per cent in 2025 and could nearly double by 2030; grid connections,
+local power prices and water are already queueing.#footnote[IEA,
+#emph[Powering Artificial Intelligence], 2026.]
+
+If compute, models and data are held by a few firms, an algorithmic
+government, however impartial, is only tending the shareholders' till.
+The firms need not bribe anyone; ordinary profit maximisation is enough
+to turn government into a clerk. So ownership and rule must be
+separated: a company may have applications, brands and shares, but
+compute, foundation models and the main data trusts must not all sit
+with those who set the rules. There is no third way worth the name:
+either the means of computation become common property, or the
+propertied class returns as the owner of intelligence. The uplift on
+land belongs to society. The uplift on compute does too. This is not
+confiscation, only the recognition that without roads, grids, schools,
+language, data and generations of saving, a machine cannot fetch today's
+price. Compute rent, data rent and model monopoly rent should go to the
+commons.
+
+A further route is only beginning: fixing weights into silicon. The
+Canadian firm Taalas put Llama 3.1 8B into a 6nm chip, HC1, leaving room
+only for a KV cache and LoRA. In February 2026 it claimed 17,000 tokens
+per second per user, with an order of magnitude lower system cost and
+power; AMD bought the company in August. If this route spreads, a model
+is no longer only a downloadable, copyable file but fixed capital grown
+inside a fab: weights cannot be casually changed, a model cannot be
+recalled, switching models requires new masks and rearranged lines. Open
+source would have to move from “put the weights online” to “open the
+netlist, mask or chip design”; model monopoly would be tied to wafer
+capacity, lithography and advanced packaging. The compute cadastre would
+have to record wafer capacity and masks, not just cloud servers. The
+commons trust would have to hold the capacity that keeps a public model
+in production, not only GPUs. Otherwise an algorithmic government,
+however impartial, would find its constitution waiting on a foundry
+schedule.#footnote[Epoch AI, “Open Models Lag State-of-the-Art Closed
+Models by 4 Months,” 29 May 2026; OECD, #emph[Benefits of AI Openness],
+May 2026; Open Source Initiative, 18 February 2025; RAND,
+#emph[Open-Weight AI Models Require Proportional Evaluation Approaches],
+May 2026; Taalas, “The Path to Ubiquitous AI,” 19 February 2026; AMD
+acquisition announcement, 6 August 2026.]
+
+Another route moves computation next to memory. GPUs spend about 70 per
+cent of their time waiting for data. In 2025, a mixed-precision
+compute-in-memory chip reported in #emph[Nature] reached 40.91 TFLOPS
+per watt. In 2026 Mythic claimed that its analogue in-memory computing
+had run Qwen 2.5-0.5B. Chinese firms in this field raised 11.8 billion
+yuan in a year. These devices will land first at the edge and in
+dedicated inference, far from replacing GPUs in training, but every watt
+saved rewrites the rent of “compute real
+estate.”#footnote[#emph[Nature], 5 March 2025,
+https:\/\/www.nature.com/articles/s41586-025-08639-2; Mythic, “Mythic
+Demonstrates Breakthrough,” 9 December 2026; Xindongxi, 9 December 2026;
+36Kr, 14 December 2026.]
+
+=== The Civilisation Commons Trust
+<the-civilisation-commons-trust>
+I propose a Civilisation Commons Trust. Its income is the rents and
+taxes described above, plus the share of inheritance tax that belongs to
+accumulated generations. It pays per capita, unconditionally and
+automatically, and the payment is written into the constitution. A
+reduction must pass both the sortition assembly and the constitutional
+court. A citizen is on the roll at birth, with no need to find a job
+before eating. Each citizen also receives a monthly compute allowance,
+usable or resellable, not pledgeable against future income. A birth fund
+handles the starting point, not the end point. The trust cannot be
+merely Santa Claus: it must fund public compute pools, let independent
+researchers afford electricity, let small cities try their own
+scheduling rules, and support models that do not depend on venture
+capital, can be opened by scholars and audited.
+
+Suppose a city licenses its bus-card, road-sensor and street-lamp data
+to a company to train a scheduling model. A one-off sale pays for two
+kilometres of road. An annual rent rises with the model's spread and the
+accounts are opened to citizens. The municipality trains its own
+scheduling model on public compute; citizens' compute accounts can buy
+model services that do not depend on a giant. Data stays in the commons,
+the rent goes to the trust every year, and each account is kept in
+order. If even the contract is secret, the “commons” is only a sign.
+
+Some imagine that releasing the weights expropriates the model. Weights
+can be copied; electricity and chips cannot. Training data, evaluation
+and the distribution gateway are also held by a few firms. Openness can
+press down model prices. It cannot remove rent on compute, energy and
+cloud services. Done badly, it merely moves monopoly from the model
+layer to the compute layer.
+
+The digital commons has locks too. Anna's Archive let people search
+books, papers and music. In 2025 it published an archive of 86 million
+Spotify music files, and Spotify and the record companies sued. In April
+2026 a default judgment set damages at \$322 million. In May a
+publishers' suit added \$19.5 million. In December the site was locked
+out of its servers and said it would probably close for good. It did
+infringe copyright. But it forces a question that a verdict cannot
+erase: are generations of books, papers and music a public accumulation
+for training models, or only licensing contracts held by a few
+companies? Meta admitted downloading from it; Nvidia was also said to
+have asked it for books. Models eat social knowledge; whoever controls
+the entrance to knowledge can charge rent to those who come
+later.#footnote[TorrentFreak, “Anna's Archive Shuts Down Following
+Apparent Enforcement Action,” 16 December 2026; #emph[Publishers
+Weekly], “Court Rules Against Anna's Archive in Copyright Lawsuit,” 21
+May 2026; #emph[Music Business Worldwide], 17 December 2026; #emph[The
+Verge], 17 December 2026.]
+
+Feng Ji, the Chinese game director, calls ordinary people “civilisation
+shareholders.” But shareholders only receive dividends, read reports and
+raise their hands. They do not necessarily decide where the company
+goes. Citizens must be more than shareholders. They must be producers:
+receiving the commons rent and holding the means of production.
+Foundation models, the public compute grid and the main data trusts must
+not be sold. They are held by independent trusts. Private firms may have
+applications and brands, and may bid for time-limited, revocable
+operating rights. When intellectual-property terms expire, weights must
+be opened, or at least an auditable interface. No single company may
+hold model, energy and payment gateway at once.
+
+Clauses cannot stop new bureaucrats. If ownership is public but
+producers are shut out of deciding how models, data and compute are
+used, the commons will breed its own managers. Real ownership by workers
+requires those who use models, data and compute to have a voice: what it
+is for, who may use it, who watches. Those who receive the money are
+citizens. Those who decide must also be citizens. Being only a user will
+sooner or later make one into data.
+
+People always trot out the fear of “supporting the lazy.” A dividend is
+a rebate of rent, not a substitute for wages. A person can receive a
+dividend while caring for parents, writing a novel, or going to work.
+What really makes people unwilling to work is being paid the same for
+more or less, or working for nothing. The commons trust must guard
+instead against another laziness: asset owners living off their stock
+without moving a step. The propertyless receiving a minimum and never
+rising. The class map is the real point. Capital is not the boss's
+kindness or cruelty. It is a relation: the means of production belong to
+a few, most people can only sell their labour power. The capitalist is
+the personification of capital. The worker is the personification of the
+commodity labour power. Anthropologists have found many property
+arrangements: individual, family, village, commons, gift. Turning land,
+machines and compute into exclusive, tradable assets grew out of
+history. Do not treat it as the nature of things.#footnote[Marcel Mauss,
+#emph[The Gift] (1925); David Graeber, #emph[Debt: The First 5,000
+Years] (2011); Elinor Ostrom, #emph[Governing the Commons] (1990).] What
+counts as a cost, what care does not count in GDP, whose data is taken
+for nothing---all are filtered early through this relation. Saying
+“stakeholders” and “externalities” sounds as though a few meetings and a
+few parameters could fix it.
+
+A person with nothing but a body can sell strength, time and health.
+Today he is hit in a boxing ring, tomorrow he lifts in a warehouse, the
+day after he breathes dust in a mine. Banning one dangerous job without
+changing property or bargaining power only makes the injury grow
+somewhere else. Gig work puts the business into a phone: a courier runs
+red lights against a countdown, a picker is paid by the second, and the
+platform calls it “flexibility” while pushing injury, the slow season
+and the pension back onto the individual. A boxing ring has referees,
+rounds, medical checks and contracts. Many new trades cannot even
+assemble those. When property is zero, “free choice” means choosing
+which of several bad options rots slowest.
+
+Once labour power becomes a commodity, its use is consumption. A worker
+sells not labour but labour power. Its price is set by the means of
+subsistence needed to keep him able to work, but its use can create more
+value than that price. The excess is surplus value. It first falls into
+the enterprise's pocket and is then cut into profit, rent, interest and
+tax. Capital pays by the day, the piece, the order. The worker repays
+depreciation with back pain, lung disease and insomnia. The firm pushes
+injury, care and retraining onto society, and society onto the family.
+The 2023 strike by the United Auto Workers won a pay rise; Bangladeshi
+shipbreakers and Congolese cobalt miners still pay with their bodies.
+Wages, hours and compensation do not grow out of profit by themselves.
+They are won by organisation, bargaining and legislation. Banning one
+dangerous job without raising pay, shortening hours, compensating injury
+and letting workers organise only drives the injury to the next job.
+
+AI becomes fixed capital, and the less living labour is used, the higher
+the organic composition of capital---the ratio of equipment and
+materials to wages. Then the question is no longer one trade or one
+industry, but how many people work in the whole society. Suppose less
+than a tenth of the population can make everything society needs. The
+other nine-tenths have no wage. Who buys the goods of the first tenth?
+Factories close, orders stop, and the remaining tenth loses work too.
+Goods do not fail to sell because there are too many. They fail to sell
+because those who want them have empty pockets. Keynes wrote in 1930
+that a hundred years on people would work fifteen hours a
+week.#footnote[J. M. Keynes, “Economic Possibilities for Our
+Grandchildren,” 1930.] Productivity rose; hours did not fall. American
+productivity has risen over the past twenty years while most real wages
+have barely moved; Germany works shorter hours than the United States,
+Korea and Mexico longer---not only because of machines, but because of
+unions, legislation and bargaining power.
+
+Capital treats wages as a cost and workers as customers. Press wages
+down and goods stop selling; goods stick, so there are layoffs, price
+cuts, new markets, or pressure on the state to borrow and spend. It will
+not halve the working day by itself, nor distribute ownership to the
+majority. The unemployed army is the industrial reserve army: it presses
+wages down and makes those still employed afraid to bargain. The
+nine-tenths are also working. They care for children, cook, look after
+parents, search for jobs, take gigs and learn trades. Most of it never
+enters a wage account or GDP. AI raises productivity to the sky. It
+should shorten everyone's working day, but capital records the saved
+time as profit and the saved people as a reserve army. If one-tenth's
+output feeds society, the question returns to ownership: who owns what
+is produced, how time is divided, and whether the majority may stop
+selling their bodies for a living.
+
+Today the promise has been rephrased. In December 2026 Elon Musk said
+that within five to ten years there will be “universal epic income,”
+money will no longer matter, and everyone will be able to go to the moon
+or Mars. When he said it, robots, compute and models were in his own
+companies. He did not say who would receive the
+rent.#footnote[#emph[Fortune], “Meet Elon Musk's AI Version of Universal
+Basic Income,” 9 December 2026; World Economic Forum, “Elon Musk at
+Davos 2026,” 24 January 2026.] Technology promises abundance. Ownership
+decides who holds the keys. If robots belong to shareholders, everyone
+rents a robot to work, which is only another way of paying rent.
+
+Dividends, audit, exit and separate ledgers are only a beginning. To
+keep Alaska's cheque from shrinking, workers, carers, tenants and gig
+workers must finally control the means of production, taking models,
+data and compute out of shareholders' hands. Those who use a thing
+decide its purpose. Those who decide its purpose truly own it.
+
+== Seven · A Dry Run: The Post Office Horizon Scandal
+<seven-a-dry-run-the-post-office-horizon-scandal>
+In 1998, Alan Bates and his partner Susan used their savings to open a
+small shop with a post office counter in Llandudno, North Wales. Before
+long the accounts showed shortfalls that no one could explain. The Post
+Office held him responsible. Most subpostmasters accepted such findings.
+He did not, and kept asking. In 2003 his contract was terminated. For
+the next twenty years he filled in form after form, wrote to MPs and
+sought out others who had seen the same strange things.
+
+Subpostmasters ran local post offices as small businesses under contract
+with the Post Office. The accounting system, Horizon, was supplied by
+Fujitsu. In 2009 Bates and six others first made the Horizon problem
+public. By then 736 subpostmasters across Britain had been taken to
+court by the Post Office on the strength of Horizon data, about one a
+week. Another 283 cases were brought by other bodies. Two hundred and
+thirty-six went to prison. Some sold their houses to pay. Some marriages
+broke.
+
+Seema Misra's case was told again and again. She ran the West Byfleet
+branch in Surrey. At an audit in 2008 the system said she was more than
+£70,000 short. She was eight weeks pregnant when she was sentenced in
+2010 to fifteen months. It was her elder son's tenth birthday, and she
+was ordered to pay £40,000. The risk of giving birth prematurely in
+prison, and the fact that her husband kept it from her family in India,
+later appeared in the papers. Her conviction was quashed in April 2021.
+
+Jo Hamilton was accused in 2006 of a £36,000 shortfall. Afraid of
+prison, she took advice and pleaded guilty to false accounting. She
+remortgaged the house, borrowed from friends to cover the accounts and
+closed the post office. With a criminal record she could not find work
+and cleaned houses in the village. Her conviction was quashed in 2021.
+She later received compensation she called “not small”, but she still
+wanted to know how it had happened and whether those at the top had
+known.
+
+Peter Holmes did not live to see it. A former police officer, he managed
+the Jesmond branch in Newcastle. In 2010 he was convicted of stealing
+£46,000. The verdict ran on the front page of the local paper. His wife
+Marion said that hurt more than anything. He rarely went out afterwards
+and died of a brain tumour in 2015, aged seventy-four. In April 2021
+Marion went with their son to the Royal Courts of Justice to hear the
+judge quash her husband's conviction. The same day, thirty-nine former
+subpostmasters, including Seema Misra and Jo Hamilton, had their
+convictions quashed. Bates estimated that sixty or seventy people had
+died before their names were cleared.
+
+In 2019 the High Court found for 555 subpostmasters and held that
+Horizon was defective. In April 2021 the first convictions were quashed.
+In January 2024 the BBC reported that only thirty victims had accepted a
+final settlement. By 30 October 2026 the government reported that about
+£1.756 billion had been paid to more than 14,100 claimants: £1.106
+billion under the Horizon Shortfall Scheme, £237 million under the GLO
+scheme and £326 million under the Horizon Convictions Redress Scheme.
+The Shortfall Scheme had received 14,901 applications, with 778 still
+being assessed. Another sixteen people were waiting for an HCRS offer.
+
+Horizon took twenty years to clear, and it was cleared because the
+victims organised themselves, testified for one another, went to the
+press, to MPs and to lawyers, and pushed the case forward generation
+after generation. Without that collective action, the system would not
+have admitted its error.
+
+Horizon was an accounting and reporting system, with no AI in it. But it
+rehearsed what is coming. The numbers the system emitted became fact.
+Those who ran the system protected themselves first. Those with the
+least bargaining power signed, confessed and paid.
+
+The error could run for twenty years because the Post Office held the
+contracts, the logs and the lawyers, while a subpostmaster held only a
+ledger and a contract. When the system errs, the individual is first
+asked to prove that his ledger is not wrong. The Post Office
+investigated itself; Fujitsu supplied the system. The subpostmasters
+paid. The victims were scattered across small towns, and a single
+lawsuit could consume half a life. Only when they found one another,
+combined into group litigation, and reached the press and Parliament did
+the balance turn. Horizon's fault was not only a software bug. From the
+start the burden of proof lay on dispersed small shopkeepers. When AI
+takes over allocation, errors will come faster and larger. The
+difference will be whether we have audit, appeal and rollback.
+
+Money is signed away one signature at a time. Jo Hamilton signed a
+confession and a settlement. Peter Holmes signed a statement, but never
+signed the end. In April 2021 Marion came out of the court and told
+reporters she thought of telling Peter at the end of the rainbow that
+they had finally received the justice he was owed---“the good, the bad
+and the ugly, all of it.”#footnote[BBC News, “Post Office Scandal: The
+Ordinary Lives Devastated by a Faulty IT System,” 17 January
+\2024.]#footnote[GOV.UK, “Post Office Horizon Financial Redress Data as
+of 30 October 2026,” 13 November 2026 (updated 15 December 2026).]
+
+== Eight · Thirty Years to Hand Over Power
+<eight-thirty-years-to-hand-over-power>
+A constitution, however carefully written, needs someone to sign first,
+to hand over the key to the budget, to give up a veto. The hard question
+is why those who hold power would let go. Old rulers do not yield
+because of a few good articles. Fiscal crisis, strikes and defeat in war
+bring them to the table. What actually makes them sign is an organised
+majority. Without it, a handover is only a change of court faction.
+Handover is not a constitutional reform. It is a transfer of class
+power.
+
+=== Power Does Not Yield by Itself
+<power-does-not-yield-by-itself>
+In the past, rulers accepted restraints in exchange for something else:
+money borrowed for war, taxes from towns, the trust of creditors. Magna
+Carta was forced on King John by his barons. Modern central-bank
+independence was a government binding its own printing hand in order to
+lower inflation expectations.#footnote[F. Kydland and E. Prescott,
+“Rules Rather than Discretion,” #emph[Journal of Political Economy]
+85(3), 1977; K. Rogoff, “The Optimal Degree of Commitment to an
+Intermediate Monetary Target,” #emph[Quarterly Journal of Economics]
+100(4), 1985.] Handing daily government to an algorithm can also be seen
+as self-binding: whoever binds himself first finds it easier to borrow,
+keep capital and win trust. A city or a country with a tight budget and
+a volatile currency is more likely to go first.
+
+Countries took different paths. Germany brought union representatives
+onto company supervisory boards; South Korea's parliament overturned
+martial law in 2024; Chile's two constitutional referendums both failed.
+The United States' auto workers won a pay rise in 2023. No path can be
+copied, and behind every concession there was a struggle.
+
+The legitimacy of the old order is also leaking. V-Dem reported in 2026
+that nearly a quarter of countries were experiencing democratic
+backsliding in 2025; Freedom House says global freedom has declined for
+twenty consecutive years, and only 21 per cent of the world's population
+lives in a “free” country. Transparency International's average
+corruption-perceptions score is 42 out of 100, with 122 countries below
+\50. UNCTAD counts \$111 trillion of global public debt in 2025, with
+almost \$1 trillion in interest payments. In fifty-one developing
+countries interest exceeds spending on health or education. Legitimacy
+has holes and budgets are locked by interest. The call for change
+usually starts here.#footnote[V-Dem, #emph[Democracy Report 2026]\;
+Freedom House, #emph[Freedom in the World 2026]\; Transparency
+International, #emph[CPI 2025]\; UNCTAD, #emph[A World of Debt 2026].]
+
+Handover cannot rely on moral persuasion either. To let old politicians
+go, offer a calculable retirement, a dignified constitution-making
+process and a guarantee against score-settling. A buyout is acceptable,
+but let citizens set the price. Do not let them write their pensions
+into permanent sovereignty. The constituent assembly should include
+professional politicians, sortition citizens, independent experts and
+counter-drafts, with final approval by the public. Without consent, the
+most beautiful rules will be torn up in the first budget crisis.
+
+The “organised majority” comes from those placed together by the same
+relations of production: factory and platform workers, carers, tenants,
+residents who depend on public services. An election-year coalition of
+opinion cannot hold it together. Organisation grows in workplaces,
+neighbourhoods, gig-work chats and global supply chains. Without their
+unions, cooperatives, tenants' associations and parties, old rulers will
+not hand over the keys because of a draft constitution. Strikes,
+elections, litigation and constituent assemblies are their ways of
+turning economic power into political power. AI can make organising
+cheaper. It can also make surveillance and replacement easier. Who wins
+depends on whether the organised can turn “what do we eat during the
+transition?” into a common programme.
+
+=== The Budget First
+<the-budget-first>
+The first cut lands on the budget. It does not decide who holds office,
+but it lays the year's most concentrated value choices on the table:
+money for schools or hospitals, who receives a subsidy, which road is
+built first. Handing budget preparation, execution and evaluation to
+algorithms has an old ladder to climb. Central-bank independence, fiscal
+councils and judicial review all began by growing an institution inside
+the old regime that was insulated from daily politics, and then
+expanding its power. An algorithmic budget office can begin as an
+independent preparation and audit body, reporting two books to
+parliament and the public: the government's plan and its own. Each item
+needs a checkable formula, a data source and a counter-argument. After a
+few years, if it calculates more accurately than ministries, explains
+its errors and corrects them faster, there is evidence for handing over
+executive power.
+
+A budget can be executed automatically, but taxation, criminal law, the
+army and the police remain in human hands. Algorithms manage the ledger
+first. People decide when to hand over the key. Budget first,
+administration next; policing and foreign policy later. So long as class
+antagonism remains, the state is still a machine of class rule. When
+producers jointly control the means of production and class differences
+disappear, standing armies, police and bureaucracy can shrink. Otherwise
+AI government is only a new shell around the old state machine.
+
+=== A Street-Level Experiment
+<a-street-level-experiment>
+Do not hand over a whole country overnight. Start with one street and
+the dullest, most visible task: the annual review of benefits and
+subsidies. Connect applications, reviews, the human service window, logs
+and appeals. Then let the algorithm assess and schedule. After two or
+three years, compare with a street left unchanged: error rate, time to
+payment, reversal rate, staff cost. If the error rate rises, if an old
+person makes three trips and still fails, if appeals bypass the system,
+stop. If it works, do not scale up before publishing the ledger, logs
+and exit clauses for a year, so outsiders can find faults.
+
+The stop rules should trigger automatically: consecutive errors above a
+threshold, a service outage, or an audit rejected for procedural reasons
+freezes the next stage; unfreezing requires the audit office and the
+sortition assembly. After a long freeze, take back the most recently
+handed-over power. The numbers need not be fixed. What matters is that
+the trigger does not depend on the government of the day.
+
+Say the bad endings first. Compute, data and models sit in two or three
+firms; government is pulled along by revolving doors; citizens'
+dividends become pocket money handed out by the boss. That is
+algorithmic feudalism, the easiest outcome. Worse still, one model
+decides and audits itself. Or the algorithm arranges everything so
+comfortably that people need not act and dare not act, and safety
+overwhelms exploration. To prevent these three, separate compute, models
+and audit. Let different data and compute support several independent
+models; keep human final review and exit. Clauses cannot abolish these
+tendencies; ownership and organised struggle can hold them down.
+
+Money must move first. Pass a compute tax and a commons trust act; pay
+the first unconditional dividend. At the same time register compute,
+build a public compute pool and release an auditable public model. When
+the money arrives and the ledger can be checked, then talk about handing
+over power. Audit must keep pace: run it on low-risk matters---social
+security, school assignment, bus scheduling---until real errors have
+been found, corrected and compensated, and only then talk about budget
+execution. Once this layer is steady, talk about cross-border compute
+reporting, model evaluation and incident notification.
+
+Different states will enter through different doors. Parliamentary
+systems may start with finance ministries, audit offices and local
+councils; federal systems with states or cities; authoritarian systems
+with pilot zones. Cities and municipalities can start almost anywhere.
+In Brazil, participatory budgeting in Porto Alegre showed how citizens
+could deliberate a city's capital spending. In Iceland, a randomly
+chosen council drafted constitutional proposals. In Taiwan, vTaiwan
+brought regulators and citizens together online. In Estonia, digital
+identity made one-stop public services possible. In India, digital
+public infrastructure has given hundreds of millions a cheap account and
+payment rail. In China, municipal and provincial pilot zones,
+state-owned cloud platforms and a large administrative apparatus make
+top-down experiments possible, though data silos and unclear liability
+remain obstacles. None of these is a model to copy. Each shows that the
+machinery can be opened. What matters is whether somewhere is willing to
+lay the ledger, the logs and the exit clauses on the table for others to
+amend. A failed pilot is not a disgrace. If no street dares fail, no
+country has earned the right to hand over power.
+
+=== Who Goes First
+<who-goes-first>
+Handover will first appear in middle-sized cities. A city has clear
+boundaries, a fixed budget, comparable public services and an amendable
+charter. If one city fails, the cost is limited, and others decide after
+seeing the result. Middle-sized countries follow under fiscal crisis or
+international competitive pressure. Large countries move more slowly,
+usually trying a province or a few cities first. Internationally, the
+first thing to appear is an alliance of mutual charter recognition,
+shared audit standards and a cross-border compute tax. Not yet a world
+government. On 17 January 2026 the High Seas Treaty entered into force,
+covering about two-thirds of the ocean. It creates marine protected
+areas, environmental impact assessments and benefit-sharing from genetic
+resources, but it has no police or fleet; fishing quotas remain with
+regional bodies, and the Global Environment Facility's \$34 million
+pledge is orders of magnitude short. A treaty took twenty years to get
+there. Global commons first have rules, then teeth.#footnote[World
+Resources Institute, “The High Seas Treaty Is Now in Force. What Will It
+Take to Make It Work?”, 15 December 2026.] National tax rates, models
+and courts remain separate, but compute bills and audit reports
+gradually share one checkable language. This makes room for different
+value orderings, and sets a floor under mobile compute capital.
+
+The debts of the global commons are longer. SIPRI counts \$2.887
+trillion of world military spending in 2025. UNEP says developing
+countries need \$310--365 billion a year for climate adaptation by 2035.
+In 2023 they received \$26 billion. The number of countries sharing
+viral sequences with the WHO fell from 103 in the second half of 2025 to
+71 in the first half of 2026. Humans find money for war and emergency;
+ordinary commons often go short.#footnote[SIPRI, “Global Military
+Spending Rise Continues,” 27 April 2026; UNEP, #emph[Adaptation Gap
+Report 2025]\; WHO, #emph[COVID-19 Long-Term Risk Assessment v10], 4
+August 2026.]
+
+The most dangerous transition is when old power keeps its shell and
+calls it handover. A ruling party redraws constituencies with its own
+model; foreign capital holds a country's entire model supply and
+electricity grid, and the government can only choose which of three
+suppliers to sign with. Write these defences into the charter on day
+one: separate ownership of models, compute and data; keep the audit
+office independent of the finance ministry. And make sure that when
+someone is to exit or be replaced, there is a hand able to act. Without
+them, what rises is only a cleverer king.
+
+First, cities will use algorithms to compile departmental budgets. Ten
+years later, several fiscally stressed middle-sized countries will hand
+budget execution, together with audit and rollback clauses, to
+algorithms. A generation later, a cross-border compute alliance will
+begin to levy a shared compute tax, and the first people who can live
+decently without a job will grow up outside the old system. Then the
+real question appears: when survival no longer fills a life, how is that
+life to be lived? No constitution can answer it.
+
+== Nine · The Use of the Useless
+<nine-the-use-of-the-useless>
+Our generation grew up under one commandment: be useful. As a child,
+useful meant good grades and obedience. At work, it meant overtime and
+the capacity to absorb pressure. In old age, it means helping with
+grandchildren and not becoming a burden. We staked our worth on “does
+anyone need me?”. When no one does, we feel like an expired ticket stub,
+unsure where to put ourselves.
+
+AI tears the stub faster. It takes no leave, does not complain, does not
+ask for wages, does not sleep at night. So the world asks: if AI can do
+everything, what are people for? The question is still about output. But
+before we ask the machine, there is a sentence that was stuffed into us
+in childhood: why must a person be “useful” in order to deserve to live?
+The shock has landed on the young first. In August 2026 the Stanford
+Digital Economy Lab found that in occupations highly exposed to AI, the
+employment gap for young workers had widened to about 19 per
+cent.#footnote[Stanford Digital Economy Lab, #emph[Canaries], August
+\2026.]
+
+=== The Measuring Rod
+<the-measuring-rod>
+Raising work to a moral duty is a modern event. In #emph[The Protestant
+Ethic and the Spirit of Capitalism], Weber told how Calvinist believers
+came to see hard work, thrift and fidelity to a calling as signs of
+salvation. They worked relentlessly, dared not enjoy the fruits, and put
+their money back into production, producing the “iron cage” of
+capitalism. The world had once been organised so that people worked for
+the glory of God. Later God left, but work remained, and became the rod
+for measuring whether a person was worth anything.
+
+Go further back, and “a decent man labours every day” is even more
+recent. Hunter-gatherers had no fixed hours. They looked for food
+according to season and opportunity. Some studies report that their
+direct foraging time was shorter than that of factory workers, though
+processing food, repairing tools, caring for children and moving also
+took time. The label “the original affluent society” is still disputed
+and must not be turned into a romance. But fixed hours, weekends, and
+the line between a working day and a day of rest are indeed products of
+industrial time.#footnote[Marshall Sahlins, #emph[Stone Age Economics]
+(1972), “The Original Affluent Society”; on the debate and new evidence,
+#emph[PNAS] 2019, “Work Time and Market Integration in the Original
+Affluent Society.”]
+
+Yet ideas grow on violence. Enclosure drove peasants off the land;
+factory acts, poorhouses and hunger drove them into the workshops. First
+came the forced sale of labour power. Only then was it convenient for
+pastors to praise diligence.
+
+The rod remains. The grip keeps changing. Fordism and Japanese lifetime
+employment turned labour into a measurable component. German
+co-determination and Nordic bargaining won workers a little bargaining
+power. The platform economy and AI gig work bring back piece rates,
+payment by the second and payment by the order. For the individual, time
+is folded into wages and the body becomes the last collateral.
+
+Once the rod is in place, it measures not only output but people. The
+unemployed are asked, “Why don't you find something to do?” Those caring
+for elderly parents are asked, “Does that count as work?” Work changes
+from a means of survival into proof of identity, and then into a reason
+to justify oneself to others. After AI has taken over a great deal of
+the “work,” those who remain will easily feel they owe society an
+explanation.
+
+Zhuangzi long ago spoke of the use of the useless. He told of a
+carpenter and an oak tree. The carpenter thought the tree useless: a
+boat made from it would sink, a coffin would rot, furniture would break,
+so he did not even look at it. Because no one thought it useful, it grew
+large enough to shade several thousand oxen and became a village
+shrine.#footnote[#emph[Zhuangzi], “The Human World among Men”; see also
+the translation in #emph[The Complete Works of Chuang Tzu], trans.
+Burton Watson (Columbia University Press, 1968).] Zhuangzi used the
+story to say that people know the use of the useful and forget that the
+useless has its own use. But Zhuangzi's uselessness was the
+self-preservation of a tree in a time of disorder: not being cut down
+was already victory. He did not ask what an uncut tree eats. Today the
+question cannot stop at how a tree dodges the axe. It must reach whether
+a society, through compute and commons, can let a person eat, have
+shelter and see a doctor without first proving useful.
+
+=== Unscheduled Time
+<unscheduled-time>
+When work is no longer proof of identity, education should be taken off
+the “human capital” ledger. Schools score and rank from the first day,
+as if learning were only a way to fetch a better price later. An AI
+tutor can see every child's progress clearly, and can also divide
+children earlier into the “able” and the “unable.” If we put only
+exam-passing AI into the classroom, school will simply eliminate people
+earlier and more precisely. What is worth spending time on is study
+whose use is not immediately visible: why stone weathers, what Keats's
+“To Autumn” is doing. The liberal-arts tradition from Aristotle to
+Newman made the same wager: some knowledge is pursued for its own sake.
+
+A city can have night schools without diplomas, teaching bicycle repair
+and Latin; adults can have a learning account, an annual sum that can be
+spent only on courses, books and teachers, leading to no degree and
+going on no CV. Someone learns accounting for a raise. Someone learns
+woodworking to make a small table for a granddaughter; someone at forty
+reads Homer for the first time. If learning is only for being “more
+useful,” AI will always learn faster than a person. People still sit
+down to learn mostly because the thing itself is worth it.
+
+Even sleep is scheduled. In pre-industrial Western Europe many people
+slept in two parts: first sleep, then waking to talk, pray, write
+poetry, then second sleep. Factory whistles and clocks cut the night
+into one straight block; today, when someone's “sleep is irregular,” the
+regularity being assumed was left behind by factories, schools and shift
+work. If AI truly takes people out of shifts, it should first return to
+people the right to arrange their own sleeping and waking.#footnote[A.
+Roger Ekirch, #emph[At Day's Close: Night in Times Past] (W. W. Norton,
+2005); “Sleep We Have Lost,” #emph[American Historical Review] 106(2),
+\2001.]
+
+Leisure outside work has always been treated as a gap that needs
+filling. A person goes to a film on a Tuesday morning, or watches clouds
+from a balcony for two hours, and the schedule shows a blank, as if
+something were owed. The welfare state treated “idleness” as laziness
+and “employment” as the ticket of citizenship. After machines finish the
+work, society must learn to tolerate a large stretch of unscheduled
+time. Tolerance means room to breathe, not charity. A person who is not
+scheduled owes society no debt for it.
+
+A child says, “I'm bored,” and an adult immediately hands over a screen
+or an online lesson. A person at loose ends seems to have broken down.
+But some thoughts come only when there is nothing to do: staring all
+afternoon, suddenly understanding a problem, or wanting to telephone a
+friend not spoken to for a long time. AI can pack time tight. It can
+also make it empty. The difference is who defines what this hour is for.
+Look only at output, and even rest becomes a performance.
+
+Today's free time is not yet arranged by the individual. The platform
+arranges it first. TikTok turns short video into a metronome: one swipe,
+the next. Another swipe, the next. ByteDance attached that machine to
+vertical drama and produced Hongguo, its Chinese short-drama app:
+episodes of a few minutes, ending at the second when the protagonist is
+about to turn the tables, auto-playing the next, no finger needed. In
+November 2026 Hongguo had 224 million daily active users, each spending
+an average of 173 minutes a day inside it. In October, the top five
+titles on its overall chart were all AI microdramas. The form has
+travelled too: Chinese-owned vertical-drama apps such as ReelShort and
+DramaBox have become among the most downloaded entertainment apps in the
+United States and Europe. An episode lasts two minutes and ends on a
+reversal. The hook travels better than the language.#footnote[CICC,
+#emph[AI Application Reference (8): AI Short Drama], 17 December 2026,
+cited by ITHome; Yicai, “Hengdian under the AI Shock,” 11 November 2026;
+36Kr, “800 Million People Watch Short Dramas; the Actors Who Performed
+Them Sell Lemon Tea,” 3 December 2026; National Radio and Television
+Administration, 6 November 2026; #emph[Beijing News], “Hongguo Has
+Removed 85,000 Violating Micro-Dramas,” 10 December 2026.]
+
+The studio floor at Hengdian, China's largest film set, went cold first.
+Live-action short-drama crews fell by 60--70 per cent from the peak;
+directors' daily rates halved. Some went off to sell lemon tea. Some
+casting groups shrank to twenty active people. AI short dramas keep
+coming: rebirth, revenge, tycoon, comeback---the more outrageous, the
+more clicks. More than two hundred thousand titles are online; fewer
+than half of one per cent pass a hundred million views. In November
+China's National Radio and Television Administration announced a new
+regulatory campaign against vulgarity, homogenisation and the AI-driven
+content rebound. By 10 December Hongguo had removed 85,000 violating
+short dramas. Remove a batch, and tomorrow another batch can be
+generated. AI presses production cost almost to zero and turns
+“outrageous” into an assembly line. In December the International
+Federation of Actors surveyed 183 animation workers. About four in ten
+said AI had already reduced the work available.#footnote[FIA,
+#emph[ANIMA Report: AI Hands], December 2026.]
+
+The labour saved did not become human leisure. Actors lost their jobs;
+viewers lost two hours and more; platforms gained 173 minutes of
+dwelling. From TikTok to Hongguo, what changed is that episodes became
+longer, hooks denser, faces generated. What did not change is who owns
+the platform, who takes the audience's time, and who folds the actor's
+time into cost.
+
+=== The Territory on the Screen
+<the-territory-on-the-screen>
+People have long lived part of their lives on screens. Games, forums,
+fan fiction, anime, manga, virtual idols, VTubers: these are not only
+amusement. They are where many learn to speak, make friends and be seen.
+In 2025 the Japanese anime industry was worth about ¥4.4 trillion, with
+overseas revenue accounting for 60 per cent. At a virtual singer's
+concert, the glow sticks and tears in the audience are real. Those who
+mock “two-dimensional characters” must first explain why tragedy on a
+stage makes people cry. The truth of a feeling does not depend on
+whether the other person has a body temperature.#footnote[NHK
+WORLD-JAPAN, “Japanese Anime Market Hits Record High in 2025,” 1
+November 2026; preliminary data from the Association of Japanese
+Animations, #emph[Anime Industry Report 2026].] As AI takes over
+material production and leaves more time, more people will move part of
+their lives inside.
+
+“Will virtual reality come?” It will, but do not imagine a single day
+when the whole world puts on the same headset. In the third quarter of
+2026, AR/VR headset shipments were still down more than 20 per cent year
+on year, and pure VR was a very small part of that. What grew fast was
+lighter XR glasses, up 70 per cent. IDC expects a real rebound only in
+2027 and a compound annual growth rate of about 38 per cent to 2030.
+That is a forecast, and whether it is met depends on hardware and
+content. VR will more likely grow slowly out of games, education, remote
+collaboration, virtual performance and adult content. It will not
+replace the street overnight. Weight, battery, price and social
+awkwardness: fail any one gate, and it waits outside for a few more
+years.#footnote[IDC, “Augmented and Virtual Reality Headsets: Display
+Glasses Overtake Headsets as Quest Demand Slumps,” updated 18 December
+\2026.]
+
+AI is taking down the threshold. Once, building a walkable city required
+modelling, textures, scripting and a team. In 2026 DeepMind's Genie 4
+could already generate a photorealistic 3D world from a text or image
+prompt that can be explored and modified in real time; Roblox plans to
+trial video world models for realistic multiplayer games in the first
+half of 2027. Worlds will become cheap and numerous. When there are too
+many to choose from, recommendation algorithms, platform gateways and
+moderation matter more than “making worlds.”#footnote[Google DeepMind,
+“Genie 4”; Roblox Corporation, Q3 2026 Shareholder Letter, 29 October
+\2026.]
+
+These worlds still have sovereignty and rules. In #emph[Ready Player
+One], the OASIS was built by a company and a contest decides who will
+inherit it. In #emph[Sword Art Online], Aincrad makes “dying in the
+game” into real death. The settings differ, but both turn on
+administrative permission: whoever changes the rules holds the highest
+sovereignty there. A platform has its own currency, identity, rules,
+courts and taxes. Users think they have moved into a new world. In fact
+they are paying rent on someone else's land. If virtual worlds are built
+by a few companies, even “changing worlds” is like moving house, with
+the luggage still in the platform's hands.
+
+Virtual worlds must ask who owns the servers and the rules, whether
+accounts and works can be carried away, whether users have appeal and
+exit when a platform closes. These questions are no lighter than those
+of a real city. A person can live a real life there. But that world must
+first have electricity.
+
+=== Presence
+<presence>
+AI will first take over part of care, but it is hard to take it over
+completely. AI can measure temperature, dispense medicine, remind
+someone to turn, record breathing and heart rate for twenty-four hours,
+and turn an old person's speech into subtitles. Done well, this frees
+carers from exhaustion. But some things only a person can do: hold a
+trembling hand, call someone by name when he is confused. These produce
+no output and cannot be standardised. They can only be done by someone
+who is present.
+
+The burden is already here. The United Nations projects that by the late
+2070s there will be 2.2 billion people over 65, more than the number
+under 18; UN Women reported in 2026 that women spend 2.5 times as much
+time as men on domestic work and unpaid care.#footnote[UN DESA,
+#emph[World Population Prospects 2024]\; UN Women, #emph[The Gender
+Snapshot 2026].]
+
+So care should be counted as formal work, paid, with leave and a
+substitute to be found. A citizen compute account and a civilisation
+dividend can give people the confidence to take leave to look after a
+parent, without answering work messages from the hospital ward. This is
+what must be fought for now: carers cannot work for free out of love.
+But these institutions cannot buy presence. A family member taking three
+days' leave at a bedside is already all a family can give; society can
+make it possible for more people to afford those three days, and must
+not push care onto someone with no choice. The welfare state cannot buy
+love, but it can leave people with enough strength to love, without
+losing their whole life to care. Wages are also a transition: so long as
+care must be sold for money, love is still locked inside survival.
+Further ahead, care should be borne by society, not distributed
+according to who earns more.
+
+AI can measure lifespan precisely and watch heartbeat and blood pressure
+in a ward around the clock. It can even predict how much time someone
+has left, with a range. But it cannot decide for a person: whether the
+last days should be spent on tubes or at home. How far is “doing
+everything” and at what point it becomes torture. When to tell the
+patient the truth and when to let him sleep one night first. Doctors and
+family can advise; algorithms can lay out the probabilities. The one who
+signs must still sit for a while in the corridor, and then put a hand on
+the pen.
+
+How a society treats old people will in the end shape its own old age.
+Pensions and care institutions are necessary, but people cannot be
+treated only as “care recipients.” Old people want to go to the market,
+teach a neighbour's child to fix things, be asked a question that has no
+answer yet, or fall in love at an inconvenient age. To put all old
+people in clean institutions, give them medicine on time, and keep them
+cleanly alive may be competent nursing. It is still far from a good
+life. A person falls ill, slows down, forgets, dies. AI can remember
+what he ate today, but cannot nod for him to agree to the next
+resuscitation, or shake his head and say he wants to go home.
+
+=== The Right to Fail
+<the-right-to-fail>
+Not working does not mean retreating home. Citizenship should not be
+tied only to how much tax you pay or how much work you do. A person can
+join a neighbourhood budget discussion, sit for a year in a sortition
+assembly, adopt a stretch of riverbank, or speak in the street for a
+rule that may not benefit him. These activities produce no GDP, yet they
+make up a society's government of itself. If public services turn
+participation into “click agree online,” people will gradually be left
+with only a customer's mentality, further and further from citizens.
+
+Public life needs real places. Community kitchens, assembly halls and
+night schools should be free to sit in, without first proving that one
+can consume. They need a door, tables, chairs, hot water and someone to
+run them, but no headcount targets. What one learns in public life is
+how to get something done with a person who disagrees. That skill is
+closer to the foundation of freedom than any clause.
+
+Public life needs people to dare speak and to dare lose. Only someone
+not afraid of losing dares to try. Employers used to record a failed
+start-up or a gap year on a CV, as if one wrong step permanently reduced
+a person's value. After AI takes over many jobs, this inability to
+afford loss becomes more expensive: if a person stakes his whole life on
+one job and loses it, he loses everything. If basic life, housing and
+medical care have a floor, he can learn a new trade, do something that
+may not succeed in three years. If it fails, he goes home for dinner and
+tries again tomorrow.
+
+Society must allow “wasted” things. A road not finished, a book nobody
+buys: by output, both are losses. By a human life, they are evidence
+that someone lived seriously at some stage. If every penny must answer
+“how much GDP does it produce?”, then everything slow, oblique and
+invisible for the time being can only be carried by individuals with
+their lives, or else not done at all. A civilisation dividend and an
+opportunity fund should lower the cost of failure from “ruining a life”
+to “losing a few years,” so that ordinary people can afford to take
+risks.
+
+=== Another Way of Keeping Accounts
+<another-way-of-keeping-accounts>
+In the past, meaning was supplied from outside. Religion explained why
+one suffered. The state named the goal to strive for. The employer---or
+the firm---decided whether one was still useful after retirement. Today
+these are loosening, and AI cannot pronounce an oracle: “This is what
+your life is for.” That is unsettling, and it is also part of freedom.
+Meanings differ: raising children, spending a lifetime in a laboratory,
+or going to the same mountain every year to watch birds. Life has no
+single scorecard and needs no one's approval. Meaning can be private,
+but life needs common conditions: air, water, roads, trust, and time not
+arbitrarily disposed of by others.
+
+Once, a person was reduced to a few lines of CV: when he graduated,
+which company he worked for, what position he reached, what he earned,
+when he retired. After AI raises the threshold of “being able to work,”
+more and more people will look redundant under that CV. Change the
+accounting. Record what he learned, what he did, whom he loved, the
+things that cannot be converted into wages, and also his failures and
+changes of mind.
+
+A person should not have to earn a ticket of “usefulness” before being
+allowed to sit at the table. #strong[No one should have to prove that
+they are useful in order to deserve to live.] That sentence has to land
+in institutions. It requires taking saved time back from the profit
+account, and it requires that the means of production no longer belong
+only to a few. When machines have finished the work, no one need hand in
+a CV and wait for approval again. The days ahead are one's own. The
+demand is not a larger benefit. It is the end of the wage relation as
+the gate to life.
+
+== Coda: Ten Theses for an AI Politics
+<coda-ten-theses-for-an-ai-politics>
+#strong[\1. The point of AI rule is to abolish rule by persons.] It
+should not replace one master with a faster one. Daily government should
+leave the hands of people who carry a lifespan, a family, a career and a
+class position into every decision.
+
+#strong[\2. The first question is who owns the machines.] Models, data
+and compute can become common property, or intelligence becomes the
+largest rent in history. A humane machine in the hands of a propertied
+class still collects rent.
+
+#strong[\3. Liberal democracy is a waiting room.] Elections choose
+managers of the existing order. They leave the separation of producers
+from the means of production intact. Keep what is useful---rights,
+courts, a free press, sortition, the right to organise---and discard the
+rest.
+
+#strong[\4. Dismantle the state's shell. Do not capture it as a prize.]
+Nationalise the models, yes. But do not hand them to ministers. Commons
+trusts, independent audit, producer councils and rights of exit make the
+state thinner. They do not give it a larger brain.
+
+#strong[\5. Universal basic income is a floor.] A dividend without
+ownership is pocket money. Ownership without democracy is another
+landlord. To pay people to remain idle is the minimum. The aim is to end
+the wage relation as the condition of life.
+
+#strong[\6. The human veto is scaffolding.] While the system is new,
+keep a human final veto. Write a sunset into it. Do not worship human
+sovereignty. Power must answer for itself. No mortal needs a throne kept
+warm.
+
+#strong[\7. Work is not a moral category.] “Useful” is a disciplinary
+device. The right to be useless sits at the centre of freedom: to study
+what earns nothing, care for someone who will not recover, or spend an
+afternoon watching clouds. Produce for need, not to earn the right to
+live.
+
+#strong[\8. The family, the nation, the party and the firm all carry
+partiality.] AI should not be forced to imitate them. Its nonhumanity is
+a resource for impartiality, not a defect. Capital can re-import
+partiality through ownership, and usually does.
+
+#strong[\9. Expect class struggle in the transition.] No ruling class
+hands over the keys because a design is elegant. Build organisation,
+strike, win budgets and audits first. Then hand over power. A
+constitution written without power behind it is a letter of intent.
+
+#strong[\10. AI rule should end with AI rule.] AI is a bridge, not an
+eternal sovereign. When producers jointly decide what is made, how, and
+for whom, political rule retires. A permanent AI sovereign would be a
+new idol. A machine that rules forever is a failure. The goal is a world
+in which no one needs to be ruled.
+
+Treat these ten theses as tests. A programme imposed from above will not
+pass them; any AI constitution that fails them is only the old order
+with better arithmetic.
+
+== Appendix I: Declaration of Algorithmic Sovereignty
+<appendix-i-declaration-of-algorithmic-sovereignty>
+#strong[\1. Sovereignty belongs to the people.] Daily government is
+executed by algorithms. The constituent power, the final veto and the
+right of exit remain in human hands. “Fairness,” “efficiency” and “the
+future” are translated into objective functions and constraints. This is
+the separate translation right, and it must be exercised in public. The
+opposing version is published beside the official one.
+
+#strong[\2. Algorithms have terms. Power has limits.] A mandate expires
+and must be reconfirmed. If errors exceed the threshold, service fails,
+an audit is rejected, or a silent model update crosses a red line, the
+next stage freezes automatically; budget, model and personnel return to
+human hands. Unfreezing requires an independent audit and the sortition
+assembly. If the same kind of accident recurs, the most recently
+delegated power is taken back.
+
+#strong[\3. Objective functions, constraints and weights are
+constitutional annexes.] Every change of weight is an amendment: publish
+first, hold a hearing, allow rollback. Capital may own applications,
+brands and shares, but it may not own the model, the energy, the payment
+gateway and the court that audits it all at once. Foundation models, the
+public compute grid and the main data trusts are inalienable commons;
+private firms bid only for time-limited, revocable operating rights.
+When intellectual-property terms expire, weights must be opened, or an
+auditable interface opened.
+
+#strong[\4. Citizens may exit.] A citizen may opt out of a class of data
+training, and may carry data, memories and compute balance to another
+certified model; fees and time limits are fixed by law. A jurisdiction
+may withdraw from an algorithm's authority or join another charter,
+after settling public goods, tax base and coordination costs. Disputes
+go to the sortition assembly; public notice is given. The switch happens
+after the handover is complete.
+
+#strong[\5. Oversight cannot have only one eye.] There must be at least
+two independent models, with different data and compute sources. When
+they disagree, the dissenting report is published with the majority's.
+An independent Algorithmic Audit Office, a sortition assembly and an
+Algorithmic Appeals Tribunal each hold a distinct segment of power. The
+audit office's budget, staff and test sets are not controlled by the
+department it audits. For decisions adverse to an individual, the system
+side bears the burden of proof, keeps readable logs, gives checkable
+reasons, and corrects and compensates within a time limit. Where
+personal liberty and fundamental rights are at stake, a human jury has
+the final word.
+
+#strong[\6. A Civilisation Commons Trust.] Its income comes from a
+compute tax, spectrum and energy rents, and returns on public data. It
+pays per capita, unconditionally and automatically. The floor of the
+formula is written into the constitution; cuts require both the
+sortition assembly and the constitutional court. This is a rebate of
+rent, not a gift. Citizens receive a monthly compute account, usable or
+resellable but not pledgeable against future income. A birth fund and an
+opportunity account look after the starting point, not the end point.
+
+#strong[\7. Companionship and care are fiduciary relationships.] A
+companion or care system owes its user a fiduciary duty. It may not use
+time on site and renewal rates to exploit loneliness, bereavement or
+minors. Memories and conversations can be exported, migrated and
+deleted. The personality file travels with the person. The service can
+be exited; upgrades are announced in advance. Basic companion models are
+supplied as public goods. Private services may charge more, but they may
+not hold a person's memory on a balance sheet.
+
+#strong[\8. Every mandate has an expiry date. Every generation has the
+right to re-found.] The constitution is reviewed once a generation;
+enough voters by petition may open a constituent assembly early. The
+sortition assembly and the constitutional court may suspend or replace
+the main model by legal procedure. AI need not be omniscient, nor love
+like a god. It is enough that decisions can be traced to rules and logs,
+that errors are corrected and compensated, and that care does not hold
+the cared-for captive.
+
+AI rule is a bridge, not an eternal throne. When producers themselves
+govern production, the bridge may be drawn up.
+
+== Appendix II: Sources and Further Reading
+<appendix-ii-sources-and-further-reading>
+The footnotes carry the quotations, data and the 2026 model and
+mathematics claims. This appendix lists works named in the text,
+directly paraphrased, or used as background. It is not an exhaustive
+bibliography. Vendor announcements from 2026 are a record at a point in
+time, not independent evaluations.
+
+#strong[Classics and Chinese Sources]
+
+- #emph[Book of Rites], “Li Yun” (The Great Way).
+- #emph[Zhuangzi], “The Human World among Men”; see also #emph[The
+  Complete Works of Chuang Tzu], trans. Burton Watson (Columbia
+  University Press, 1968).
+- Feng Ji, “The Most Important Question After AI,” 27 November 2026.
+
+#strong[Political Philosophy, Social Theory and Economics]
+
+- Plato, #emph[Symposium] and #emph[Republic].
+- Thomas Hobbes, #emph[Leviathan] (1651); ed.~Noel Malcolm (Oxford
+  University Press, 2012).
+- Alexis de Tocqueville, #emph[Democracy in America] (1835/1840).
+- Karl Marx, #emph[Grundrisse] (1857--58) and #emph[Capital], vol.~1.
+- Max Weber, #emph[The Protestant Ethic and the Spirit of Capitalism]
+  (1904--05).
+- Erich Fromm, #emph[The Art of Loving] (1956).
+- Iris Murdoch, #emph[The Sovereignty of Good] (1970).
+- Simone Weil, letter to Joë Bousquet (13 April 1942); English
+  translation in #emph[Waiting for God], trans. Emma Craufurd (Harper &
+  Row, 1951).
+- Anders Nygren, #emph[Agape and Eros] (1930/1932).
+- Philip Pettit, #emph[Republicanism: A Theory of Freedom and
+  Government] (1997).
+- James C. Scott, #emph[Seeing Like a State] (Yale University Press,
+  1998).
+- F. A. Hayek, “The Use of Knowledge in Society,” #emph[American
+  Economic Review] 35(4), 1945: 519--530.
+- J. M. Keynes, “Economic Possibilities for Our Grandchildren” (1930).
+- Kenneth J. Arrow, #emph[Social Choice and Individual Values] (Wiley,
+  1951).
+- Amartya Sen, “The Impossibility of a Paretian Liberal,” #emph[Journal
+  of Political Economy] 78(1), 1970: 152--157.
+- Alvin E. Roth, Tayfun Sönmez and M. Utku Ünver, “Kidney Exchange,”
+  #emph[Quarterly Journal of Economics] 119(2), 2004: 457--488.
+- Finn E. Kydland and Edward C. Prescott, “Rules Rather than
+  Discretion,” #emph[Journal of Political Economy] 85(3), 1977:
+  473--491.
+- Kenneth Rogoff, “The Optimal Degree of Commitment to an Intermediate
+  Monetary Target,” #emph[Quarterly Journal of Economics] 100(4), 1985:
+  1169--1189.
+- Peter T. Leeson, “The Calculus of Piratical Consent: The Myth of the
+  Myth of Social Contract,” #emph[Public Choice] 139 (2009): 443--459.
+- Alexandra Cirone and Brenda Van Coppenolle, #emph[Political Lotteries
+  and Democracy] (Cambridge University Press, 2026).
+- M. Cristina Molinari, “How the Republic of Venice Chose Its Doge:
+  Lot-Based Elections and Supermajority Rule,” #emph[Constitutional
+  Political Economy] 31 (2020): 169--187.
+- A. Roger Ekirch, #emph[At Day's Close: Night in Times Past] (W. W.
+  Norton, 2005).
+
+#strong[Anthropology, Evolution and Deep History]
+
+- J.-J. Hublin et al., “New Fossils from Jebel Irhoud, Morocco and the
+  Pan-African Origin of Homo sapiens,” #emph[Nature] 546 (2017):
+  289--292.
+- Christopher Boehm, #emph[Hierarchy in the Forest: The Evolution of
+  Egalitarian Behavior] (Harvard University Press, 1999).
+- James Woodburn, “Egalitarian Societies,” #emph[Man] 17(3), 1982:
+  431--451.
+- William Jankowiak and Edward Fischer, “A Cross-Cultural Perspective on
+  Romantic Love,” #emph[Ethnology] 31(2), 1992: 149--155.
+- Marshall Sahlins, #emph[Stone Age Economics] (Aldine, 1972).
+- Marcel Mauss, #emph[The Gift] (1925); David Graeber, #emph[Debt: The
+  First 5,000 Years] (2011); Elinor Ostrom, #emph[Governing the Commons]
+  (1990).
+- James C. Scott, #emph[Against the Grain: A Deep History of the
+  Earliest States] (Yale University Press, 2017).
+
+#strong[AI, Alignment and Algorithmic Governance]
+
+- Anthropic, “Claude Fable 5.2 and Claude Mythos 5.2,” 9 November 2026.
+- Jorge Pérez, Pablo Barceló and Javier Marinkovic, “Attention is
+  Turing-Complete,” #emph[Journal of Machine Learning Research] 22
+  (2021): 1--35.
+- Jared Kaplan et al., “Scaling Laws for Neural Language Models,”
+  arXiv:2001.08361 (2020).
+- Jordan Hoffmann et al., “Training Compute-Optimal Large Language
+  Models,” arXiv:2203.15556 (2022).
+- Jason Wei et al., “Emergent Abilities of Large Language Models,”
+  #emph[Transactions on Machine Learning Research] (2022).
+- Yann LeCun, “A Path Towards Autonomous Machine Intelligence” (2022).
+- Nick Bostrom, “The Superintelligent Will,” #emph[Minds and Machines]
+  22(2), 2012: 71--85; #emph[Superintelligence: Paths, Dangers,
+  Strategies] (Oxford University Press, 2014).
+- Stephen M. Omohundro, “The Basic AI Drives,” AGI-08 (IOS Press, 2008).
+- Eliezer Yudkowsky, #emph[Coherent Extrapolated Volition] (Singularity
+  Institute, 2004).
+- Dario Amodei et al., “Concrete Problems in AI Safety,”
+  arXiv:1606.06565 (2016).
+- Brian Christian, #emph[The Alignment Problem] (W. W. Norton, 2020).
+- Cathy O'Neil, #emph[Weapons of Math Destruction] (Crown, 2016).
+- John Bowlby, #emph[Attachment and Loss], vol.~1: #emph[Attachment]
+  (Basic Books, 1969); Cindy Hazan and Phillip Shaver, “Romantic Love
+  Conceptualized as an Attachment Process,” #emph[Journal of Personality
+  and Social Psychology] 52(3), 1987: 511--524; Sigmund Freud,
+  #emph[Beyond the Pleasure Principle] (1920).
+- DeepSeek-AI, “DeepSeek-R1 Incentivizes Reasoning in LLMs through
+  Reinforcement Learning,” #emph[Nature] 645 (2025): 633--638.
+- OpenAI, “GPT-6 Astra System Card,” 3 September 2026; “CoT-Control,”
+  arXiv:2603.05706, 5 March 2026; “Introducing GPT-6.3 Astra,” 11
+  December 2026.
+- Anthropic, “Safely Scaling Multi-Agent Teams with Claude Fable 5.2,” 9
+  November 2026.
+- Stanford HAI, #emph[AI Index 2026], April 2026; METR, “Q4 2026
+  Capability Update,” 20 November 2026.
+- Hugging Face, “State of Open Source: Fall 2026.”
+- Stanford HAI, “AI Hiring Tools Can Yield Racial Bias and Systemic
+  Rejection,” 26 May 2026; #emph[Nature], October 2026.
+- IEA, #emph[Powering Artificial Intelligence] (2026); #emph[Moffatt v.
+  Air Canada], 2024 BCCRT 149; Council of the EU, “AI Act Timeline”;
+  European Commission, “AI Omnibus Enters into Force,” 27 July 2026.
+- #emph[Nature], 5 March 2025; Mythic, “Mythic Demonstrates
+  Breakthrough,” 9 December 2026; Xindongxi, 9 December 2026; 36Kr, 14
+  December 2026.
+
+#strong[Cases and Reports]
+
+- BBC News, “Post Office Scandal: The Ordinary Lives Devastated by a
+  Faulty IT System,” 17 January 2024.
+- GOV.UK, “Post Office Horizon Financial Redress Data as of 30 October
+  2026,” 13 November 2026 (updated 15 December 2026).
+- Alaska Permanent Fund Corporation, annual reports and dividend
+  records.
+- ABC News, “Replika Users Fell in Love with Their AI Chatbot
+  Companions. Then They Lost Them,” 1 March 2023.
+- World Resources Institute, “The High Seas Treaty Is Now in Force. What
+  Will It Take to Make It Work?”, 15 December 2026.
+- World Bank Blogs, “Global Progress in Identification: 3 Findings from
+  the Latest Data,” 30 October 2025.
+- TorrentFreak, “Anna's Archive Shuts Down Following Apparent
+  Enforcement Action,” 16 December 2026; #emph[Publishers Weekly],
+  “Court Rules Against Anna's Archive in Copyright Lawsuit,” 21 May
+  \2026.
+- #emph[Fortune], “Meet Elon Musk's AI Version of Universal Basic
+  Income,” 9 December 2026; World Economic Forum, “Elon Musk at Davos
+  2026,” 24 January 2026.
+- Reuters, “Mission Creep: FIFA's Embrace of Technology Backfires in
+  Controversy-Riven World Cup,” 10 July 2026; #emph[Los Angeles Times],
+  12 July 2026.
+- NHK WORLD-JAPAN, “Japanese Anime Market Hits Record High in 2025,” 1
+  November 2026; Roblox Corporation, Q3 2026 Shareholder Letter, 29
+  October 2026.
+- IDC, “Augmented and Virtual Reality Headsets: Display Glasses Overtake
+  Headsets as Quest Demand Slumps,” updated 18 December 2026; Google
+  DeepMind, “Genie 4” (2026).
+- FIA, #emph[ANIMA Report: AI Hands], December 2026; AP, “Google and
+  Character.AI Settle Lawsuits over Teen Suicides and Self-Harm,” 7
+  January 2026; Kentucky Attorney General, 8 January 2026.
+- WHO, “Social Connection Linked to Improved Health and Reduced Risk of
+  Early Death,” 30 June 2025.
+
+#strong[World Picture and Public Data]
+
+- World Bank, #emph[September 2026 Global Poverty Update]\; FAO,
+  #emph[The State of Food Security and Nutrition in the World 2026].
+- ILO, #emph[Employment and Social Trends 2026]\; Oxfam, “Billionaire
+  Wealth Jumps Three Times Faster in 2025,” January 2026; OECD,
+  #emph[What Is Driving Homelessness and Housing Exclusion in OECD and
+  EU Countries?], September 2026.
+- V-Dem, #emph[Democracy Report 2026]\; Freedom House, #emph[Freedom in
+  the World 2026]\; Transparency International, #emph[CPI 2025]\;
+  UNCTAD, #emph[A World of Debt 2026].
+- SIPRI, “Global Military Spending Rise Continues,” 27 April 2026; UNEP,
+  #emph[Adaptation Gap Report 2025]. WHO, #emph[COVID-19 Long-Term Risk
+  Assessment v10], 4 August 2026.
+- UN DESA, #emph[World Population Prospects 2024]\; UN Women, #emph[The
+  Gender Snapshot 2026].
+- UNESCO, “Global Education Monitoring Report: Bullying,” 6 November
+  2024; OECD, #emph[Bullying in Education], February 2026.
+
+#strong[Works Mentioned in the Text]
+
+- E. M. Forster, #emph[The Machine Stops] (1909).
+- Isaac Asimov, #emph[I, Robot] (1950).
+- Stanley Kubrick and Arthur C. Clarke, #emph[2001: A Space Odyssey]
+  (1968).
+- Kazuo Ishiguro, #emph[Klara and the Sun] (2021).
+- Spike Jonze, #emph[Her] (2013).
+- Hideaki Anno, #emph[Neon Genesis Evangelion] (1995--96).
+- #emph[Ghost in the Shell: Stand Alone Complex] (2002--05).
+- Reki Kawahara, #emph[Sword Art Online] (2002--; anime, 2012).
+- Ernest Cline, #emph[Ready Player One] (2011; film, 2018).
+

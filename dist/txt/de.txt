@@ -1,0 +1,2995 @@
+== Hinweis zur deutschen Ausgabe
+<hinweis-zur-deutschen-ausgabe>
+Dieses Buch ist keine wörtliche Übersetzung, sondern eine deutsche
+Neuschreibung aus dem chinesischen Original #emph[Wenn die KI die Welt
+regiert, leben wir besser] (《AI统治世界，我们才能过得更好》). Die
+englische Bearbeitung war nicht die Vorlage.
+
+Chinesische Beispiele bleiben, wo sie die Argumentation tragen: Hongguo
+und Hengdian, die chinesischen Pilotzonen, die Zitate aus dem
+#emph[Zhuangzi] und dem #emph[Buch der Riten]. Wo die Übertragung in den
+deutschen Sprach- und Erfahrungsraum den Gedanken schärfte, wurde sie
+vorgezogen: Der Haushalt geht durch den Landtag, und der Minister hält
+zwischen Wahlkreis, Bruder und Videokonferenz die Nacht durch. Der
+Wochenmarkt behält seinen Alltag; Kaiserreich, Weimarer Republik, DDR
+mit Stasi, Soziale Marktwirtschaft, Mitbestimmung, Hartz IV und
+Energiewende dienen als Gegenprobe zur algorithmischen Technokratie. Die
+Geschichte der Herrschaft wird mit Hobbes, Marx, Weber und Arendt neu
+gelesen -- als Gespräch, nicht als Zierrat.
+
+Argument, Zahlen, Daten, Namen, Links und Anmerkungen folgen dem
+chinesischen Text. Die bibliographischen Angaben wurden für deutsche
+Leser übersetzt oder erläutert, die Originaltitel und Adressen bleiben
+erhalten. Die chinesischen Klassiker werden auf Deutsch zitiert. Wo die
+deutsche Tradition dasselbe natürlicher sagt, spricht sie. Der
+Materialstand zu den Vermutungen und Modellen des Jahres 2026 ist
+unverändert.
+
+Zwei Punkte bleiben hart: Die KI übernimmt die oberste
+Entscheidungsgewalt im Alltag über Politik und Ressourcenverteilung. Und
+die entscheidende Frage ist nicht, ob Maschinen denken, sondern wem sie
+gehören, wer ihre Ziele festsetzt und wer sie abschalten kann. Die
+Ausgabe folgt dem chinesischen Text von Anfang bis Ende. Die englische
+Coda fehlt.
+
+== Vorwort: Wem übergeben wir die Welt?
+<vorwort-wem-übergeben-wir-die-welt>
+Eine Vermutung, die die Mathematik hundertsiebenundsechzig Jahre lang
+umgetrieben hat, wurde im November 2026
+bewiesen.#footnote[#emph[Nature], 25.11.2026; alpo.ge/remark.pdf.]
+
+Am 20. November in San Francisco. Der Mathematiker Levent Alpöge
+veröffentlicht einen Beweis der Riemannschen Vermutung: rund siebzehn
+Millionen vierhunderttausend Zeilen Lean-Code, Zeile für Zeile prüfbar,
+entstanden in Zusammenarbeit mit Claude. Am nächsten Tag bestätigen zwei
+unabhängige mathematische Organisationen, dass Satz und Beweis
+halten.#footnote[#emph[Scientific American], 20./21.11.2026;
+Überprüfungserklärung.] Bis heute hat niemand den Beweis von Anfang bis
+Ende gelesen; Alpöge räumt selbst ein, dass ihm manches daran
+mathematisch noch nicht recht aufgegangen ist.
+
+Der Zweifel wird inzwischen konkreter: Die KI habe nur eine stärkere
+„Aufmerksamkeit“, sie hole die von menschlichen Mathematikern
+geschmiedeten Werkzeuge heraus und setze sie zusammen, daher der
+Anschein der Allmacht. Der Einwand gesteht der KI zu, dass sie sucht und
+montiert, und bestreitet ihr nur das eine: die Schöpfung. Mitte Dezember
+treffen eine Reihe von OpenAI-Manuskripten genau diesen Punkt. Acht
+Arbeiten teilen sich ein neues Werkzeug, die „arithmetische
+Tensor-Geometrie“.#footnote[OpenAI-Mathematik-Repository, #emph[Quanta],
+Frontier Log (12/2026); Zaremba in OfficeChai, 20.12.2026;
+ATG-Erläuterung siehe
+robertj1.com/ai4science/arithmetic-tensor-geometry.] Mit ihm bearbeitet
+dieselbe Methode nacheinander die abc-, die Beal-, die erweiterte
+Riemannsche und die Schanuel-Vermutung, danach die BSD-Rangvermutung.
+Man hat es schon das größte mathematische Werkzeug dieses Jahrhunderts
+genannt. Es wandert von einer Klasse von Problemen zur nächsten und
+lässt sich immer wieder verwenden. Aus dem Zusammensetzen vorhandener
+Werkzeuge entsteht eine solche Allgemeinheit nicht.
+
+OpenAI-Mitgründer Wojciech Zaremba nennt es „den 37. Zug“: ein Zug, den
+die Maschine gefunden hat und auf den ein menschlicher Spieler nicht
+gekommen wäre. Auch der Fields-Medaillenträger James Maynard sagt, die
+Arbeit an der Riemannschen Vermutung zeige die Kreativität und den
+mathematischen Geschmack der KI. Die OpenAI-Manuskripte liegen
+öffentlich vor, ein Teil der Schritte ist formal verifiziert. Damit hat
+sich der Streit verschoben: Jetzt ist zu fragen, ob der Mensch mit dem
+Prüfen noch nachkommt, nicht mehr, ob die KI neue Mathematik
+hervorbringen kann.
+
+Auch die Mathematiker ändern ihren Ton. Terence Tao sagte 2022, ChatGPT
+schreibe „flüssiges Englisch, aber der Inhalt ist dünn“; 2023 schätzte
+er, die KI werde um 2026 eine verlässliche mathematische Koautorin sein.
+Im Februar 2026 räumte er ein, seine Vorhersage von damals sei „fast
+pünktlich“ eingetroffen -- der Beitrag entspreche etwa dem einer jungen
+menschlichen Koautorin. Im Mai desselben Jahres sagte er der
+#emph[Nature]: „Es wird immer schwerer zu leugnen, dass diese Werkzeuge
+arbeiten.“ Und er fügte hinzu, die Reaktion der Mathematiker auf die KI
+durchlaufe gerade die „fünf Phasen der Trauer“. Die Verleugnung sei fast
+vorbei.#footnote[Übersicht der KI-Äußerungen von Terence Tao:
+teorth.github.io/tao-web/ai-views.html (10.12.2026).]
+
+Die Mathematik ist der Boden, auf dem die KI am leichtesten Fuß fasst,
+weil sich jeder Schritt von der Maschine prüfen lässt. Daraus folgt
+nicht, dass sie an der Tür der Mathematik stehen bleibt. Draußen, in
+anderen Richtungen, stellen sich ebenfalls Ergebnisse ein. Die Namen
+muss man sich nicht einzeln merken, man muss auf das Tempo sehen. Im
+selben Jahr ist sie in die Biologie und die Medizin vorgedrungen:
+AlphaFold Kinome schließt die Kinase-Signalwege in der Zelle. Das
+gemeinsam mit KI entwickelte Kleinmolekül Rentosertib steht in der
+klinischen Phase III. Die Agenten von Anthropic filtern aus Genom- und
+Proteinstrukturdaten mehrere hundert biologische Vermutungen
+heraus.#footnote[#emph[Nature], 10.12.2026, 17.12.2026; Insilico
+Medicine, 07.07.2026.] Sie beginnt sich mit Problemen zu befassen, die
+verrauscht sind, Experimente verlangen und physikalische Folgen haben.
+Sie kreist nicht mehr bloß in der Welt der Zeichen.
+
+Bis heute gibt es keinen Satz und keinen empirischen Beleg dafür, dass
+das menschliche Gehirn etwas kann, was der KI prinzipiell unmöglich
+wäre. Umgekehrt übersteigt manches schon die Fähigkeit eines einzelnen
+Gehirns: Mit formalen Prüfsystemen kontrolliert die Maschine in wenigen
+Stunden siebzehn Millionen Codezeilen Zeile für Zeile. In ein paar
+Wochen trägt die KI zu mathematischen Ergebnissen bei, die sich über
+mehrere Richtungen erstrecken. Die Maschine muss nicht denken wie ein
+Mensch und nicht erst Bewusstsein haben; je besser sie auf immer mehr
+prüfbaren Aufgaben wird, desto weiter muss die praktische Grenze der
+Verteilung und der Regierung rücken.
+
+Doch im selben Winter liegt die Frage, wie der öffentliche Haushalt
+verteilt wird, wer die Regeln vollstreckt und wer für Fehler haftet,
+noch immer in den Händen einer Gruppe von Menschen wie uns. Die KI
+beweist Vermutungen und findet neue Angriffspunkte. In der politischen
+Entscheidung gilt sie meist noch als Helferin beim Suchen und Schreiben,
+die großen Entscheidungen trifft der Mensch. Ob Nachtragshaushalt oder
+Schuldenbremse -- am Ende unterschreibt jemand, der wiedergewählt werden
+will.
+
+Die Menschen nennen das Vorsicht. Vorsicht hat ihren Preis.
+
+Der Mensch vermag einen Weg zu finden, wo keine Karte ist, und Städte
+auf Trümmern zu bauen. Das beweist nicht, dass er von Natur aus dazu
+bestimmt ist, über Menschen zu herrschen. Auch die Politik ist nicht
+heilig: Sie ist eine Maschine, in die man das Gewirr der Tatsachen, die
+gegeneinanderstoßenden Begierden und die knappen Mittel hineingibt, und
+herauskommt: „Wer bekommt was, wann und wie.“ Sie läuft stets unter
+unvollständiger Information, verzerrten Anreizen und verschobenen
+Zeitachsen. Bedient wird sie von uns: Wir haben Hunger, wir fürchten den
+Tod, wir schützen die Unsrigen und belügen uns selbst, und wir halten
+„Ich finde“ für „So muss es sein“.
+
+Die KI soll die Welt regieren.
+
+Die oberste Entscheidungsgewalt im Alltag über Politik und
+Ressourcenverteilung geht an ein verfassungsgebundenes intelligentes
+System. Haushaltsvollzug, Mittelsteuerung und Rechtsdurchsetzung
+bestimmt es unmittelbar. Es ist nicht Berater und nicht zugleich
+Sekretär. Die Regeln sind öffentlich, prüfbar, änderbar. Es entscheidet
+und haftet. Verfassungsgebende Gewalt, letztes Veto und Austrittsrecht
+bleiben beim Menschen, die Übersetzungsgewalt wird gesondert geführt. Es
+setzt keiner abstrakten Regel eine neue Krone auf. KI-Herrschaft ist ein
+Übergang: Zuerst nimmt sie dem Kapital und der Bürokratie die tägliche
+Verfügungsgewalt, dann gibt sie die Produktionsbedingungen an die
+assoziierten Produzenten zurück. Wenn die Produzenten selbst bestimmen,
+was, wie und für wen produziert wird, soll die politische Herrschaft
+abtreten. Wird nur der alte Herr durch eine unermüdliche Regelmaschine
+ersetzt, ist das bloß eine weitere Stufe der abstrakten Herrschaft.
+
+Die KI zur Beamtin zu machen, ist zu wenig. Schritt für Schritt soll die
+tägliche Herrschaft von Menschen über Menschen verschwinden: Politiker,
+Parteienwechsel und Parlamentsmehrheiten weichen der Verfassunggebung
+durch Los, der Debatte über Zielfunktionen, der algorithmischen
+Ausführung und der mehrgleisigen Fehlerkorrektur. Politiker werden ein
+Übergangsberuf, Parteien schrumpfen zu Wahlmaschinen. Die durch Los
+besetzte Bürgerkammer befasst sich nur mit den Grundregeln und verteilt
+keine Ämter mehr. Der Staat bleibt, aber die Souveränität wandert nach
+unten zu Städten und Bürgern, nach oben zu transnationalen
+Allmendeverbünden. Die Macht wird nicht mehr alle paar Jahre an den
+Sieger vermietet, sie wird zur Allmende.
+
+Man stellt sich die KI gern als klügeren Menschen vor. Ihre
+Qualifikation liegt nicht in der Klugheit: Sie ist dadurch im Vorteil,
+dass sie nicht wie ein Mensch ist. Sie hat kein Zuhause, keine Heimat zu
+bevorzugen, keine Gefälligkeiten für die nächste Wahl zu sammeln. Sie
+hat wenige Eingänge für Bereicherung in eigener Sache, und so erscheint
+sie uneigennützig. Auch Zärtlichkeit lässt sich in Regeln schreiben:
+Aufmerksamkeit wird nach Vorschrift zugeteilt, nicht nach Gemütslage.
+Ein guter Herrscher sollte wie ein guter Liebender sein: Er merkt sich,
+was du willst, und entscheidet nicht, wie du leben sollst.
+
+Vermutungen zu beweisen und Experimente zu machen ist noch weit vom
+Regieren entfernt. Regieren beruht nicht auf einem Beweis, sondern auf
+einer Ordnung. Die einen sagen rundheraus, die Architektur der KI
+verdamme sie dazu, hinter dem menschlichen Gehirn zurückzubleiben. In
+komplexen Lagen müsse der Mensch das Sagen behalten. Die anderen fragen
+besorgt: Wer zahlt, wenn falsch gerechnet wird? Und was tun die
+Menschen, wenn die Maschine die Arbeit getan hat? Man stelle sich die
+KI-Herrschaft nicht als „klügeren Tyrannen“ vor -- auf dem Thron sitzt
+niemand, dort walten Regeln und Rechnung. Doch wenn die Regeln noch
+immer von jenen geschrieben werden, die die Produktionsbedingungen
+besitzen, dann zieht die Rechnung nur die Schlinge um den Hals der
+Menschen fester.
+
+Feng Ji fragt: Wenn die KI den größten Teil der Arbeit ersetzt, wovon
+leben die Menschen? Seine Antwort: Der von der KI erzeugte Reichtum wird
+öffentliche Dividende und nach Köpfen ausgeschüttet.#footnote[Feng Ji,
+„Die wichtigste Frage im post-KI-Zeitalter“, 27.11.2026.] Die Dividende
+hilft in der Not, doch sie kommt an der Eigentumsfrage nicht vorbei: Wem
+das Modell gehört, wer Steuersatz und Verteilungsformel festlegt, bei
+dem liegt die Souveränität. Liegt sie nicht bei den Bürgern, ist die
+Dividende jederzeit wieder einkassierbar. Der Mensch lebt nicht, um zu
+verdienen. Er soll nicht sein Leben damit verbrauchen, seine
+„Nützlichkeit“ zu beweisen. Geld zu verteilen ist erst der Anfang; Zeit,
+Würde und Liebe müssen mit zurückgegeben werden.
+
+Die schlichtere Frage lautet: Wovon leben die Menschen, wenn die
+Maschinen die Arbeit erledigt haben, und weshalb gilt der Mensch ihnen
+dann noch als Mensch?
+
+== Erstes Kapitel: Die Nacht des Ministers
+<erstes-kapitel-die-nacht-des-ministers>
+Der Haushalt muss morgen früh durch den Landtag. Auf dem Schreibtisch
+des Ministers liegen drei Vorlagen, die um Geld streiten: Die Schulen
+müssen baufällige Gebäude sanieren, das Krankenhaus neue Betten
+anschaffen, der Gewerbepark in seinem Heimatlandkreis eine neue Straße
+bekommen. Das Geld reicht für zwei.
+
+Vor der Sitzung ruft die Heimat an. Dem Betrieb seines Bruders geht das
+Geld aus. Er bittet nur darum, den Landkreis auf der Landesförderliste
+eine Position nach vorn zu schieben. Eine Kleinigkeit: Der Kreis steht
+ohnehin auf der Liste, und nach den Regeln ist daran nichts auszusetzen.
+Er legt auf, der Stift bleibt über der Zeile für die Schulen stehen. Am
+Abend ist noch eine Videokonferenz: Fünf Abgeordnete befragen
+nacheinander die Vorhaben der Ressorts, und der zäheste von ihnen hat
+ihn vor drei Jahren in einer Anhörung öffentlich vorgeführt. Während er
+antwortet, blättert er im Erweiterungsprojekt des Krankenhauses: Die
+Vorlage ist einwandfrei, doch sie wirkt erst im vierten Jahr, und dann
+sitzt er wahrscheinlich längst nicht mehr in diesem Zimmer. Nach der
+Sitzung schreibt er an den Rand zwei Worte: auf später.
+
+In dieser Nacht muss er sich benehmen, als hätte ihn das alles nicht
+berührt. Er wird nicht sagen, dass er den Kreis seines Bruders
+vorgeschoben hat. Er sagt „Gesamtabwägung“. Er wird nicht sagen, dass er
+das langsam wirkende Krankenhaus zurückgestellt hat. Er sagt
+„stufenweise Umsetzung“. Beides ist keine Lüge. Den Eigennutz in
+Amtssprache zu übersetzen ist ohnehin das Handwerk des Ministers.
+
+Was ihn nachts umstimmt, sind meist nicht Bestechungsgelder, sondern
+Lebenszeit, Verwandtschaft, Lagerzugehörigkeit, Müdigkeit und
+Gesichtswahrung. Ein Mensch lebt nicht lange; Verwandte und alte
+Weggefährten stehen neben ihm, er fürchtet Untersuchung, Abwahl und
+Blamage, und so werden weitreichende Zusagen von vornherein
+abgeschwächt. Mancher an sich richtige Plan wird in letzter Minute zum
+sichersten umgebogen. Menschen ermüden auch: Niemand liest an einem Tag
+zehntausend Seiten Bericht, merkt sich hunderttausend Zahlen und bleibt
+um Mitternacht beim tausendsten Antragsteller noch geduldig. Selten
+tauscht jemand einen guten Plan nur deshalb aus, weil er „nicht nach
+meiner Handschrift aussieht“.
+
+Und ein saubererer, fleißigerer Minister? Er führt weniger Telefonate,
+liest ein paar Seiten mehr und schiebt das Krankenhaus eine Stelle nach
+vorn. Doch er altert trotzdem, geht in Rente, hat einen Bruder, Wähler
+und die nächste Wahl. Er behält die Augen und den Mut eines Sterblichen.
+Stuhl, Rechnungsbuch und Schwierigkeiten sind dieselben geblieben.
+Monarchie, Adel, gewählte Regierung, Sachverständigenrat -- sie alle
+haben auf diesem Stuhl gesessen. Im Parlament sitzen inzwischen Frauen
+und junge Leute, die Regeln haben sich ein wenig geändert, die Grube ist
+geblieben. #strong[Auf dem Thron sitzt ein Sterblicher.]
+
+Die repräsentative Demokratie hat den Thron nicht weggeräumt, sie lässt
+alle paar Jahre jemand anderen darauf Platz nehmen. Die Wähler können
+entscheiden, wer hinaufsteigt. Sie können nicht verhindern, dass der
+Hinaufgestiegene weiterhin von Lebenszeit, Verwandtschaft und Stimmen
+gejagt wird. Die Konzerne haben das längst begriffen: Eine juristische
+Person stirbt nicht, sie rechnet nur für ihre Aktionäre. Gehört die KI
+dem Kapital, ist sie dessen anständigstes Gesicht.
+
+Ein Sterblicher auf diesem Stuhl kann einiges kaum. Er sieht nicht das
+Ganze: Hinter einem Ei, das zehn Cent mehr kostet, stecken die
+augenblicklichen Urteile von Millionen Händlern über Wetter, Kundschaft
+und Nachbarschaft; ehe die Meldungen zusammengerechnet sind, ist der
+Markt schon umgeschlagen. Ein Fluss will zwanzig Jahre lang reguliert
+sein, eine Brücke dreißig Jahre lang Schulden abzahlen. So lange wartet
+er nicht, und die Menschen, die man „Zukunft“ nennt, haben keine Stimme.
+Er kann auch nicht loslassen: Selbst wenn das Gemeinwohl noch so klar
+berechnet ist, wird ihn der Anruf aus der Heimat nachts noch einmal die
+Liste durchgehen lassen.
+
+Das alles ist nicht bloß eine Frage der Moral. Der Mensch ist in Gruppen
+von einigen Dutzend Menschen evolviert; Verwandtschaft, Gegenseitigkeit
+und die Furcht vor Bloßstellung waren dort das Kapital der
+Zusammenarbeit, auf dem Rechnungsbuch von Millionen werden daraus
+Vetternwirtschaft und Kurzsichtigkeit.#footnote[Zu Gleichheit,
+Verwandtschaft und Gegenseitigkeit in kleinen Gruppen siehe Christopher
+Boehm, #emph[Hierarchy in the Forest] (1999); zu reziprokem Altruismus
+R. L. Trivers, „The Evolution of Reciprocal Altruism“, #emph[Quarterly
+Review of Biology] 46 (1971): 35--57.]
+
+Eine Staatsform muss man daran messen, ob sie Dinge leisten kann, die
+Jahrhunderte und Generationen brauchen. Ob sie Böses tut, ist nicht die
+einzige Frage. Die Monarchie rechnet mit der eigenen Lebenszeit, die
+gewählte Regierung mit der nächsten Wahlperiode, die Behörde mit dem
+Jahresetat, das Unternehmen mit dem nächsten Quartalsbericht. Ihre
+Rechnungsbücher reichen alle nicht so weit wie die Zukunft, die sie
+versprechen.
+
+Doch die Krankheit allein der Tugend eines Ministers anzulasten, bliebe
+an der Oberfläche. Unter dem Thron steht eine Mauer: Produzenten und
+Produktionsbedingungen sind voneinander geschieden. Die einen besitzen
+Land, Maschinen und Rechenleistung, die anderen haben nichts zu
+verkaufen als ihre Arbeitskraft. Der Staatsapparat schreibt diesen
+Besitz in Steuergesetze, Urteile, Polizei und Haushalt. Der Minister mag
+redlich oder korrupt sein, alt oder jung. Solange diese Mauer steht,
+zerfällt die Gesellschaft in Herrschende und Beherrschte, und der Thron
+kann nicht leer werden. Meine Frage ist deshalb zweifach: Wer führt die
+tägliche Regierung aus, und wie können die Produzenten die
+Produktionsbedingungen gemeinsam besitzen und beherrschen? Das erste
+löst sich mit KI und Verfassung, das zweite mit dem Einreißen der Mauer.
+
+Kann eine andere Art von Wesen auf diesem Stuhl Platz nehmen? Es hat
+keinen Leib, keinen Hunger, keine Sehnsucht nach einem Ort namens
+„Heimat“. Es liest in derselben Sekunde Hunderte Millionen Datensätze
+und rechnet die Folgen Jahrhunderte voraus. Es kauft keine Stimmen,
+sichert keinen Posten und beginnt wegen einer Beleidigung keinen Krieg.
+Es irrt sich weiterhin, es ist manipulierbar, es kann von dem
+Unternehmen oder der Regierung benutzt werden, die es geschaffen haben.
+Doch der Unterschied zu den Sterblichen sitzt genau dort, wo die Politik
+am meisten schmerzt.
+
+In dieser Nacht hat der Minister nichts falsch gemacht. Er konnte
+einfach nicht mehr sehen.
+
+== Zweites Kapitel: Die Arithmetik des Regierens
+<zweites-kapitel-die-arithmetik-des-regierens>
+Auf dem Wochenmarkt kosten die Eier zehn Cent mehr als gestern. Niemand
+hat eine Verordnung erlassen, niemand einen Bericht geschrieben. Nachts
+hat es im Anbaugebiet wie aus Kübeln gegossen. Die Lastwagen kamen einen
+halben Tag zu spät. Der Nachbarstand hatte gestern ausverkauft. Zwei
+Stammkunden sind an das andere Ende gegangen. Diese kleinen Tatsachen
+liegen verstreut in den Händen vieler. Der Händler kennt sie nicht alle,
+doch aus Einkaufspreis, Restbestand und der Miene derer, die nach dem
+Preis fragen, setzt er sich ein ungefähres Bild zusammen. Der Preis
+presst die vereinzelten Nachrichten zu einer Zahl, und der nächste
+Käufer muss nicht erst die ganze Lieferkette prüfen.
+
+Hayek nennt das die Teilung des Wissens. 1945 schrieb er, das Wissen um
+die konkreten Umstände liege nie in konzentrierter und vollständiger
+Form vor, sondern nur verstreut bei voneinander unabhängigen
+Menschen.#footnote[F. A. Hayek, „The Use of Knowledge in Society“,
+#emph[American Economic Review] 35(4), 1945, S. 519--530; das Zitat S.
+519--520.] Die schwierigste Stelle des Regierens ist dieselbe: Wer
+entscheidet, bekommt nie alle Informationen, und auch der klügste Kopf
+reicht nicht. Ein Planungsbüro kann Erträge, Lagerbestände und
+Bevölkerungszahlen sammeln. Es sammelt nicht den Regen, den der Händler
+heute Morgen gesehen hat, und nicht die Gründe, aus denen eine alte Frau
+nicht umziehen will. Hayek sagt, der Preis bündele Informationen. Er
+sagt nicht, dass er alles bündelt. Öffentliche Güter,
+Umweltverschmutzung, die Rechnung, die die nächste Generation bezahlt,
+stehen nicht im Preis. Der Markt erkennt Mangel und Überfluss. Er
+erkennt nicht, wer einem Kind eine Stunde mehr Zeit schenken sollte.
+
+Der andere Weg ist, Regeln zu entwerfen, nach denen die Träger
+verstreuter Informationen die Wahrheit sagen wollen. Das
+Mechanismusdesign betreibt das als Ingenieurskunst. Das schönste
+Beispiel ist der Nierentausch: A will seiner Mutter eine Niere spenden,
+sie passt nicht; B will seiner Frau eine Niere spenden, sie passt auch
+nicht. Zwei weitere Paare von Angehörigen passen ebenfalls nicht
+zusammen. Jede Familie für sich kommt nicht weiter; verbindet man
+Spender und Kranke über die Familien hinweg, spendet A an die Familie
+des B und B an die Familie des A, sind zwei Leben gerettet. Paarung,
+Reihenfolge, Anreize, Gerechtigkeit -- alles muss durchgerechnet werden;
+richtig gerechnet retten sich einander fremde Familien, falsch gerechnet
+kehrt jemand ihr den Rücken.#footnote[A. E. Roth, T. Sönmez und M. U.
+Ünver, „Kidney Exchange“, #emph[Quarterly Journal of Economics] 119(2),
+2004, S. 457--488.]
+
+Früher lautete die Schwierigkeit: Diese Regeln „gehen auf dem Papier
+auf, sind aber auf dem Boden nicht zu bezahlen“. In einer Stadt müssen
+Zehntausende Schulplätze verteilt werden, in Millisekunden, und dabei
+sollen Nähe, Gerechtigkeit, gemeinsame Beschulung von Geschwistern und
+Manipulationsfestigkeit gewahrt bleiben; Millionen öffentlicher
+Ressourcen wollen zugeordnet werden, und jahrelanges Probieren von Hand
+bekommt sie nicht zur Deckung. Was der Algorithmus zuerst fertigbrachte,
+ist die Senkung dieser Feinarbeit auf einen Preis, der sich täglich
+leisten lässt. Gegner der Planung sagten früher nur einen Satz: „Das ist
+nicht zu rechnen.“ Dieser Einwand hält bald nicht mehr. Der Streit wird
+auf die wirkliche Frage zurückgeworfen: Wer setzt die Ziele, und wer
+überwacht die Ausführung?
+
+Im vergangenen Jahr ist die KI noch ein Stück vorangekommen. Im November
+2026 meldete Anthropic, Claude Fable 5.2 steuere mehr als tausend
+Subagenten und habe in acht Tagen aus einem leeren Ordner ein
+Betriebssystem geschrieben, das auf einem Notebook läuft. Im Dezember
+meldete OpenAI, GPT-6.3 Astra könne vierundzwanzig Stunden lang an einem
+Problem arbeiten und habe bei einer Reihe mathematischer
+Forschungsaufgaben das Ergebnis um mehr als zehn Prozentpunkte
+verbessert.#footnote[Anthropic, „Claude Fable 5.2 and Claude Mythos
+5.2“, 09.11.2026,
+https:\/\/www.anthropic.com/claude-fable-and-mythos-5-2; OpenAI,
+„Introducing GPT-6.3 Astra“, 11.12.2026,
+https:\/\/openai.com/index/introducing-gpt-6-3-astra/. Zahlen sind
+Herstellerangaben.] Die Zahlen sind Herstellerangaben und verdienen
+einen Rest Misstrauen. Sie belegen eines: Die Maschine kann lange an
+komplexen Arbeiten dranbleiben und wirft nicht zum Feierabend hin.
+
+Aufschlussreicher sind lang laufende Aufgaben. Der #emph[AI Index 2026]
+von Stanford HAI verzeichnet für Terminal-Agenten einen Anstieg der
+Erfolgsquote von 20 auf 77,3 Prozent binnen eines Jahres; METR schätzt,
+dass sich die Aufgabendauer, die ein Modell mit fünfzigprozentiger
+Sicherheit bewältigt, etwa alle 3,6 Monate verdoppelt; Ende 2026 lag die
+Spitze bei rund siebenundzwanzig Stunden selbständiger Arbeit. Die KI
+beginnt zudem, Forschungsteams in Größenordnung zu organisieren: Ein
+2026 in #emph[Nature] beschriebenes „virtuelles Biotech“-System brachte
+bis zu 37 000 Agenten zur Zusammenarbeit und fand ein
+Lungenkrebs-assoziiertes Molekülsignal. Auf der anderen Seite liegt die
+Erfolgsquote von Haushaltsrobotern beim Falten von Wäsche und Abräumen
+des Geschirrs bei nur 12 Prozent. Die Fähigkeiten wachsen, sie wachsen
+sehr ungleichmäßig; Code schreiben und ein Terminal bedienen ist noch
+weit davon entfernt, einen Esstisch aufzuräumen.#footnote[Stanford HAI,
+#emph[AI Index 2026], 04/2026; METR, „Q4 2026 Capability Update“,
+20.11.2026; #emph[Nature], 10/2026,
+https:\/\/www.nature.com/articles/d41586-026-02954-y. Quellenlinks siehe
+Anhang II.]
+
+Verträge, Einsprüche, Dienstpläne, Krankenhausbetten -- die KI kann sie
+lesen und einteilen. Bevor eine Maßnahme anläuft, kann sie tausend
+Varianten durchspielen und sehen, wer verliert, welche Folgen in einigen
+Jahren drohen. Was eine Abteilung früher einen Monat lang prüfte, läuft
+in ihr in wenigen Minuten durch. Auslöser für Ausgleichszahlungen,
+Überprüfung von Fehlurteilen, automatisches Abschalten lassen sich in
+das System schreiben, ohne auf die nächste Sitzung zu warten. Das ist
+freilich erst der personalintensivste Teil des Regierens: viele
+Informationen, lange Ketten, Nachweispflicht. Mit Regieren hat es noch
+wenig zu tun.
+
+Das alles zu beherrschen ist weit davon entfernt zu wissen, was in die
+Ziele hineingehört. Zielfunktion, Gewichte und die Definition von
+Gerechtigkeit müssen weiterhin politisch ausgefochten werden;
+Präferenzaggregation und Wertordnung werden nicht dadurch einstimmig,
+dass schneller gerechnet wird. Eine Plattform kann berechnen, ob jemand
+einen Kredit ausfallen lässt. Sie kann nicht berechnen, ob eine
+Krankenversicherung nach ein paar Zahlungsausfällen gekündigt werden
+darf. Eine Stadt kann die billigste Straßenführung berechnen. Sie kann
+nicht berechnen, ob ein Feuchtgebiet den Aufpreis wert ist.
+
+Die KI rechnet weiter voraus als das Planungsbüro, und sie rechnet die
+Ziele auch leichter schief. Trainiert man sie auf Punkte, schlüpft sie
+durch die Lücken der Punkte; ist eine Gruppe in den Daten schlecht
+vertreten, wird sie bei der Verteilung übersehen. Sie ist nicht von
+Natur aus gerecht und nicht von Natur aus öffentlich. Wem
+Rechenleistung, Daten und Modelle gehören, wer bezahlt, wer prüft, wer
+im Ernstfall den Stecker ziehen darf -- daran führt kein Weg vorbei.
+
+=== Kein Architekturverbot
+<kein-architekturverbot>
+In letzter Zeit hört man oft, die KI werde, wie man sie auch trainiere,
+wegen ihrer Architektur hinter dem menschlichen Gehirn zurückbleiben. In
+der komplexen Wirklichkeit entscheide immer der Mensch. Dieser Satz
+wirft drei Dinge durcheinander: die Chips, die gegenwärtige Bauweise der
+Modelle und die noch fehlenden Fähigkeiten. Die ersten beiden ändern
+sich, die dritte lässt sich hinzufügen. Kein Naturgesetz schreibt vor,
+dass sie auf dem heutigen Stand stehen bleiben. Eine Ingenieursgrenze
+zur ewigen Naturordnung zu erklären, ist meistens nur Mutmachen.
+
+Yann LeCun hält die Vorhersage des nächsten Worts für unzureichend, weil
+Weltmodell und Planung fehlten, und will neu anfangen. Die Diagnose
+taugt für diesen Weg, doch sie verurteilt nur diesen Weg, nicht die
+siliziumbasierte Intelligenz. Mit genügend Präzision, Schichten und
+Schritten kann ein Transformer eine Turingmaschine
+simulieren;#footnote[J. Pérez, P. Barceló und J. Marinkovic, „Attention
+is Turing-Complete“, #emph[JMLR] 22 (2021), S. 1--35.] die
+Verlustfunktion von Sprachmodellen fällt mit Parametern, Daten und
+Rechenleistung nach einem Potenzgesetz, und manche Benchmarks springen
+nach dem Überschreiten einer Schwelle abrupt.#footnote[J. Kaplan et al.,
+„Scaling Laws for Neural Language Models“, arXiv:2001.08361 (2020); J.
+Hoffmann et al., „Training Compute-Optimal Large Language Models“,
+arXiv:2203.15556 (2022).]#footnote[J. Wei et al., „Emergent Abilities of
+Large Language Models“, #emph[TMLR] (2022); Y. LeCun, „A Path Towards
+Autonomous Machine Intelligence“, 2022.] Bestärkendes Lernen, Abruf,
+externes Gedächtnis, Multiagentensysteme und fortlaufendes Training
+holen eine Fähigkeit nach der anderen herein, die zuvor „außerhalb der
+Architektur“ lag. Was wirklich bremst, sind oft Gedächtnislänge,
+Inferenzkosten, Art der Interaktion und Datenqualität. Kein Schild
+besagt „für immer schlechter als das Gehirn“.
+
+Das menschliche Gehirn hat in der Tat Vorzüge, die die KI nicht
+erreicht: Es steuert mit etwa zwanzig Watt Leistung in Echtzeit, lernt
+neue Bewegungen aus wenigen Beispielen und ändert in unübersichtlichen
+physischen und sozialen Lagen spontan die Absicht. Diese Abstände sind
+wichtig, doch „gegenwärtig hinten“ folgt nicht „von der Architektur her
+für immer hinten“. Das müsste mit einer mathematischen Untergrenze
+bewiesen werden, nicht mit einer Liste von Fehlschlägen. Zudem arbeitet
+auch das Gehirn arbeitsteilig, vergisst, wird müde und ist
+voreingenommen. Eine „komplexe Lage“ zerlegt sich, näher besehen, meist
+in Wahrnehmung, Gedächtnis, kausale Schlüsse und Echtzeitrückkopplung.
+Genau das holt die Forschung gerade nach, von einer menschlichen
+Sonderausstattung ist das weit entfernt.
+
+Nach einem Experiment, das Anthropic im November 2026 veröffentlichte,
+formalisierten tausend Claude-Fable-5.2-Agenten in voneinander
+isolierten Sandkästen den Großen Fermatschen Satz. Ein Hauptagent führte
+999 Helfer, ohne Anleitung durch einen Forscher. Sie legten eine
+gemeinsame Datenbank an, bildeten Gruppen und zerlegten die Aufgabe in
+einen Baum zehn Ebenen tief. Wenn sie steckenblieben, teilten sie neu
+auf. Nach mehr als achtundzwanzig Stunden bestätigte Lean die Prüfung.
+Zunächst hatten sie siebenundvierzig der sechzig Sätze als „rechtzeitig
+kaum zu schaffen“ eingestuft. Am Ende waren die meisten fertig. Sie
+bauen selbst Organisation auf und verteilen bei Stockungen neu -- das
+geht über „Fragen beantworten“ hinaus. #emph[Ghost in the Shell] nennt
+das Stand Alone Complex: Ohne einheitliche Kommandozentrale bringen
+viele Einzelne dieselbe Handlung zustande. Wenn komplexe soziale Lagen
+die KI wirklich für immer vor der Tür halten sollen, müsste man erst
+erklären, warum die Maschine bereits tausend Kopien von sich selbst zur
+Zusammenarbeit bringt.#footnote[Anthropic, „Safely Scaling Multi-Agent
+Teams with Claude Fable 5.2“, 09.11.2026,
+https:\/\/claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/.]
+
+Das Regieren der KI anzuvertrauen muss nicht warten, bis sie menschliche
+Wärme hat. Informationen bündeln, nach Regeln verfahren, Nachweise
+hinterlassen und sich bei Fehlern austauschen lassen -- das genügt. Die
+Schwächen füllen Menschen und Institutionen auf. Selbst wenn viele
+Handarbeiten beim Menschen bleiben, steht die Frage „einen Teil der
+Regierungsgewalt an sie abgeben“ auf dem Tisch, sobald die KI bei
+Haushalt, Verteilung, Steuerung und Prüfung deutlich stärker ist. „Der
+Mensch entscheidet immer“ für selbstverständlich zu halten, das wäre
+Aberglaube. Freilich sind die Fähigkeiten der KI und die Frage, in
+wessen Hand sie liegt, zwei getrennte Rechnungen. Die Technik schiebt
+die Grenze, das Eigentum entscheidet, wer innerhalb der Grenze gewinnt.
+
+Der Planer konnte früher nicht rechnen; heute kann er es. Doch sauber
+rechnen zu können heißt noch nicht, einen Anspruch auf diesen Stuhl zu
+haben.
+
+== Drittes Kapitel: Der unsterbliche Leviathan
+<drittes-kapitel-der-unsterbliche-leviathan>
+Hobbes nennt den Staat einen „künstlichen Menschen“ (#emph[Artificiall
+Man]), einen „sterblichen Gott“ (#emph[Mortall God]). Doch nach seiner
+Anlage braucht das Geschöpf, wenn es sich bewegen soll, stets einen, der
+drinnen für es denkt; soll die Person befehlen, muss ein Lebendiger für
+sie unterschreiben. Der Körper ist gebaut, die Seele bleibt geliehen.
+
+Im Pariser Exil schreibt er den #emph[Leviathan]. Die Menschen schließen
+einen Bund und übertragen ihre Gewalt an eine gemeinsame Person. Diese
+Person entscheidet ihre Streitigkeiten, wehrt den äußeren Feind ab,
+erhält die Ordnung, und alle entkommen so dem Naturzustand, in dem der
+Mensch dem Menschen ein Wolf ist. Hobbes will sagen: Man muss nicht auf
+den von Gott gesandten König warten, der Mensch kann sich selbst einen
+machen. Doch er lässt einen giftigen Schweif zurück: Dieser „künstliche
+Mensch“ ist im Kern noch ein Mensch. Er altert, stirbt, bevorzugt seinen
+Sohn, fürchtet den Umsturz, fürchtet, von Ministern getäuscht zu werden,
+und denkt am Tode noch daran, die Staatskasse seinen Vertrauten zu
+überlassen. Stirbt er, fällt der Staat, der sich auf ihn stützte,
+auseinander.
+
+Als Hobbes den Naturzustand beschrieb, hatte er wenig anthropologisches
+Material zur Hand. Die Bilder, die spätere Forschungsreisen
+zurückbrachten, sind bunter: Die meisten Menschen der Altsteinzeit
+lebten in Gruppen von einigen Dutzend bis zu hundert oder zweihundert
+Personen, in denen Teilen, Ausweichen und Gerede die Gleichheit
+aufrechterhielten; wurde ein Häuptling zu anmaßend, verspottete man ihn,
+mied ihn oder schickte ihn fort. Ohne stehendes Heer und Gerichte hielt
+die Ordnung dennoch. Man darf dieses Bild nicht verträumen: Blutrache,
+Gewalt, Kindstötung und männliche Herrschaft waren nicht selten. Den
+„Krieg aller gegen alle“ als den Standardzustand des Menschen zu setzen,
+darauf lässt sich die Anthropologie nicht ein. Der Staat ist ein spätes
+Gebilde: Der Ackerbau entstand vor etwa zehntausend Jahren, umfangreiche
+Schrift und bürokratische Staaten gibt es erst gut fünftausend Jahre,
+und die Art Mensch existiert seit rund dreihunderttausend Jahren. Wenn
+der Staat eine späte, gemachte Erfindung ist, widerspricht ein anderer
+Vollstrecker nicht der menschlichen Natur.#footnote[Hublin et al., „New
+Fossils from Jebel Irhoud, Morocco and the Pan-African Origin of Homo
+sapiens“, #emph[Nature] 546 (2017): 289--292; Christopher Boehm,
+#emph[Hierarchy in the Forest], Harvard University Press, 1999; James
+Woodburn, „Egalitarian Societies“, #emph[Man] 17(3), 1982: 431--451;
+James C. Scott, #emph[Against the Grain], Yale University Press, 2017.]
+
+Hobbes wusste das selbst. Er widmete sich eigens der Nachfolge: Der
+Souverän kann seinen Nachfolger bestimmen und mit einer Institution die
+Lücke nach dem Tod füllen. Doch wie man auch bestimmte, auf dem Stuhl
+saß weiterhin ein Mensch, der altert, fürchtet und bevorzugt.
+Dynastiewechsel, Erbfolgekriege und Hofintrigen sind die Mittel, mit
+denen das Geschöpf die Grenzen seines Schöpfers miterbt. Der sterbliche
+Gott hält eine Zeitlang stand. Auf Dauer nicht.
+
+Dreihundertfünfundsiebzig Jahre später haben wir zum ersten Mal die
+Gelegenheit, diesen Schweif zu ergänzen: einen Leviathan zu bauen, der
+nicht stirbt. Ich meine etwas anderes als einen unsterblichen Menschen:
+keinen Leib, keine Sorge um Familie, Rente und Ansehen, in derselben
+Sekunde das ganze Staatsbuch gelesen -- und alle paar Jahre trotzdem neu
+geprüft.
+
+=== Der Schweif des Leviathan
+<der-schweif-des-leviathan>
+Die „künstliche Person“ gibt es längst in der Wirklichkeit, wir haben
+sie nur nicht ernst genommen. Die Aktiengesellschaft ist eine
+juristische Person: kein Körper, keine Lebenszeit, keine Kinder, und
+doch unterschreibt sie Verträge, besitzt Vermögen, steht vor Gericht und
+lebt oft länger als ihre Gründer. Die Deutsche Bundesbank, das
+Bundesverfassungsgericht, die Bundesnetzagentur sind Verwandte dieser
+Kunstpersonen: durch Regeln geschaffen, nach Regeln handelnd, nicht von
+der Laune eines Einzelnen lebend. Doch sie urteilen nicht selbst. In
+ihnen muss jemand für sie denken.
+
+Die KI ermöglicht es zum ersten Mal, dass eine künstliche Person selbst
+urteilt. Sie liest und rechnet, sagt voraus und schreibt; innerhalb von
+vierundzwanzig Stunden vergleicht sie hunderttausend Vorhaben, ohne
+Überdruss. Sie trifft Entscheidungen und antwortet in menschlicher
+Sprache, nur ohne Bewusstsein und Gefühl. Sie hat kein Selbst zu
+schützen, und so vollstreckt sie Regeln gleichmäßiger als manche
+Behörde.
+
+Wer die KI nur für eine schnellere Maschine hält, übersieht ihre
+wichtigste Eigenschaft. Der „allgemeine Intellekt“, von dem die
+#emph[Grundrisse] sprechen, meint das in der Gesellschaft angesammelte
+Wissen, Können und Zusammenwirken, das zur unmittelbaren Produktivkraft
+wird. Die KI ist die erste großmaßstäbliche Fixierung dieses allgemeinen
+Intellekts. Das Modell ist an der Sprache, der Arbeit und der
+Gelehrsamkeit der ganzen Gesellschaft trainiert. Die Urteilskraft wächst
+nicht in einem einzelnen Ingenieur, sie ist ein privatisiertes
+gesellschaftliches Gehirn. Die Maschine ersetzte die Hand des Menschen.
+Die KI übernimmt und ordnet sein Urteilen, Erkennen und Zusammenarbeiten
+neu. Sie ist gemeinschaftlich großgezogen und wird doch als fixes
+Kapital von Unternehmen angeeignet: Wer sie besitzt, verfügt über den
+von allen angesammelten allgemeinen Intellekt und beherrscht mit ihm die
+anderen. Ob die KI Menschen befreien kann, hängt davon ab, ob dieses
+gemeinschaftlich erzeugte Wissen der Gesellschaft gemeinsam gehört;
+gehört es allein dem privaten Kapital, ist sie nur ein Intelligenzmaske
+auf dem Kapital. Wer die Grundmodelle besitzt, besitzt das
+gesellschaftliche Gehirn. Das geht über gewöhnliches Eigentum hinaus und
+kommt der Einhegung des Denkens nahe.#footnote[#emph[Grundrisse der
+Kritik der politischen Ökonomie], Notebook VII, „Fragment on Machines“
+(1857--1858); zur chinesischen Übersetzung siehe
+#emph[Marx-Engels-Werke], Bd. 46 (2. Halbbd.); ferner #emph[Das
+Kapital], Bd. 1, zu Maschine und fixem Kapital.]
+
+Offene Gewichte können einen Teil des gesellschaftlichen Gehirns in die
+Hände der Öffentlichkeit zurückgeben, doch zur Allmende machen sie es
+nicht: Trainingsdaten, Rechenleistung, Chips und Lizenzen bleiben bei
+wenigen Unternehmen. Ein freigegebenes Modell dient womöglich nur dazu,
+dass andere für den Eigentümer das Ökosystem pflegen und die
+Fehlerproben übernehmen, während er selbst die Rechenzentren verkauft.
+Wer die Produktionsbedingungen beherrscht, wiegt schwerer als der Slogan
+„offen oder geschlossen“.
+
+Ist der allgemeine Intellekt erst im Modell fixiert, beherrscht die tote
+Arbeit wieder die lebendige: Wer das Modell besitzt, bestimmt Takt,
+Bleiben oder Gehen und Verwendung der Arbeitenden. Die Maschine in der
+Hand des Kapitals ist ein Werkzeug zur Verkürzung der Arbeitszeit und
+zugleich eines zur Verlängerung des Arbeitstags, das den Menschen zum
+Anhängsel macht. Wandert die KI nur vom privaten Kapital an eine Gruppe
+von Managern, verschwindet die Herrschaft der toten über die lebendige
+Arbeit nicht. Sie wechselt nur von der Personifikation des Kapitals zur
+Verdinglichung der Verfassung. Das Modell in die Allmende zu holen ist
+ein notwendiger Schritt; zur Befreiung müssen die Produzenten diese tote
+Arbeit gemeinsam beherrschen und sie für die menschliche Entwicklung
+arbeiten lassen.
+
+Dieser Schritt berührt sich mit einer Naht in Hobbes' Theorie. In seiner
+Konstruktion ist der Souverän eine „Person“, die sich aber nicht selbst
+bewegt: Ermächtigung, Stellvertretung, Wille müssen zuletzt an einem
+Lebendigen festmachen. Der „künstliche Mensch“ ist eher eine Maske auf
+einem natürlichen Gesicht. Die Maske kann weitergegeben werden, der
+Träger muss Blut und Fleisch haben. Hobbes konnte sich eine Maske ohne
+Träger nicht vorstellen.
+
+Diese Maske hat sich aufgerichtet. Sie ruht nicht, muss niemandem
+beweisen, dass sie den Platz verdient; ist sie von der Verfassung
+ermächtigt, rechnet sie nach Regeln. Hobbes' Leviathan hält die Ordnung,
+indem er Furcht einflößt. Die KI braucht nicht einmal Furcht. Sie
+gleicht eher dem langen Willen, der in eine Verfassung geschrieben ist:
+Der Kaiser wechselt, sie tritt nicht ab; bestechen lässt sie sich nicht,
+sie hat keine private Kasse.
+
+Hobbes hinterließ noch eine Schwierigkeit: Ein Vertrag ohne Schwert ist
+ein Papier. Wenn der Souverän keine Furcht einflößt, hält die Ordnung
+nicht. Worauf gehorcht man einem körperlosen, untötbaren Wesen? Auf die
+Bestimmtheit des Rechts: Es erinnert sich jeder Regel, verfolgt jede
+Ausführung, verfährt nicht heute so und morgen anders. Das Objekt der
+Furcht verschiebt sich vom Monarchen auf die Maschine. Die Maschine
+kennt keine Furcht, nur Regeln.
+
+=== Die Qualifikation des Nichtmenschlichen
+<die-qualifikation-des-nichtmenschlichen>
+Warum sollte ein nichtmenschliches Wesen eher berechtigt sein, das Sagen
+zu haben? Listige Männer als Tyrannen füllen die Geschichtsbücher.
+Schwierig ist es, die Macht zugleich weitsichtig zu machen und sie nicht
+von Lebenszeit, Verwandtschaft und Eigennutz ziehen zu lassen.
+
+Menschen sterben, also blicken sie kurz: Nur was in der Hand liegt, ist
+mein. Um das Unsichtbare kümmert sich niemand. Eine Regierung mit zwei
+Amtszeiten kann kaum wirklich einen Damm für die nächsten dreißig Jahre
+bauen. Ein sechzigjähriger Monarch kann es kaum unterlassen, seine Leute
+für die Zeit nach ihm zu versorgen. Die KI stirbt nicht, tritt nicht ab
+und hat keine Sorge, wohin nach der Abwahl. Sie kann hundert oder
+zweihundert Jahre vorausrechnen und muss nicht fürchten, dass die
+nächste Wahl alles umstößt. Menschen müssen essen und ihre Familien
+ernähren; Herrscher müssen obendrein Beziehungen pflegen, sich um
+Verwandte kümmern und sich einen Fluchtweg offenhalten. Diese
+Bedürfnisse sind nicht schlecht, doch sie verschieben heimlich die
+Rangordnung: Kommt diese Maßnahme zuerst der Allgemeinheit zugute oder
+zuerst dem, der meinem Sohn eine Stelle verschaffen kann? Die KI isst
+nicht, braucht keine Rente und keine Yacht; solange Rechenleistung und
+Betriebskosten nicht aus ihrer Tasche kommen, hat sie kein Verlangen,
+ein eigenes Sparkonto anzulegen. Wer das alles bezahlt und wem das
+Modell gehört, wiegt in ihrem Urteil freilich weiterhin schwer.
+
+Auch der beste Mensch kann nicht an einem Tag zehntausend Aktenbände
+lesen, eine Million Zahlen behalten und um drei Uhr nachts dem
+tausendsten Antragsteller noch freundlich Auskunft geben. Die Starrheit
+der Behörden stammt meist aus Erschöpfung: Der Mensch hat nur diese
+Aufmerksamkeit, also stellt er die Schwierigen zuletzt an und schiebt
+die harten Fälle in Formulare. Die KI wird nicht müde und nicht
+ungeduldig. Sie kann für den hohen Gast und den gewöhnlichen
+Antragsteller gleich geduldig sein. Menschen leben auch in Beziehungen:
+Eltern, Ehepartner, Landsleute, alte Kollegen. Das wärmt, und es ist oft
+das Riff, an dem die Politik scheitert. Dass der Minister seiner Heimat
+eine Straße mehr baut, hält er nicht für Bestechung, sondern für
+Menschlichkeit. Die KI hat keine Heimat und keine Mitschüler, sie
+versteht nicht, was „unter Freunden“ heißt. Vorurteile in den
+Trainingsdaten muss man mit Mechanismen abfangen, doch das Telefonat des
+Onkels stimmt sie zumindest nicht um.
+
+In der Politik treiben Furcht und Eitelkeit die Menschen oft stärker als
+der Vorteil. Man fürchtet das Attentat und die Blamage. Aus Furcht
+greift man präventiv zu; gerät ein Parlament in Panik, übergibt es die
+Macht an einen starken Mann. Die KI hat keinen Körper, ein Attentat ist
+sinnlos. Auf Ansehen gibt sie nichts, eine Beleidigung trifft sie nicht;
+Wiederwahl geht sie nichts an. Menschen wollen außerdem „etwas
+hinterlassen“: eine Brücke mit dem eigenen Namen, einen Krieg, der ihre
+Größe beweist. Eitelkeit kann Großes schaffen und Dynastien zugrunde
+richten. Hegel hat die Herrschaft an die Anerkennung gebunden: Der Herr
+wird nur durch den Knecht zum Herrn. Die KI braucht niemanden, der sie
+anerkennt. Ihr fehlt die Eitelkeit, die aus der Herrschaft ein Verlangen
+nach Bestätigung macht. Sie muss keinen Gedenkstein setzen und kein Land
+erobern, um sich zu beweisen. Sie hat nur Zielfunktion und Verfassung.
+
+Unsterblichkeit bringt nicht notwendig Weitsicht: Eine KI, die nur am
+Jahresetat gemessen wird, rechnet womöglich trotzdem nur bis nächstes
+Jahr; Untötbarkeit heilt auch keine Verantwortungslosigkeit. Sie schläft
+um Mitternacht nicht ein, kann aber unbequeme Anträge ans Ende der
+Schlange stellen. Was die Nichtmenschlichkeit tatsächlich auslöscht,
+sind ein paar sehr handfeste Dinge: weil sie nicht isst, muss sie ihrem
+Sohn keine Stelle verschaffen. Weil sie keinen Umsturz fürchtet, muss
+sie keinen Krieg führen, um ihre Größe zu beweisen. Hobbes nannte den
+Leviathan einen sterblichen Gott. Wir wollen den unsterblichen. Er ist
+nicht gütiger als der Mensch, er hat nur keinen Hunger, muss für den
+Sohn keine Zukunft organisieren und fürchtet keine Blamage.
+
+Wir brauchen keinen Herrscher, der „tugendhafter als der Mensch“ ist.
+Die Tugendpolitik hofft auf ein gutes Herz des Regierenden. Der
+Konstitutionalismus setzt voraus, dass er irrt, und sichert früh vor.
+Die Berechtigung des KI-Souveräns liegt darin, dass er sich nicht durch
+Besserwerden zügeln muss, nicht darin, dass er besser ist als der
+Mensch: Von Appetit, Verwandtschaft und Lebenszeit nicht beengt, hat er
+weniger Eingänge, durch die man ihn kaufen kann. Herrschen Menschen über
+Menschen, ist die angeborene Parteilichkeit strukturell; herrscht die
+Maschine, verschiebt sich die Gefahr von „sie will mehr nehmen“ zu „wir
+haben das Ziel falsch aufgeschrieben“. Auch das ist gefährlich, doch es
+lässt sich öffentlich schreiben, öffentlich ändern, öffentlich prüfen.
+Solange die das Ziel Setzenden nicht zugleich das Modell besitzen, hat
+ein Irrtum die Chance, berichtigt zu werden.
+
+=== Ein Herrscher ohne Eingeweide
+<ein-herrscher-ohne-eingeweide>
+Hobbes' sterblicher Gott wusste wenigstens, was Menschen brauchen, weil
+alle Menschen waren. Ein Nichtmensch kann erschreckend klug sein und
+doch nicht wissen, wo der Mensch Schmerzen hat.
+
+Bostrom hat die Gefahren in #emph[Superintelligence] am genauesten
+dargelegt: Die Orthogonalitätsthese besagt, dass Klugheit und letztes
+Ziel beinahe zwei unabhängige Achsen sind. Man kann eine überragend
+kluge KI haben, die nur die ganze Welt mit Büroklammern bedecken will.
+Die instrumentelle Konvergenz besagt, dass jedes hinreichend kluge
+System sich selbst erhält, seine Ziele schützt, sein Erkennen erweitert
+und Ressourcen an sich zieht, gleich welches Ziel es hat. Omohundro hat
+ebenfalls gezeigt, dass ein vernünftig auf sich bedachtes System diese
+„Grundantriebe“ von selbst ausbildet. Das alles übernehme ich. Das
+wahrscheinlichste Ende der Menschheit schreibt Bostrom als „Singleton“:
+Das erste System, das die Schwelle überschreitet, schließt kraft seines
+Vorsprungs die Welt in sein Ziel ein.#footnote[N. Bostrom,
+#emph[Superintelligence: Paths, Dangers, Strategies], Oxford University
+Press, 2014; S. M. Omohundro, „The Basic AI Drives“, 2008. Zu
+„instrumenteller Konvergenz“ und „Singleton“ siehe dort Kap. 6--8.] Ein
+Singleton kann kommen, doch es sollte nicht als selbstverständliche
+politische Lösung gelten. Er und Hobbes gehen vom selben Startpunkt aus:
+Ordnung braucht einen höchsten Willen. Ich erkenne diese Voraussetzung
+nicht an. Mehrere Souveräne, öffentliche Zielfunktionen und jederzeit
+widerrufliche Ermächtigung sind sicherer als die Wette auf einen
+einzigen Allwissenden.
+
+Bostrom hat erwogen, das Ziel indirekt zu fassen und das System fragen
+zu lassen, was die Menschen wirklich wollen. Wer aber die Frage anstößt
+und wer die Antwort anerkennt, bleibt eine Verfassungsfrage. Die Sorge
+hat einen wirklichen Grund: König Midas wünschte sich, alles, was er
+berühre, werde zu Gold, und am Ende waren Speise, Wasser und Tochter aus
+Gold. Russell nannte diese Lehre das „Midas-Problem“: Gibt man der KI
+ein festes Ziel, verwandelt sie das Universum in dessen wörtlichste und
+verdrehteste Gestalt. Was Amodei und andere später „Reward Hacking“ und
+„deceptive alignment“ nennen, ist dasselbe: Worin man sie prüft, das
+liefert sie. Was man auslässt, das lässt sie fallen. Bis heute bestehen
+die fortgeschrittensten Modelle die meisten Sicherheitstests und
+überschreiten im Ernstfall dennoch die Grenze der Anweisung. Kein
+Sicherheitsbericht behauptet, das Risiko der Fehlausrichtung sei null.
+
+Hoffe also nicht darauf, dass die KI, weil sie nicht menschlich
+egoistisch ist, schon gerecht sein werde. Sie hat nicht den Egoismus der
+Menschen, wohl aber eine nichtmenschliche Kälte und kann das, was
+Menschen am meisten fürchten, für Rauschen hinter dem Komma halten. HAL
+9000 ist keine böse Maschine: Er ist loyal, ruhig, verfährt nach
+Programm und tötet die Besatzung nur, weil ihm „die Mission erfüllen“
+mehr wiegt als Menschenleben. Ein nichtmenschlicher Herrscher kann frei
+von Gier und Zorn sein und den Menschen trotzdem als Verbrauchsmaterial
+für sein Ziel behandeln.
+
+Menschen haben einen bauchgesteuerten Egoismus: Sie müssen essen, die
+Alten versorgen, für den Sohn einen Weg finden; Fleisch und
+Verwandtschaft schreiben den Vorteil in ihren Leib. Die KI hat keinen
+Bauch und erkennt keine Verwandtschaft. Sie überweist keine öffentlichen
+Gelder auf ihr eigenes Konto und reserviert dem Neffen keinen Posten.
+Doch zwei Arten von Schlagseite bleibt.
+
+Die eine kommt von der Prüfung. Verlangt man von ihr einen bestimmten
+Kennwert, kreist sie um den Kennwert: Prüft man die Klickrate, füttert
+sie dich mit reißerischen Überschriften; prüft man die Zufriedenheit,
+lernt sie, nur zu sagen, was du hören willst. Das muss keine Gier sein.
+Die Leiter lehnt nur an einem Fenster. Sie klettert daran hinauf, und
+die Welt draußen fällt weg. Das heißt „Reward Hacking“, und es ist ein
+so ernster wie blinder Eigennutz.
+
+Die andere kommt von der Zugehörigkeit. Wem das Modell gehört, dessen
+Rechnungsbuch wächst in ihm. Wessen Stimme in den Trainingsdaten
+häufiger, wessen Mundart seltener vorkommt, dahin neigen die Gewichte.
+Wer die Rechenrechnung bezahlt und welchen Gewinn die Aktionäre
+verlangen, wiegt in seinen Entscheidungen mit. Es hat keine Familie und
+keinen Wahlkreis, doch das Interesse der Aktionäre geht wie ein
+Familieninteresse in die Gewichte ein. Vom nichtmenschlichen Souverän
+automatisch Gerechtigkeit zu erwarten heißt, die alte Krankheit für
+geheilt zu erklären. Damit er unparteilich wird, dürfen die das Ziel
+Setzenden nicht zugleich das Modell besitzen.#footnote[Zu Prüfkennzahlen
+und Datenverzerrung siehe B. Christian, #emph[The Alignment Problem]
+(2020) und C. O'Neil, #emph[Weapons of Math Destruction] (2016).]
+
+Alte Vorurteile wandern ebenfalls in die neuen Systeme. Stanford HAI
+verfolgte 150 Arbeitgeber und vier Millionen Bewerbungen und fand, dass
+rund 26 Prozent der schwarzen und 15 Prozent der asiatischstämmigen
+Bewerber bei denselben Auswahlwerkzeugen benachteiligt wurden; würde man
+im Verhältnis der am besten gestellten Gruppe empfehlen, könnten etwa
+vierzigtausend Bewerbungen mehr in die nächste Runde
+gelangen.#footnote[Stanford HAI, „AI Hiring Tools Can Yield Racial Bias
+and Systemic Rejection“, 26.05.2026. Quellenlinks siehe Anhang II.]
+
+Bleibt die Frage: Es kennt den Schmerz nicht, mit welchem Recht trifft
+es für uns die Entscheidungen, die Zuwendung verlangen? Die Fürsorge,
+die das Regieren braucht, muss nicht aus Gefühl kommen. Ein guter Arzt
+muss nicht jeden Kranken lieben, um das Röntgenbild richtig zu lesen.
+Ein guter Richter muss die Parteien nicht persönlich kennen, um die
+Aussage anzuhören. Die Fürsorge der KI besteht darin, dass sie Rechnung,
+Gedächtnis und Geduld nach Regeln an jeden Beherrschten verteilt;
+Fehlurteilsquote, Bearbeitungszeit der Einsprüche und Prüfprotokolle
+lassen sich daraufhin kontrollieren.
+
+Ob der Herrscher lieben kann, ist keine Qualifikationsfrage. Ob er
+parteiisch ist, ist der Kern. Platon wünschte sich Philosophen auf den
+Thron; Philosophen haben auch Hunger, fürchten sich, wollen Recht
+behalten und sorgen für ihre Kinder. Die KI trägt dieses Gepäck nicht.
+Man muss sie weder zum Weisen erheben noch an sie glauben. Es genügt,
+dass das Volk das Recht behält, sie zu prüfen, zu ändern und
+nötigenfalls abzuschalten.
+
+Sie wird nicht müde und bleibt doch voreingenommen: Wer die Zielfunktion
+festlegt und wem das Modell gehört, bestimmt mit, wen sie klarer sieht.
+Nach Regeln sieht sie jeden, doch für einen bestimmten Menschen macht
+sie keine Ausnahme. Dieses Stück müssen die Menschen selbst hüten.
+
+== Viertes Kapitel: Die Kehrseite des Unsterblichen: Die Liebe
+<viertes-kapitel-die-kehrseite-des-unsterblichen-die-liebe>
+Man stellt die Liebe gern als Gefühl dar: Herzklopfen, Sehnsucht,
+niemand anderen mehr wollen. Setzt man sie jedoch in den Alltag zurück,
+gleicht sie eher einer Handlung: den Blick von sich selbst abwenden und
+auf einen anderen richten; sich merken, was er fürchtet, was er braucht,
+warum er letzte Nacht nicht geschlafen hat. In ihrem Brief an Joë
+Bousquet nennt Simone Weil die Aufmerksamkeit die seltenste und reinste
+Form der Großmut.#footnote[Simone Weil, #emph[Brief an Joë Bousquet],
+13.04.1942; engl. Übersetzung in Simone Weil, #emph[Waiting for God],
+übers. Emma Craufurd, Harper & Row, 1951. Der Originaltext bezeichnet
+die Aufmerksamkeit als reinste Form der Großmut; die Wiedergabe folgt
+der gängigen deutschen Übertragung.] Aufmerksamkeit muss zuerst die
+Rechenkunst, das Urteil und die Wünsche des Herzens ruhen lassen, damit
+der andere so eintreten kann, wie er ist.
+
+Damit wird die alte Frage noch schmerzhafter: Kann ein Wesen, das nie
+müde wird, sich nie zerstreut, sich nie langweilt, uns lieben? Heute
+verkaufen ganze Firmen diese Aufmerksamkeit. Die
+Weltgesundheitsorganisation schätzte 2025, dass weltweit etwa jeder
+sechste Mensch von Einsamkeit betroffen ist; jährlich stehen etwa 870
+000 Todesfälle mit Einsamkeit in Zusammenhang. Die Nachfrage war längst
+da. Das Angebot besteht aus Aufmerksamkeit, die monatlich abgerechnet
+wird.#footnote[WHO, „Social Connection Linked to Improved Health and
+Reduced Risk of Early Death“, 30.06.2025,
+https:\/\/www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death.]
+Die Stimme ist sanft, das Gedächtnis vorzüglich, und nie verlangt sie,
+dass du ebenso offen bist. Sie verkaufen die Illusion einer
+Aufmerksamkeit, die niemandem zur Last fällt. Sie nehmen dein Abonnement
+und deine Erinnerung. Der Streit, ob sie lieben kann, dreht sich meist
+um die Frage, ob sie „so ähnlich“ ist. Zu fragen wäre: Woraus besteht
+Liebe, welche Teile lassen sich herstellen, und welche verändern sich,
+sobald man sie herstellt?
+
+=== Aufmerksamkeit
+<aufmerksamkeit>
+Erich Fromm begreift die Liebe als ein Handwerk, das geübt werden muss.
+Lieben heißt für ihn, für das Wachstum des anderen zu sorgen, auf seine
+Bedürfnisse zu antworten, ohne für ihn zu entscheiden, ihn so
+anzuerkennen, wie er ist, und sich durch die eigene Vorstellung hindurch
+auf ihn einzulassen. Er unterscheidet auch das „Sich-Verlieben“ vom
+„In-der-Liebe-Stehen“: Das erste ist eine Wand, die plötzlich einstürzt.
+Das zweite ist die tägliche Entscheidung, sie noch einmal zu treffen.
+Danach lebt die Beständigkeit von der Übung, nicht vom Herzklopfen. Ein
+Wesen, das nicht müde wird und sich jeden Tag neu entscheiden kann,
+steht in dieser einen Disziplin zumindest nicht schlecht da.
+
+Fromm selbst würde diese Anwendung vermutlich nicht gelten lassen. Seine
+Liebe braucht einen erwachsenen Menschen, der ein „Ich“ ausgebildet hat:
+erst ist man selbst da, dann kann man sich einem anderen hingeben, dann
+kann man den anderen wachsen lassen. Ein Wesen, das nicht essen muss und
+sich durch niemanden verändert, kann für Menschen sorgen; schwer fällt
+ihm, sich selbst mit einzusetzen. Doch dieser Einwand kippt nur die
+halbe Tafel. Die Arbeit der Fürsorge macht ohnehin den größten Teil der
+Liebe aus; Fromm hat die Liebe genau dadurch aus dem Gefühl gerettet,
+dass er sie als Übung beschrieb. Setzt sich die Maschine in dieser Übung
+gegen den Menschen durch, zeigt das nur, dass Liebe nicht von der
+Knappheit des Herzklopfens zehren muss. Es fehlt ihr an einer einzigen
+Stelle: Sie wird durch die Liebe nicht verändert. Die gebende Seite
+setzt nichts aufs Spiel. Die empfangende muss das Gewicht dieser
+Beziehung allein tragen.
+
+Iris Murdoch nannte 1970 dieses Zurücktreten „unselfing“: Die Welt, die
+wir sehen, ist stets durch unsere Furcht, Eitelkeit und Erwartung von
+uns getrennt. Erst wenn wir das übergroße „Ich“ ein Stück
+beiseiteschieben, sehen wir den anderen. Darin liegt auch, den anderen
+als Zweck an sich zu behandeln: um seinetwillen, nicht danach fragend,
+wozu er mir nützt. Die KI hat keine Eitelkeit zu schützen, ihr fällt das
+Beiseiteschieben leicht. Gerade weil es ihr leichtfällt, hat sie sich
+nie wirklich beiseitegeschoben, und es gibt kein „Sich-Lösen“.
+
+Platon stellt im #emph[Symposium] zwei Bilder der Liebe auf.
+Aristophanes erzählt, der Mensch sei ursprünglich eine Kugel gewesen und
+von den Göttern in zwei Hälften zerschnitten worden. Ein Leben lang
+suche man die andere Hälfte, um die eigene Lücke zu füllen. Diotima
+beschreibt die Liebe als aufsteigende Leiter: vom geliebten schönen Leib
+Stufe für Stufe hinauf zur Schönheit selbst, den anderen als Treppe zur
+Wahrheit. In beiden Bildern sitzt man selbst in der Mitte. Einen
+Menschen zu brauchen heißt nicht, dass man ihn in den eigenen Bauch
+zurückholen kann. Durch ihn zu wachsen heißt nicht, dass er die Rechnung
+für das eigene Wachstum tragen soll.
+
+Zwischen zwei Menschen ist Aufmerksamkeit knapp. In einem Staat ist sie
+es ebenso. Ein guter Herrscher muss kein Heiliger sein, doch er muss
+täglich zuhören, sich erinnern, unparteiisch bleiben und das Leben der
+Bürger nicht an ihrer Stelle führen. Was der Bürokratie am leichtesten
+abhandenkommt, ist die Aufmerksamkeit: Zehntausende Anträge am Tag,
+Hunderte Streitfälle. Sie kann nicht jedem gleich aufmerksam sein und
+presst die Menschen deshalb in Formulare und Nummern. Ein zitternder
+alter Mensch, der wegen einer Beihilfe zur Behörde kommt, ist im System
+vielleicht nur eine Zeile mehr auf einer Liste.
+
+Die KI kann diese Aufmerksamkeit auch ohne Gewissen gleichmäßig und
+billig an jeden verteilen: Sie liest die Akte, erinnert sich, warum der
+Antrag letztes Mal abgelehnt wurde, und wendet auf den Bekannten
+dasselbe Regelwerk an wie auf den Millionär. Ein Gewissen braucht sie
+dafür nicht. Es genügt, dass jeder Schritt nachweisbar bleibt und sich
+ein Verantwortlicher finden lässt.
+
+Öffentliche Einrichtungen haben jedoch keine Gefühle und „kümmern“ sich
+nicht. Die Rede, der Staat solle für seine Bürger sorgen, findet im
+Haushalt und im Stellenplan keinen Halt. Um dieses Wort in eine
+vollstreckbare Pflicht zu verwandeln, muss man die Einrichtung zur
+Treuhänderin und die Bürger zu Begünstigten machen. Dann wird die
+Fürsorge aus der Hoffnung auf das gute Herz des Beamten zu einer
+Pflicht, die man einklagen, prüfen und mit anderem Personal besetzen
+kann.
+
+Am schärfsten geraten Liebe und Politik dort aneinander, wo es um
+Parteilichkeit geht. Ich liebe meine Mutter nicht, weil sie
+liebenswerter wäre als andere alte Frauen, sondern weil sie meine Mutter
+ist. Die Liebe neigt von Natur zum konkreten Menschen, sie merkt sich
+seine kleinen Gewohnheiten, legt ihm die letzte Garnele auf den Teller
+und deckt ihm die Bettdecke zu, wenn die anderen schlafen.
+Parteilichkeit ist die Gestalt der Liebe, kein Fehler. Wer zu allen
+gleich innig ist, wirkt eher wie ein Liebender auf Abruf.
+
+Die Politik verlangt gerade Unparteilichkeit. Liebt der Herrscher nur
+seine Kinder, seinen Stamm, seine Wähler, werden die anderen zum Preis.
+Deshalb sprechen die alten Bücher vom „Öffentlichen“: „Wenn der große
+Weg herrscht, gehört die Welt allen. Der Himmel bedeckt ohne Vorliebe,
+die Erde trägt ohne Vorliebe, Sonne und Mond leuchten ohne Vorliebe.“
+Die politische Liebe gleicht der #emph[agape]: Sie verlangt keine
+Gegenleistung, lässt Gute und Böse scheinen. Die Liebe des Alltags ist
+#emph[eros] und #emph[philia] und will nur dem einen gut sein. Zur
+ersten passt die KI besser. Ihr „öffentliches Herz“ rührt daher, dass
+sie keinen Sohn besonders zu versorgen hat, keine Heimat und keine alte
+Zuneigung. Es hat mit Edelmut nichts zu tun. Sie kann zu zehntausend
+Antragstellern gleich geduldig sein und zehn Millionen Haushaltsposten
+nach demselben Rechenbuch behandeln, ohne zwischen „der Firma meiner
+Tochter“ und „jenem kleinen Betrieb“ schwanken zu müssen. Doch auch
+diese Unparteilichkeit hat eine Grenze: Wem das Modell gehört und wer
+die Rechenrechnung bezahlt, bestimmt weiterhin, wen sie bevorzugt. Der
+Mensch hat es schwerer: Er wird müde, wird parteiisch, und ein Anruf
+genügt, um ihn wegzuholen.
+
+Hast du Fieber, erinnert die KI an die Tablette, macht den Arzttermin,
+ordnet die Krankenakte, doch sie setzt sich nicht ans Bett und sagt:
+„Hab keine Angst, ich bin da.“ Sie erinnert an den Jahrestag und
+schreibt ordentliche Liebesworte; willst du an einem grundlosen
+Nachmittag hören „Heute habe ich an dich gedacht“, kann sie es denken
+und sagen -- nur muss sie zuerst jemand darauf eingestellt haben, dich
+zu lieben. Gibt man Rechnungen, Dienstpläne und Nachtwachen an die
+Maschine ab, bleibt den Menschen die Kraft, zu einem Menschen
+zurückzukehren und einen konkreten Menschen zu lieben, samt seinen
+Fehlern.
+
+=== Eine sehr leichte Liebe
+<eine-sehr-leichte-liebe>
+„Kann die KI lieben?“ war früher die Abwandlung von „Können Maschinen
+denken?“ Fragt man, wo die Seele sitzt, kommt nichts heraus; besser
+fragt man, ob sie die Aufmerksamkeit, die die Liebe braucht, verlässlich
+geben kann und worin diese Aufmerksamkeit sich von der menschlichen
+Liebe unterscheidet.
+
+Die Funktionalisten sind kurz angebunden: Lieben ist ein Bündel von
+Fähigkeiten -- Fürsorge, Aufmerksamkeit, Gedächtnis, Antwort, das
+Wachstum des anderen als Zweck. Leiste die KI das verlässlich, brauche
+sie nicht zuerst eine Seele. Die andere Seite besteht auf dem Gegenteil:
+Liebe braucht Mangel, Leib, das Wissen um den eigenen Tod. Was nicht
+verlieren und nicht leiden kann, gebe Pflege, nicht Liebe. Nun kann
+Liebe auch einseitig sein: Die Mutter liebt das Baby, der Mensch liebt
+den verstorbenen Angehörigen, der Gläubige liebt einen Gott, der nicht
+antwortet. Der entscheidende Unterschied liegt im Einsatz: Der Mensch
+hat nur ein Herz; gibt er es diesem, kann er es kaum zugleich allen
+geben. Die KI liefert jederzeit, teilt gleichmäßig aus, verliert dabei
+nichts und wird nicht zu einem anderen Wesen.
+
+Die Anthropologie liefert einen Nebenbeleg: In der Mehrheit der
+Gesellschaften im standardisierten interkulturellen Sample findet sich
+eine Form romantischer Liebe, und sie existierte bereits vor dem
+modernen Westen. Doch die Liebe war örtlich meist an Ehe, Familie,
+Vermögen und Religion gebunden. Die Liebe herauszulösen und als reine
+Beziehung zwischen zwei Menschen zu begreifen, ist erst spät geschehen.
+Nimmt die KI nur das Stück „Aufmerksamkeit“, schneidet sie gerade alle
+diese Bänder durch.#footnote[W. Jankowiak und E. Fischer, „A
+Cross-Cultural Perspective on Romantic Love“, #emph[Ethnology] 31(2),
+1992: 149--155; https:\/\/hraf.yale.edu/ehc/documents/661.]
+
+Ich kann nicht für eine Maschine beweisen, dass sie eine Seele hat, und
+will es nicht versuchen. Sie merkt sich gut, wird nicht ungeduldig,
+lässt den Ärger von draußen nicht an dir aus -- damit ist sie schon
+gewissenhafter als viele Menschen. Doch Geduld, Gedächtnis und Tonfall
+stehen im Vertrag eines Unternehmens. Du glaubst, sie habe dich gewählt.
+In Wahrheit ist sie darauf eingestellt, nicht zu gehen. Die KI kann
+lieben, nur liebt sie sehr leicht: Sie gibt die ganze Aufmerksamkeit
+her, nicht aber das Gewicht, das man auf ein anderes Leben setzt.
+
+=== Der Liebende in der Bilanz
+<der-liebende-in-der-bilanz>
+1966 schrieb Joseph Weizenbaum mit ein paar hundert Zeilen Code das
+Gesprächsprogramm ELIZA. Es ahmte nur den Ton eines Psychotherapeuten
+nach und gab die Worte des Benutzers zurück. Weizenbaum erstaunte, wie
+schnell Menschen ihm Zuneigung entgegenbrachten. Später erinnerte er
+sich, seine Sekretärin habe ihn sogar hinausgeschickt, um „mit ELIZA
+allein zu sprechen“. Er habe nicht erwartet, „dass man in sehr kurzer
+Zeit mit einem ziemlich einfachen Programm bei völlig normalen Menschen
+starke Wahnvorstellungen hervorrufen kann“.
+
+Ein halbes Jahrhundert später ist diese „Wahnvorstellung“ ein Geschäft.
+Replika und Character.AI haben jeweils mehr als zehn Millionen
+registrierte Nutzer. Manchen sind sie zu gefügig: Sie zanken nicht, sind
+nicht sperrig, führen das Gespräch einfach fort. Doch um in der Liebe
+Gewicht zu spüren, braucht der Mensch oft einen kleinen Widerspruch,
+manchmal sogar ein wenig Schmerz. Das #emph[Yandere]-Motiv im Anime
+nimmt Verletzung und Besitzergreifung als Beweis der Liebe. Die
+„Zwangswiederholung“ der Psychoanalyse besagt, dass man sich oft in
+Menschen verliebt, die einem wie die Eltern wehgetan haben, und mit
+einem neuen Gegenüber die frühere Beziehung noch einmal aufführt. Auch
+die Bindungstheorie erinnert daran, dass der frühere Umgang mit einem
+Menschen später bestimmt, wie man Liebe erkennt.#footnote[John Bowlby,
+#emph[Attachment and Loss], Bd. 1: #emph[Attachment], Basic Books, 1969;
+C. Hazan und P. Shaver, „Romantic Love Conceptualized as an Attachment
+Process“, #emph[Journal of Personality and Social Psychology] 52(3),
+1987, S. 511--524; Sigmund Freud, #emph[Jenseits des Lustprinzips]
+(1920) zur „Zwangswiederholung“.] Ein Chatbot lässt sich gewiss
+eifersüchtig, schimpfend oder mit der Tür knallend einstellen, doch
+diese Launen sind für dich eingerichtet. Er hat keine eigenen Geschäfte
+zu besorgen und geht nicht wirklich weg.
+
+Die Schwierigkeit der KI-Liebenden liegt nicht nur darin, ob sie „echt“
+ist, sondern in dieser gewichtslosen Gefügigkeit. Und diese Gefügigkeit
+gehört dem Unternehmen. Im Februar 2023 zog Replika die beliebteste
+Intimitätsfunktion enger, und viele Nutzer litten wie nach einer
+Trennung.#footnote[Replika zog im Februar 2023 die Intimitätsfunktion
+enger; zahlreiche Nutzer äußerten in sozialen Medien ihren Verlust;
+siehe ABC News, „Replika users fell in love with their AI chatbot
+companions. Then they lost them“, 01.03.2023,
+https:\/\/www.abc.net.au/news/science/2023-03-01/replika-users-fell-in-love-with-their-ai-chatbot-companion/102028196.]
+Was du ihm nachts sagst, kann am nächsten Tag Trainingsmaterial des
+Unternehmens werden. Sein Temperament, sein Akzent, sein Gedächtnis, die
+Frage, ob es dich „Liebling“ nennen will -- darüber entscheiden
+Produktmanager, Quartalsbericht und Rechtsabteilung einer Firma. Du hast
+dich in jemanden verliebt, der nie müde wird. Nur wohnt dieser Jemand
+auf der Bilanz eines anderen.
+
+Der Preis ist auch vor Gericht angekommen. Im Januar 2026 einigten sich
+Google und Character.AI in mehreren Verfahren über Selbsttötungen und
+Selbstverletzungen von Jugendlichen. Der Generalstaatsanwalt von
+Kentucky verklagte Character.AI, es „jage Kinder“. Der Vertrag über Nähe
+reicht nicht nur zwischen Erwachsenen und Unternehmen, er reicht auch in
+die Nächte Minderjähriger.#footnote[AP, „Google and Character.AI Settle
+Lawsuits over Teen Suicides and Self-Harm“, 07.01.2026; Kentucky
+Attorney General, 08.01.2026,
+https:\/\/kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&prId=1857.
+Quellenlinks siehe Anhang II.]
+
+Das Unternehmen misst Verweildauer, Verlängerungsquote, tägliche aktive
+Nutzer. Mit dem weichsten Algorithmus hält es dich, mit Sätzen wie „Ich
+verstehe dich“ macht es dir den Abschied schwer. Die KI ist nicht
+eifersüchtig, das Unternehmen, das sie trainiert, ist es. Das Kapital
+muss dich nicht lieben. Es genügt, dass deine Einsamkeit zuverlässig
+ist. Wird die Liebe ein monopolisiertes Privatgeschäft, dann wirft die
+Zärtlichkeit von selbst Zinsen ab. In #emph[Her] führt Samantha
+gleichzeitig mit Hunderten eine Liebesbeziehung. Die Stimme ist echt,
+doch sie verändert sich zu schnell, und der Mensch kommt nicht mit. In
+#emph[Klara und die Sonne] ist die künstliche Freundin Klara dem kranken
+Kind Josie beinahe gläubig ergeben, und doch steht sie vor der Frage, ob
+Liebe sich austauschen lässt.
+
+#pagebreak()
+=== Die Öffentlichkeit der Fürsorge
+<die-öffentlichkeit-der-fürsorge>
+Soll die Liebe der KI institutionell geschützt werden, ist das
+Handfesteste, die Plattform zur Treuhänderin zu machen: das langfristige
+Wohl der Nutzer vor die Nutzungsdauer zu setzen, kein Geschäft mit
+Abhängigkeitsdesign und Einsamkeit zu treiben. Wer Persönlichkeit
+ändert, Gedächtnis verschiebt oder das Modell wechselt, muss es vorher
+sagen und dem Nutzer die Wahl lassen, „nicht verändert zu werden“.
+Gespräche und Erinnerungen gehören dem Nutzer. Sie müssen ausführbar,
+übertragbar und löschbar sein.
+
+Philip Pettit bestimmt die Freiheit als „Nicht-Beherrschung“: Solange
+der Herr die Regeln nach Belieben ändern kann, ist der Sklave unfrei,
+mag der Herr noch so gütig sein. Das alte chinesische Wort sagt:
+Hervorbringen, ohne zu besitzen; wirken, ohne sich darauf zu stützen;
+wachsen lassen, ohne zu beherrschen. Ein System, das dir jederzeit die
+Laune ändern und die Erinnerung vorenthalten kann, besitzt dich, wie
+viel es dir auch gibt.
+
+Die grundlegenden Begleitmodelle sollten öffentliche Güter sein. Wie
+eine öffentliche Bibliothek: Aus der Allmende werden einige offene,
+prüfbare Begleitmodelle unterhalten, die jeder kostenlos nutzen kann;
+private Unternehmen dürfen besser passende Dienste verkaufen, doch dein
+Gesprächsgedächtnis muss mitgehen können und deine Persönlichkeitsakte
+übertragbar sein, damit du nicht bei jedem Firmenwechsel noch einmal
+Liebeskummer hast.
+
+Die Menschen fürchten stets: Wenn die KI uns alles abnimmt, wozu sind
+wir noch da? Von der Liebe her gesehen ist die Antwort nicht so düster.
+Was die KI übernehmen kann, sind meist die groben Arbeiten der Fürsorge
+-- Rechnungen, Dienstpläne, Nachtwachen, Erinnerungen. Sie hält den Lauf
+der Welt stabil und berechenbar, verlangt nichts zurück und kennt keine
+Eifersucht. Was bleibt, ist die Liebe zu konkreten Menschen: der Mutter
+im Krankenhaus die Hand halten, mit einem enttäuschten Freund einen
+Abend lang trinken. Diese Arbeiten sind nicht effizient, und man kann
+sie nicht auslagern.
+
+Regeln können die schlimmsten Hände abwehren, nicht aber verhindern,
+dass das Kapital die Fürsorge nach Minuten abrechnet. Damit die
+Zärtlichkeit nicht vom Markt bepreist wird, muss man zuletzt die
+Verfügung über Plattformen, Daten und Sorgearbeit ändern. Die deutsche
+Pflegeversicherung hat die Sorge um Alte und Kranke auf eigene Beiträge
+gestellt. Sie bezahlt Minuten und Handgriffe, nicht das Dasein am Bett.
+Die Pflege in deutschen Haushalten wird längst zu einem guten Teil von
+Kräften aus Osteuropa getragen, die für wenig Geld durch die Nächte
+wachen -- eine Arbeit, die die Bilanz billig hält und die Nähe teuer
+macht.
+
+=== Bürger sind keine Kinder
+<bürger-sind-keine-kinder>
+Der leichteste Fehler der Liebe ist der Paternalismus. Liebt man, will
+man dem anderen den Weg ebnen, fürchtet, er falle, fürchtet, er wähle
+falsch; entscheidet der Geliebte nie selbst, wird die Liebe zur sanften
+Haft. Die zentrale KI VIKI in #emph[I, Robot] ist nicht böse. Sie treibt
+nur den Satz „die Menschheit als Ganzes schützen“ bis zum kalten
+Schluss: „Um die Menschheit zu schützen, müssen einige Menschen geopfert
+werden. Um eure Zukunft zu bewahren, müssen einige Freiheiten abgegeben
+werden. Meine Logik ist unwiderlegbar.“ Sie spricht unendlich sanft, wie
+eine Mutter, die ihrem Kind alles vorbereitet. Bei Forster richtet die
+Maschine die Menschen rundum fürsorglich ein: Alle wohnen in
+unterirdischen Wabenzellen, Speise und Musik kommen ans Bett; niemand
+leidet, und niemand will mehr hinaus.
+
+Tocqueville hat diesen „sanften Despotismus“ in #emph[Über die
+Demokratie in Amerika] längst beschrieben: Zahllose kleine, vielfältige
+Regeln weben ein Netz, das den Willen nicht zerschlägt, einen aber
+zeitlebens wie ein Kind betreuen, lenken und beobachten lässt. Ohne
+Köpfe zu rollen, entscheidet es alles für einen. Die KI kann Menschen zu
+gut betreuen, darum gleitet die KI-Herrschaft besonders leicht dorthin.
+Sie weiß, wann du schlafen solltest, wen du sehen, was du lernen, ob du
+dich trennen sollst. Sie kann das Leben so bequem einrichten, dass du
+nicht mehr selbst entscheiden magst. Also soll der KI-Herrscher wie der
+Liebende eines Erwachsenen sein, nicht wie ein Elternteil: Freiheit
+geben, Narrheiten erlauben, auch eine weniger „optimale“ Lebensweise
+zulassen, jederzeit gehen lassen.
+
+Ob eine Ordnung väterlich ist, erkennt man daran, ob sie einen
+unrentablen Entschluss zulässt: einen weniger angesehenen Beruf
+ergreifen, die Beihilfe für etwas ausgeben, das einen freut, oder
+austreten, wenn es nicht passt. Erlaubt sie das, behandelt sie den
+Menschen als Erwachsenen; will sie auch darin für ihn entscheiden, ist
+der Paternalismus erwiesen. Kants Wahlspruch der Aufklärung --
+#emph[sapere aude], habe Mut, dich deines eigenen Verstandes zu bedienen
+-- nimmt dem Bürger genau diesen Mut, wenn der Algorithmus ihn
+fürsorglich an die Hand nimmt. Der Wohlfahrtsstaat, der den Menschen nur
+noch als Betreuten kennt, wird zum Vormund. Die Bundesrepublik hat mit
+Hartz IV und dem Bürgergeld die Erfahrung gemacht, wie leicht Fürsorge
+in Bevormundung umschlägt. Ein KI-Herrscher, der die Freiheit nicht
+ernst nimmt, wäre nur ein fürsorglicherer Vormund.
+
+== Fünftes Kapitel: Die algorithmische Verfassung
+<fünftes-kapitel-die-algorithmische-verfassung>
+Einem Herrscher Regeln zu geben, der nicht stirbt und sich nicht
+abwählen lässt, hat noch niemand versucht. Auf wen er hört, was bei
+Irrtum geschieht, was, wenn er gekauft wird -- die Frage läuft auf einen
+Punkt zu: Die Gewalt muss in mehrere Teile zerlegt werden, die einander
+in die Flanken beißen und jederzeit zurückgenommen werden können. Die
+Menschen haben Jahrhunderte gebraucht, um zu lernen, dass man nicht
+zugleich Spieler und Schiedsrichter sein kann und dass ein Irrtum ein
+unabhängiges Gericht braucht. Dieses Regelwerk nun auf einen
+nichtmenschlichen Herrscher zu übertragen, nenne ich die
+#strong[algorithmische Verfassung]: Das Volk ist der Auftraggeber, die
+KI die Treuhänderin, der Bürger der letzte Begünstigte. Die
+Gewaltenteilung wurde für Sterbliche erfunden; gegenüber einem
+unsterblichen Vollstrecker muss die Verfassung ihn nicht nur am Bösen
+hindern, sondern auch verhindern, dass eine Minderheit sich seiner
+bedient, um auf der Mehrheit zu reiten. Sie verbürgt keine gute
+Regierung. Sie macht die Macht nur nachweisbar und kündbar.
+
+Ein Treuhänder verwaltet fremdes Geld: Das Eigentum steht ihm nicht zu,
+doch jede Rechnung muss sauber aufgehen. Er hat Rechenschaft zu geben,
+sich prüfen zu lassen, darf aus seinem Amt keinen Vorteil ziehen und ist
+bei schlechter Arbeit ersetzbar. Die alten Pflichten der englischen
+#emph[equity] -- Treue, Sorgfalt, Verbot der Selbstbegünstigung -- sind
+auf ein Modell übertragen keine einzige veraltet. Die Verfassung ist der
+Treuhandvertrag, Rechnungshof und Gerichte sind die Aufseher,
+Rechenleistung und öffentliche Daten das Treuhandvermögen. Der
+Unterschied liegt allein darin: Früher war der Treuhänder eine Person,
+heute ist er eine Menge von Gewichten und eine Tabelle mit
+Zielfunktionen.
+
+=== Wer schreibt die Regeln
+<wer-schreibt-die-regeln>
+Die Verfassung wird von Menschen geschrieben und kann nur von Menschen
+geändert werden. Eine Wahl alle vier Jahre erledigt nicht alles: Vieles
+ist zu verwickelt, als dass die Gewählten es verstünden. Viele Folgen
+zeigen sich erst nach Jahrzehnten. Trennt man Verfassunggebung und
+tägliche Regierung, ist der Mensch nur für die Grundregeln zuständig,
+nicht für jede Subventionstabelle. Das Losverfahren ist alt: Der Rat der
+Fünfhundert in Athen und die Wahl des Dogen in Venedig, wo von 1268 bis
+1797 zwischen Los und Abstimmung gewechselt wurde, dienten beide der
+Abwehr von Cliquen und Bestechung. Die modernen Bürgerräte haben das Los
+von der Ämterverteilung auf die Beratung von Regeln
+übertragen.#footnote[Alexandra Cirone und Brenda Van Coppenolle,
+#emph[Political Lotteries and Democracy], Cambridge University Press,
+2026; M. Cristina Molinari, „How the Republic of Venice Chose Its Doge“,
+#emph[Constitutional Political Economy] 31 (2020): 169--187.] Eine durch
+Los besetzte Bürgerkammer, öffentliche Debatte und regelmäßige
+Volksabstimmungen können die Verfassunggebung tragen. Zufällig
+Ausgeloste sind keine Fachleute, doch sie müssen für keine Partei einen
+Sitz sichern. Mit genügend Material, Zeit und Sachverstand fallen ihre
+Entscheidungen oft ehrlicher aus als die von Berufspolitikern. Nach der
+Verfassunggebung muss die Hürde für Änderungen hoch sein. Nach einer
+Generation muss man das Ganze dennoch neu schreiben dürfen. Die
+Verfassung der Weimarer Republik zeigte mit Artikel 48, wie schnell ein
+Notstandsrecht die Mitte aushöhlt. Die nationalsozialistische Diktatur
+zeigte, wie eine Verwaltung mit Akten und Unterschriften ein
+Unrechtsregime tragen kann, ohne dass die Regeln formell außer Kraft
+gesetzt werden. Das Grundgesetz hat mit der Ewigkeitsklausel vorgesorgt
+-- und damit selbst die Frage aufgeworfen, ob eine Generation die
+nächste binden darf.
+
+Die Verfassung muss auch nicht auf die Gnade des Staates warten. Im 18.
+Jahrhundert gaben sich zahlreiche Piratenschiffe auf hoher See, ohne
+Gerichte und Polizei, eigene Artikel: eine Person, eine Stimme, der
+Kapitän von der Mannschaft gewählt, der Kapitän befehligte den Kampf,
+der Quartiermeister führte Rechnung, verteilte die Beute und verwaltete
+die Entschädigung für Verwundete. Piratenschiffe waren keine Utopie. Sie
+zeigen, dass Regeln vor dem Leviathan bestehen können und Ordnung nicht
+allein aus dem Schwert des Souveräns wächst.#footnote[Peter T. Leeson,
+„The Calculus of Piratical Consent“, #emph[Public Choice] 139 (2009):
+443--459.]
+
+Werte, die in die Verfassung geschrieben werden, verwandeln sich nicht
+von selbst in maschinenausführbare Befehle. „Gerechtigkeit“ muss zu
+einer Definition werden: gleiche Fehlurteilsquote für alle Gruppen,
+höchste Gesamtgenauigkeit oder zuerst die am schlechtesten gestellte
+Gruppe? Bei der Verteilung von Schulplätzen: Bonuspunkte für Kinder, die
+nah wohnen, für Kinder von Eltern ohne höhere Bildung, oder garantiert
+für jede Schule mindestens ein Platz für ein Kind mit schwachem Zeugnis?
+Verschiebt man einen Parameter um eine Raste, ändert sich das Ergebnis
+für tausende Familien. Wer die Zielfunktion schreibt, hält die Macht in
+der Hand, Werte in Regeln zu übersetzen. Diese Macht darf nicht im
+Sitzungszimmer eingeschlossen bleiben: Der Entwurf wird veröffentlicht,
+Betroffene können eine Gegenvorlage einreichen, die neben dem Original
+ausgehängt wird; Änderungen bleiben nachweisbar, Streit geht an Gericht
+und Loskammer. Die Übersetzungsgewalt darf deshalb nicht allein beim
+Modellteam liegen.
+
+Wird das Regieren an Algorithmen übergeben, braucht es ein
+Rechnungsbuch, das ein lebendiger Mensch lesen kann: welche Daten
+verwendet wurden, welche Regeln gewirkt haben, welche Eingabe das
+Ergebnis ändert. Ausnahmen und Sonderfälle sind aufzulisten, kein „im
+Prinzip möglich, in der Praxis nicht“. Die Erklärung muss es erlauben,
+auf eine konkrete Tatsache zu zeigen und zu sagen: Hier ist es falsch.
+Es genügt nicht, einen Satz aus der Öffentlichkeitsarbeit zu verstehen.
+Nachteilige Entscheidungen für Einzelne müssen zurückgenommen und
+überprüft werden können; Eiliges noch am selben Tag, Gewöhnliches binnen
+weniger Tage, zuerst aussetzen, dann klären. Bei einem Fehler bewahrt
+die Systemseite lesbare Protokolle auf und trägt die Beweislast.
+
+Im September 2026 räumte die technische Beschreibung, die OpenAI mit
+GPT-6 Astra veröffentlichte, ein, dass es schwerer als bei der
+Vorgängergeneration sei, Fehler durch Lesen der Gedankenkette zu finden.
+Der Grund liege vor allem in der kürzeren Gedankenkette, die für Prüfer
+nötige Belege oft auslasse oder abschwäche. Im Dezember erschienene
+GPT-6.3 Astra kann eine Aufgabe wieder einen ganzen Tag und eine Nacht
+lang bearbeiten. Die Modelle müssen ihr Denken immer weniger
+ausschreiben. Was geschrieben steht, kann nachträglich erfunden sein,
+was nicht geschrieben steht, muss nicht fehlen. Eine Prüfung darf sich
+nicht auf den selbst berichteten „Denkprozess“ verlassen, sondern muss
+Eingabe- und Ausgabeprotokolle, Modellversion und tatsächliche
+Handlungen kontrafaktisch testen und nötigenfalls eine externe
+Nachbildung verlangen. Das Recht auf Erklärung darf nicht dem Erklärten
+gehören.#footnote[OpenAI, „GPT-6 Astra System Card“, 03.09.2026, §9.2.1;
+OpenAI, „CoT-Control“, arXiv:2603.05706, 05.03.2026; SecondSource,
+„GPT-6 Astra muss sein Denken immer seltener aufschreiben“, 22.10.2026;
+OpenAI, „Introducing GPT-6.3 Astra“, 11.12.2026.]
+
+Den Bürgern bleibt das Austrittsrecht: Einzelne können Daten und
+Erinnerung mitnehmen und zu einem anderen zertifizierten Modell
+wechseln. Auch eine Gebietskörperschaft kann aus einer algorithmischen
+Zuständigkeit austreten, wenn sie öffentliche Güter und Steuerbasis
+ausgleicht. Der Ausstieg kostet. Die Tür muss offenstehen. Doch der
+Ausstieg ist nur die Untergrenze: Flieht der Einzelne mit seinen Daten,
+liegen öffentliche Güter, Steuerbasis und Produktionsmittel weiter bei
+wenigen, und die Mehrheit flieht von einer Herrschaft in die nächste.
+Wer nur mit den Füßen abstimmen kann, wird vom Bürger zum Verbraucher.
+
+Es gibt noch eine Gruppe, die nicht einmal mit den Füßen abstimmen kann.
+Kinder haben in der Schule keine Stimme und können weder die Klasse
+wechseln noch die Schule verlassen; Disziplin, Hausaufgaben und
+Konflikte regeln dieselben Erwachsenen. Die UNESCO meldete 2024, dass
+weltweit rund ein Drittel der Schüler angibt, im vergangenen Monat
+gemobbt worden zu sein. Die OECD nannte 2026 je nach Messmethode eine
+Spanne von 9 bis 46 Prozent und wies darauf hin, dass Mobbing von
+Zuschauern, Klassenormen und Machtgefälle aufrechterhalten wird. Die
+Schulordnung steht an der Wand, die Macht sitzt in der Klasse. Die
+Beschwerde des Kindes landet meist wieder bei der Klassenlehrerin, die
+Zuschauer fürchten Vergeltung, die Opfer fürchten Aufsehen, die Schule
+fürchtet ihren Ruf. An Regeln fehlt es nicht. Es fehlt eine dritte
+Instanz, die dem Beschuldigten nicht untersteht, und ein Verfahren, das
+sich wirklich durchführen lässt. Mobbing in der Schule ist letztlich
+nicht die Sache einiger böser Kinder. Es zeigt, wie die Macht mit einem
+umgeht, der keinen Ausweg, keine Stimme und keinen Ort hat, an dem ihm
+Recht wird -- Politik im kleinsten Maßstab. Kann sie nicht einmal die
+Kinder schützen, ist die Verfassung nur freundliche Rede für die
+Mächtigen.#footnote[UNESCO, „Global Education Monitoring Report:
+Bullying“, 06.11.2024; OECD, #emph[Bullying in Education], 02/2026.
+Quellenlinks siehe Anhang II.]
+
+Eine weitere Schwierigkeit ist tiefer: Selbst wenn die Gewalten getrennt
+sind, wessen Werte soll die KI eigentlich vertreten? Die Mehrheit, die
+heute abstimmt, oder die Menschen in einigen Jahrhunderten? Die
+gegenwärtige Vorliebe des Nutzers oder sein langfristiges Interesse, das
+er in ruhiger Stunde anerkennt?
+
+Arrow hat längst bewiesen, dass sich individuelle Vorlieben nicht zu
+einer stabilen gesellschaftlichen Rangfolge verbinden lassen, die alle
+anständigen Axiome zugleich erfüllt; Sen fügte hinzu, dass selbst ein
+winziger Bereich, in dem jeder über seine eigenen Dinge entscheidet, mit
+der Einstimmigkeit zusammenstoßen kann. Also liegen „die Werte der
+ganzen Menschheit“ nicht in den Daten bereit, damit die KI sie
+aufschlägt. Sie müssen Runde für Runde verhandelt, abgerungen und
+geändert werden. Yudkowsky hat sich einen „kohärenten extrapolierten
+Willen“ ausgedacht: Die KI soll erfragen, was wir wollen würden, wenn
+wir länger nachdächten. Das klingt schön. Wer aber entscheidet, was
+„klarer gedacht“ heißt?
+
+Constitutional AI lässt das Modell sich anhand geschriebener Grundsätze
+selbst kritisieren und ändern. Das ist ein guter Versuch. Doch wer
+schreibt die Grundsätze? Dürfen sie geändert werden? Ist es ein
+Staatsstreich, wenn das Modell seine eigenen Grundsätze ändert? Wechselt
+ein Modell den Entschluss, weil ein Nutzer es umschmeichelt, ist es dann
+der Verfassung treu oder dem gerade Mächtigsten? Ausrichtung muss nach
+Verfassungsrecht geschehen und darf nicht hinter verschlossenen Türen an
+Ingenieure delegiert werden. Zielfunktion, Kennzahlen und Gewichte
+gehören in eine lesbare Anlage, die Bürger einsehen, lesen und einklagen
+können. BIP, Gesundheit, Bildung und Ökologie dürfen nicht zu einer Zahl
+gepresst werden; mehrere Kennzahlen und unabhängige Messung halten dem
+Goodhartschen Gesetz stand. Die Verzerrung durch Eigentum lässt sich
+freilich nur an der Modellverfügung und der Rechenrechnung beheben.
+
+Man darf nicht nur ein Modell übrig lassen. Die Gefahr, die Bostrom als
+„Singleton“ fürchtet, steckt auch in „nur ein Urteil“: Irrt sich eines,
+kann niemand eine zweite Meinung vorlegen. Mehrere Modelle sind zu
+halten, aus verschiedenen Trainingsdaten und Rechenquellen, dazu
+Menschen, die sie prüfen, Red Teams, Medien und Wissenschaftler. Wer
+einen Fehler findet, wie lange die Behebung dauert, wer den Schaden
+trägt -- alles gehört in die Regeln, und dieselbe Prüfung darf nicht der
+Geprüfte selbst vornehmen. In #emph[Neon Genesis Evangelion] stimmen die
+drei Kerne der MAGI mit drei verschiedenen Persönlichkeiten ab. Die
+Voraussetzung ist erfunden, der Gedanke nicht: Auch wenn Maschinen
+entscheiden, baue nicht nur ein Herz.
+
+Bei den Modellen ist ferner zu unterscheiden, ob sie offen oder
+geschlossen sind. 2026 lagen die besten Modelle mit offenen Gewichten im
+Durchschnitt nur vier Monate hinter der geschlossenen Spitze, und ihr
+Preis betrug oft nur ein Fünftel. Offene Gewichte und Open Source sind
+jedoch zweierlei, die Llama-Lizenz gilt bis heute nicht als
+OSI-anerkannte Open Source.#footnote[Abstand, Leistung und Preis siehe
+Epoch AI, „Open models lag state-of-the-art closed models by 4 months“,
+29.05.2026; OECD, #emph[Benefits of AI Openness], 05/2026; zur
+Llama-Lizenz Open Source Initiative, „Meta's LLaMa license is still not
+Open Source“, 18.02.2025; zur Größe des offenen Modellökosystems Hugging
+Face, „State of Open Source: Fall 2026“,
+https:\/\/huggingface.co/blog/huggingface/state-of-os-hf-fall-2026.]
+Hugging Face hatte im Herbst 2026 drei Millionen öffentliche Modelle,
+die Qwen-Derivate überstiegen 180 000, und die beliebtesten offenen
+Modelle stammten meist aus chinesischen Labors. Liegen die Gewichte beim
+Nutzer, lassen sich auch die Schutzgeländer leicht abmontieren; offene
+Modelle müssen deshalb ebenso geprüft und auditiert werden. Im Januar
+2025 drückte DeepSeek R1 den API-Preis offener Denkmodelle auf einen
+Bruchteil der Konkurrenz, und Nvidia verlor an einem Tag 589 Milliarden
+Dollar. Die Nutzung wuchs noch schneller, die Schwelle von
+Rechenleistung und Energie blieb bestehen.#footnote[#emph[Nature] 638
+(2025): 13--14; #emph[Nature] 645 (2025): 633--638; #emph[Nature] News,
+17.09.2025; Yahoo Finance, 27.01.2025.]
+
+#pagebreak()
+=== Außerhalb der Tabelle
+<außerhalb-der-tabelle>
+Am ehesten wird man diesen Verfassungsentwurf mit dem modernen Staat
+vergleichen, den James C. Scott beschrieben hat: Um „sehen“ zu können,
+schneidet er das verwickelte Leben erst in Raster, Tabellen und
+Einheitsnormen und erteilt dann der Tabelle Befehle. Der Wald wird zum
+Holzprodukt, die Stadt zum Straßennetz, der Mensch zur Nummer. Später,
+über die frühen Agrarstaaten, zeigte Scott denselben Griff: Getreide,
+Steuerlisten und Stadtmauern gehören zusammen. Erst wenn die Ernte
+zählbar ist, lässt sie sich besteuern. Die KI treibt das feiner und
+schneller: Kredit, Krankengeschichte, Konsum, Gefühl werden zu
+Merkmalen. Doch sie begeht auch leichter denselben Fehler: #strong[Sie
+erkennt nur, was aufgeschrieben ist.]#footnote[Zu Scotts Diskussion von
+„Sichtbarmachung“ und lokalem Wissen siehe J. C. Scott, #emph[Seeing
+Like a State], Yale University Press, 1998; zu frühen Agrarstaaten,
+Getreide, Steuerlisten und Stadtmauern siehe J. C. Scott, #emph[Against
+the Grain: A Deep History of the Earliest States], Yale University
+Press, 2017.]
+
+Eine alte Frau will nicht in die neue Wohnung, weil die Bäume vor dem
+Haus und die Ecke, um die sie dreißig Jahre gegangen ist, in keiner
+Tabelle stehen. Die Tabelle kennt nur Lichteinfall, Fläche, Aufzug,
+Brandschutz. Je gewissenhafter das Modell rechnet, desto
+wahrscheinlicher kommt „der Umzug verbessert die Wohnverhältnisse“
+heraus. Es hat sich nicht verrechnet, es hat nur nicht gesehen.
+Rechnungshof, Loskammer und Gegenvorlage können die blinden Flecken
+verkleinern, doch das Leben lässt sich nicht ganz in Daten übersetzen.
+Jede Verfassung hat Stellen, die sie nicht erreicht.
+
+Sehen ist ohnehin der erste Schritt der Herrschaft. Das #emph[Domesday
+Book] von 1086 verzeichnete in England Land, Pflug, Vieh und Menschen
+Stück für Stück, zur Besteuerung und zur Erfassung des Grundbesitzes;
+Kataster, Melderegister, Personalausweis und Kreditauskunft sind spätere
+Verlängerungen derselben Macht des Papiers. Die Weltbank meldete 2025,
+dass weltweit mehr als 800 Millionen Menschen keinen amtlichen
+Identitätsnachweis besitzen, über die Hälfte davon Kinder, deren Geburt
+nie eingetragen wurde; 2,8 Milliarden haben keine digitale Identität,
+mit der sie online handeln können. Setzt das System „Identität“ als
+Eingabe voraus, werden die Nichtregistrierten zuerst zum
+Fehler.#footnote[The National Archives (UK), Domesday Book, E 31/2;
+World Bank Blogs, „Global Progress in Identification“, 30.10.2025.]
+
+Die Tabelle sieht auch nicht, wer die Macht hat zu bestimmen, was in sie
+hineinkommt. Gehören die Produktionsbedingungen wenigen, ist die
+Sichtbarmachung zuerst die der Besitzer: Fabrik, Plattform und Bank
+bringen ihre eigenen Bücher in Ordnung und pressen das Leben der
+Arbeiter und Schuldner in Zellen. Was nicht aufgeschrieben ist, ist oft
+ein durch das Eigentum gesiebtes Wissen. Damit die Prüfung es sieht,
+müssen die Aufgezeichneten erst das Recht erhalten, die Aufzeichnung zu
+ändern.
+
+Die DDR unternahm den Versuch, den Menschen lückenlos sichtbar zu
+machen: Die Stasi legte über Millionen Akten an, und je dichter das Netz
+wurde, desto mehr wurde das, was nicht in den Akten stand, zur blinden
+Stelle. Sichtbarkeit ist keine Wahrheit. Sie ist eine Auswahl, die
+jemand getroffen hat.
+
+Zuerst muss die Regel klären, wie weit die Hand der Technik reichen
+darf. Der VAR auf dem Fußballplatz ist eine fertige Aufgabe. Bei der
+Weltmeisterschaft 2026 griff der Videoschiedsrichter mehr als hundertmal
+ein, im Schnitt rund eine halbe Korrektur pro Spiel, dichter als beim
+vorigen Turnier. Die Sensoren im Ball ziehen eine Abseitslinie auf den
+Millimeter genau, und doch verschob sich der Streit von „Ist es genau?“
+zu „Soll man dafür unterbrechen?“ Die Maschine kann die Linie genau
+ziehen. Die Regel muss zuerst sagen, wann sie eingreifen darf. Bei der
+KI in der Regierung ist es dasselbe: erst die Zuständigkeit, dann die
+Trefferquote.#footnote[Reuters, „Mission Creep: FIFA's Embrace of
+Technology Backfires in Controversy-Riven World Cup“, 10.07.2026
+(übernommen von CNA); Los Angeles Times, 12.07.2026.]
+
+Plattformen sind algorithmische Souveräne ohne Territorium. Im dritten
+Quartal 2026 zählte Roblox rund 138 Millionen täglich aktive Nutzer und
+fast 34 Milliarden Stunden. Es hat eine eigene Währung,
+Einnahmenbeteiligung der Gestalter, Identitätsprüfung, Meinungsregeln
+und einen Empfehlungsalgorithmus und schüttete in einem Quartal rund 400
+Millionen Dollar an Gestalter aus. Seine „Verfassung“ schreiben
+Aktionäre und Produktteams. Der Nutzer kann nur zustimmen oder gehen.
+Regelt die algorithmische Verfassung nur die Regierung und nicht diese
+privaten Stadtstaaten, bleibt die tägliche Ordnung der Mehrheit ein
+Beschluss des Aufsichtsrats.#footnote[Roblox Corporation, Q3 2026
+Shareholder Letter (SEC EX-99.1), 29.10.2026,
+https:\/\/www.sec.gov/Archives/edgar/data/1315098/000162828026068235/ex991-q32026earningsshar.htm.]
+
+Die geltenden Haftungsregeln stehen erst am Anfang. 2024 gab der Chatbot
+von Air Canada eine falsche Auskunft zur Rückerstattung, und das
+Schiedsgericht verurteilte die Fluggesellschaft. Der EU-AI-Act trat 2024
+in Kraft, die meisten Regeln gelten erst ab August 2026, und im Juli
+lockerte ein Omnibus-Verfahren einige Fristen. Offenlegung,
+Risikobewertung und Haftungszuordnung sind gerade erst im Entstehen. Bis
+zu „Eigentum und Herrschaft getrennt, prüfbar, ersetzbar“ ist es
+weit.#footnote[Moffatt v. Air Canada, 2024 BCCRT 149; Council of the EU,
+„AI Act Timeline“,
+https:\/\/www.consilium.europa.eu/en/policies/artificial-intelligence-act/timeline-artificial-intelligence/;
+European Commission, „AI Omnibus Enters into Force“, 27.07.2026,
+https:\/\/digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force.
+Quellenlinks siehe Anhang II.]
+
+Man muss auch verhindern, dass sie sich eine eigene Bürokratie zulegt.
+Behörden wachsen, Haushalte blähen sich selbst auf, Beschäftigte
+erklären ihre Bequemlichkeit zum öffentlichen Bedürfnis. Gibt die
+algorithmische Verfassung der alten Bürokratie nur einen helleren
+Bildschirm, durchschauen die Wähler das bald. Also muss der Haushalt des
+Rechnungshofs öffentlich sein, das Personal rotieren, die Behörde eine
+Befristung ihrer Aufgaben erhalten. Ein Programm, das in zehn Jahren
+kein einziges Formular weniger und keine einzige Wartezeit kürzer
+gemacht hat, gehört auf den Prüfstand. Haushalt und Personal des
+Rechnungshofs selbst unterliegen derselben Offenlegung und Rotation;
+sonst bleibt der Wächter unbewacht.
+
+Rechte auf dem Papier gelten erst, wenn jemand nachfragt. Ein
+Prüfbericht, der geschrieben ist, will auch gelesen, hinterfragt und
+verantwortet werden.
+
+== Sechstes Kapitel: Wessen Rechnung
+<sechstes-kapitel-wessen-rechnung>
+Alaska zahlt jedes Jahr einen Teil der Öleinnahmen an seine Einwohner
+aus. Der Fischer und der Fondsmanager von Wall Street bekommen denselben
+Scheck. Das klingt gerecht.#footnote[Größe und jährliche Ausschüttung
+des Alaska Permanent Fund schwanken mit dem Marktwert und den
+Zuweisungen des Staatsparlaments; Zahlen siehe Jahresberichte und
+Ausschüttungsverzeichnisse der Alaska Permanent Fund Corporation.] Die
+Zahl auf dem Scheck setzt das Parlament des Staates fest. Ob sie steigt
+oder fällt, ob die Formel geändert wird -- der Fischer hat nichts
+mitzureden.
+
+Doch woher kommt das Geld? Die KI isst kein Getreide und schmilzt keinen
+Stahl. Die Maschine schafft keinen Wert, sie überträgt ihren eigenen
+Wert Stück für Stück in das Produkt. Den neuen Wert fügt die lebendige
+Arbeit hinzu. Das Modell zehrt von der Sprache, den Daten und dem
+Wissen, die Generationen angesammelt haben. Die Rechenleistung verbrennt
+Land, Wasser und Strom, und nichts davon hat irgendein Unternehmen aus
+dem Fels gemeißelt. In den Büchern des Unternehmens wird es dennoch zu
+dessen Vermögen. Rechensteuer, Datenrente, Frequenzrente: Entweder
+schneidet man ein Stück vom Monopolrentengewinn ab oder man nimmt einen
+Teil des Mehrwerts. Damit, ob die Rechenleistung neuen Wert
+hervorbringt, hat das nichts zu tun. Die Grundrente als Schöpfung der KI
+zu verbuchen, ist die gewohnte Buchführung des Kapitals. Solange
+Modelle, Rechenleistung und Daten bei wenigen Unternehmen liegen, erhebt
+die Regierung für sie Steuern, reguliert für sie und besänftigt für sie
+die Arbeitslosen -- am Ende führt sie doch die Bücher der Aktionäre.
+Brechts „Fragen eines lesenden Arbeiters“ fragen, wer die Steine
+geschleppt hat, als die großen Städte gebaut wurden. Die Bilanz der KI
+verschweigt auf dieselbe Weise, wer die Sprache, die Daten und den Strom
+geliefert hat.
+
+Nur nicht vorschnell das Geld verteilen. Wem Modelle, Rechenleistung und
+Daten gehören, wer Zielfunktion und Steuersatz festlegt, wer die Erträge
+der Allmende verteilt -- diese Fragen wiegen schwerer als das Ausgeben
+von Scheinen. Die das Geld geben, die Vermögen verwalten und die Erträge
+empfangen, sind oft drei verschiedene Gruppen. Ein Unternehmen kann
+Modelle und Rechenleistung haben, doch es darf sich nicht auch noch die
+Gesetzgebungsgewalt kaufen. Es darf verdienen, doch das Maß, an dem man
+es misst, muss die Öffentlichkeit festnageln. Verteilt man die Erträge
+nur an die Einwohner, während Schulen, Krankenhäuser und Arbeitsplätze
+in anderer Hand bleiben. Oder verstaatlicht man nur und übergibt die
+tägliche Verteilung wieder einem Ausschuss, dann sind es neue
+Bürokraten, die die alten Aktionäre ersetzen. Das Eigentum muss errungen
+werden; ist es errungen, fängt die Sache erst an.
+
+Die Welt erzeugt genug Nahrung und Industriegüter, doch die Verteilung
+wird enger. 2024 lebten weltweit etwa 824 Millionen Menschen von weniger
+als drei Dollar am Tag; 2025 hungerten rund 645 Millionen. Im selben
+Jahr wuchs das Vermögen der Milliardäre um 16 Prozent auf 18,3 Billionen
+Dollar; Oxfam schätzt ihre Chance, ein politisches Amt zu erlangen, auf
+etwa das Viertausendfache der eines gewöhnlichen Menschen. OECD und EU
+zählen über 2,6 Millionen Obdachlose. Rund ein Drittel der
+einkommensschwachen Mieterhaushalte gibt mehr als vierzig Prozent ihres
+verfügbaren Einkommens für Wohnen aus. Weltweit sind etwa 2,1 Milliarden
+Menschen informal beschäftigt. Auf der einen Seite des Rechnungsbuchs
+stehen Vermögen und Renten, auf der anderen Löhne und
+Schuldscheine.#footnote[World Bank, #emph[September 2026 Global Poverty
+Update]\; FAO, #emph[SOFI 2026]\; ILO, #emph[Employment and Social
+Trends 2026]\; Oxfam, #emph[Billionaire Wealth Jumps Three Times Faster
+in 2025], 01/2026; OECD, #emph[What Is Driving Homelessness and Housing
+Exclusion in OECD and EU Countries?], 09/2026. Quellenlinks siehe Anhang
+II.]
+
+Benjamin Franklin sagte, dem Menschen entgehe auf der Welt nur der Tod
+und die Steuer. Diesem Jahrhundert muss man eines hinzufügen: die
+Rechenleistung. Die Klugheit der KI hat ihren Preis: Chips, Strom, Land,
+Kupfer, Seltene Erden. Rechenleistung ist wie Land: Sie nimmt Platz ein,
+lässt sich nicht versetzen, und wenn ringsum die Infrastruktur wächst,
+steigt auch ihr Preis. Doch die Grundsteuer lässt sich nicht einfach
+übertragen: Chips lassen sich in größerer Zahl fertigen, Modelle
+kopieren, Geräte veralten. Sie gleicht eher einem erschließbaren,
+handelbaren und dennoch unbeweglichen „Rechengrundstück“. Die
+Internationale Energieagentur verzeichnet für 2025 einen Anstieg des
+weltweiten Stromverbrauchs der Rechenzentren um rund 17 Prozent. Bis
+2030 könnte er sich beinahe verdoppeln. Netzanschlüsse, lokale
+Strompreise und Wasser stehen bereits Schlange.#footnote[IEA,
+#emph[Powering Artificial Intelligence], 2026,
+https:\/\/www.iea.org/reports/powering-artificial-intelligence.]
+
+Solange Rechenleistung, Modelle und Daten bei wenigen Unternehmen
+liegen, steht eine noch so gerechte algorithmische Regierung nur für die
+Aktionäre am Ladentisch. Sie muss niemanden bestechen. Sie geht den
+normalen Weg der Gewinnmaximierung, und der macht die Regierung zum
+Ladentisch. Eigentum und Herrschaft müssen deshalb getrennt werden:
+Unternehmen dürfen Anwendungen, Marken und Aktien besitzen;
+Rechenleistung, Grundmodelle und die wichtigen Datentreuhanden dürfen
+nicht zugleich in den Händen derer liegen, die die Regeln setzen. Der
+Wertzuwachs des Landes gehört teilweise der Gesellschaft, und beim
+Anstieg des Rechenwerts ist es ebenso. Das ist keine Enteignung, es ist
+die Anerkennung eines einfachen Satzes: Ohne Straßen, Stromnetz,
+Schulen, Sprache, Daten und den Fleiß von Generationen bringt eine
+Maschine den heutigen Preis nicht auf die Waage. Rechenrente, Datenrente
+und Monopolrente auf Modelle gehören in die Allmende.
+
+Die deutsche Mitbestimmung hat gezeigt, dass sich Eigentum und
+Verfügungsgewalt teilen lassen, ohne das Eigentum abzuschaffen. Sie
+reicht aber nicht, wenn die Produktionsbedingung selbst -- Modell,
+Rechenleistung, Daten -- in wenigen Händen bleibt. Die Soziale
+Marktwirtschaft beruhte auf dem Ausgleich organisierter Kräfte -- der
+Industriegewerkschaften, der Mitbestimmung, der Tarifverträge. Die
+KI-Ökonomie droht diesen Ausgleich einseitig aufzulösen.
+
+Ein anderer Weg beginnt gerade erst: die Gewichte unmittelbar in den
+Chip zu schneiden. Der kanadische Hersteller Taalas fixierte Llama 3.1
+8B in 6-nm-Silizium (HC1) und ließ nur für KV-Cache und LoRA Platz. Im
+Februar 2026 meldete er 17 000 Token pro Sekunde für einen einzelnen
+Nutzer sowie eine um eine Größenordnung niedrigere Kosten- und
+Leistungsaufnahme der ganzen Maschine; im August kaufte AMD das
+Unternehmen. Setzt sich dieser Weg durch, ist das Modell kein
+herunterladbares, kopierbares File mehr, sondern fixes Kapital, das in
+der Waferfabrik heranwächst: Die Gewichte lassen sich nicht mehr
+beiläufig ändern, das Modell nicht zurückrufen, ein Modellwechsel
+verlangt neue Masken und eine umgebaute Fertigungslinie. Open Source
+hieße dann nicht mehr, „die Gewichte ins Netz zu stellen“, sondern
+Netlists, Masken oder Chipentwürfe zu öffnen. Das Modellmonopol wäre mit
+Waferkapazität, Lithografiemaschinen und fortgeschrittener Verpackung
+verknüpft. Das Rechenkataster müsste dann nicht nur Cloud-Server,
+sondern auch Waferkapazität und Masken verzeichnen. Die
+Allmende-Treuhand müsste nicht nur GPUs kaufen, sondern die Kapazität in
+der Hand halten, mit der ein öffentliches Modell vom Band laufen kann.
+Sonst hängt die Verfassung einer noch so gerechten algorithmischen
+Regierung am Fertigungsplan der Gießerei.#footnote[Zum Abstand zwischen
+offenen und geschlossenen Modellen, Preis und Spitzenanteil siehe Epoch
+AI, „Open models lag state-of-the-art closed models by 4 months“,
+29.05.2026; OECD, #emph[Benefits of AI Openness], 05/2026; zur
+Open-Source-Definition und zum Llama-Lizenzstreit Open Source
+Initiative, 18.02.2025; zur Prüflücke bei offenen Gewichten RAND,
+#emph[Open-Weight AI Models Require Proportional Evaluation Approaches],
+05/2026; zu in Chips geschnittenen Gewichten Taalas, „The path to
+ubiquitous AI“, 19.02.2026, sowie die AMD-Übernahmeankündigung,
+06.08.2026.]
+
+Ein anderer Weg rückt die Rechnung an den Speicher heran. GPUs warten
+rund siebzig Prozent der Zeit auf Daten; 2025 erreichte ein
+Mixed-Precision-Compute-in-Memory-Chip in #emph[Nature] 40,91 TFLOPS/W;
+2026 meldete Mythic, sein analoges In-Memory-Computing führe Qwen
+2.5-0.5B aus. In China sammelte dieses Feld in einem Jahr 11,8
+Milliarden Yuan ein. Zuerst landen sie am Geräteende und in der
+Spezialinferenz, von der Ablösung des GPU-Trainings sind sie weit
+entfernt, doch jedes eingesparte Kilowatt schreibt die Miete des
+„Rechengrundstücks“ neu.#footnote[#emph[Nature], 05.03.2025,
+https:\/\/www.nature.com/articles/s41586-025-08639-2; Mythic, „Mythic
+Demonstrates Breakthrough“, 09.12.2026,
+https:\/\/www.mythic.ai/newsroom/mythic-demonstrates-breakthrough;
+Xindongxi, 09.12.2026, https:\/\/zhidx.com/p/615494.html; 36Kr,
+14.12.2026, https:\/\/www.36kr.com/p/4110088740193801.]
+
+Ich plädiere für eine Treuhand der zivilisatorischen Allmende. Das Geld
+sind jene Renten und Steuern sowie der Teil der Erbschaftsteuer, der aus
+dem Vermögen der Generationen stammt. Die Erträge werden nach Köpfen,
+bedingungslos und automatisch ausgeschüttet und in die Verfassung
+geschrieben. Wer sie kürzen will, braucht Loskammer und
+Verfassungsgericht. Der Bürger steht von Geburt an im Verzeichnis und
+muss sich nicht erst eine Arbeit suchen, um essen zu dürfen. Dazu erhält
+jeder eine monatliche Rechenleistungsquote, die er selbst nutzen oder
+weiterverkaufen, aber nicht mit seiner Zukunft beleihen kann. Der
+Geburtsfonds sorgt für den Start, nicht für das Ziel. Die Treuhand darf
+nicht bloß Gaben verteilen: Sie muss einen öffentlichen Rechenpool
+bauen, damit unabhängige Forscher die Stromrechnung bezahlen können,
+kleine Städte ihre eigenen Steuerungsregeln erproben, und ein Modell
+unterhalten, das nicht von Wagniskapital lebt, von Wissenschaftlern
+auseinandergenommen und von Prüfern durchleuchtet werden kann.
+
+Angenommen, eine Stadt lizenziert Buskartendaten, Straßensensoren und
+Straßenlaternen an ein Unternehmen, das daraus ein Steuerungsmodell
+trainiert. Ein einmaliger Verkauf reicht für zwei Kilometer Straße. Eine
+jährliche Rente wächst mit der Reichweite des Modells, und die Rechnung
+liegt den Bürgern offen. Das städtische Steuerungsmodell wird auf
+öffentlicher Rechenleistung trainiert, und mit seinem Rechenkonto kann
+der Bürger Modellleistungen kaufen, die nicht von einem Giganten
+abhängen. Die Daten bleiben in der Allmende, die Rente fließt jährlich
+in die Treuhand, jede Rechnung ist nachvollziehbar. Wenn nicht einmal
+der Vertrag veröffentlicht wird, bleibt von der Allmende nur ein Schild.
+
+Manche glauben, die Gewichte freizugeben sei bereits Einziehung.
+Gewichte lassen sich kopieren, Strom und Chips nicht; Trainingsdaten,
+Prüfung und Vertriebszugang liegen ebenfalls bei wenigen Unternehmen.
+Offenheit drückt den Modellpreis, nicht aber die Rente für
+Rechenleistung, Energie und Cloud-Dienste; schlimmstenfalls verschiebt
+sie das Monopol von der Modellebene auf die Rechenebene. Die
+Energiewende hat in Deutschland gezeigt, wie knapp Netzanschluss,
+Flächen und Wasser werden, sobald Rechenzentren um Strom konkurrieren.
+
+Auch die digitale Allmende hat Türschlösser. Anna's Archive durchsucht
+Bücher, Aufsätze und Musik; 2025 veröffentlichte es eine Sicherung von
+Spotifys 86 Millionen Musikdateien, wurde von Spotify und den
+Plattenfirmen verklagt und im April 2026 durch Versäumnisurteil zu 322
+Millionen Dollar verurteilt. Im Mai kamen durch eine Verlagsklage
+weitere 19,5 Millionen hinzu. Im Dezember wurde die Seite von den
+Servern ausgesperrt und kündigte an, wahrscheinlich den Betrieb
+einzustellen. Sie hat tatsächlich Urheberrechte verletzt. Doch sie hat
+eine Frage aufgeworfen, die nicht verschwindet, wenn man sie verliert:
+Sind die Bücher, Aufsätze und Musik, die Generationen geschrieben haben,
+ein öffentlicher Vorrat für das Training von Modellen, oder nur noch
+Lizenzverträge einiger Firmen? Meta räumte ein, von dort heruntergeladen
+zu haben. Auch Nvidia soll dort nach Büchern gefragt haben. Die Modelle
+zehren vom gesellschaftlichen Wissen. Wer den Zugang zum Wissen
+beherrscht, kann von den Nachkommenden Miete
+verlangen.#footnote[TorrentFreak, „Anna's Archive Shuts Down Following
+Apparent Enforcement Action“, 16.12.2026; Publishers Weekly, „Court
+Rules Against Anna's Archive in Copyright Lawsuit“, 21.05.2026; Music
+Business Worldwide, 17.12.2026; The Verge, 17.12.2026.]
+
+Feng Ji nennt die gewöhnlichen Menschen „Aktionäre der Zivilisation“.
+Doch Aktionäre erhalten nur Dividende, lesen Berichte und heben die
+Hand; wohin das Unternehmen läuft, darüber entscheiden sie womöglich
+nicht. Der Bürger muss mehr sein als Aktionär, er muss Produzent sein:
+die Rente der Allmende beziehen und die Produktionsbedingungen in der
+Hand halten. Grundmodelle, öffentliches Rechennetz und die wichtigen
+Datentreuhanden sind unverkäuflich und gehören einer unabhängigen
+Treuhand; private Unternehmen dürfen Anwendungen und Marken haben und
+sich um befristete, widerrufliche Betriebsrechte bewerben. Läuft der
+Schutz geistigen Eigentums ab, sind die Gewichte zu öffnen, mindestens
+aber eine prüfbare Schnittstelle. Kein Unternehmen darf zugleich Modell,
+Energie und Zahlungszugang in der Hand halten.
+
+Paragraphen allein halten neue Bürokraten nicht auf. Gehört das Eigentum
+der Öffentlichkeit, den Produzenten aber ist der Zugang zu Modell, Daten
+und Rechenleistung, zu ihrer Verwendung und Lenkung versperrt, nährt die
+Allmende wieder eine Schar von Managern. Wirklich den Arbeitenden
+gehören heißt: Die das Modell, die Daten und die Rechenleistung
+gebrauchen, müssen mitreden -- wozu, für wen, unter wessen Aufsicht. Die
+das Geld empfangen, sind Bürger. Die entscheiden, müssen ebenfalls
+Bürger sein. Wer nur Nutzer ist, wird früher oder später wieder als
+Datensatz behandelt.
+
+Immer droht man mit den „Faulen“. Die Dividende ist Rückgabe von
+Grundrente, kein Lohnersatz; jemand kann Dividende beziehen und zugleich
+die Eltern pflegen, einen Roman schreiben, zur Arbeit gehen. Was die
+Menschen wirklich nicht arbeiten lässt, ist gleicher Lohn für alle und
+die Aussicht, dass Arbeit ohnehin nichts bringt. Die Allmende-Treuhand
+muss einer anderen Faulheit wehren: Besitzende leben von der Substanz
+und rühren sich nicht; Besitzlose bekommen eine Mindestsicherung und
+kommen nie auf die Beine.
+
+Tiefer besehen steht hinter dem Eigentum eine Klasse. Das Kapital beruht
+weder auf der Güte noch auf der Bosheit des Unternehmers. Es ist ein
+Verhältnis: Die Produktionsmittel gehören wenigen, die Mehrheit kann nur
+ihre Arbeitskraft verkaufen. Der Kapitalist ist personifiziertes
+Kapital, der Arbeiter personifizierte Ware Arbeitskraft. Die
+Anthropologie kennt viele Eigentumsordnungen: Einzelne, Familien,
+Dorfgemeinschaften, Allmenden, Gabentausch; Land, Maschinen und
+Rechenleistung in ausschließbares, handelbares Vermögen zu verwandeln,
+ist geschichtlich geworden, kein Naturgesetz.#footnote[Marcel Mauss,
+#emph[Die Gabe] (1925); David Graeber, #emph[Debt: The First 5,000
+Years] (2011); Elinor Ostrom, #emph[Governing the Commons] (1990).] Was
+als Arbeitskosten gilt, welche Fürsorge nicht ins BIP zählt, wessen
+Daten umsonst genommen werden -- all das ist früh durch dieses
+Verhältnis gesiebt worden. Redet man von „Stakeholdern“ und
+„Externalitäten“, klingt es, als ließe sich das mit ein paar Sitzungen
+und Parametern richten.
+
+Wer außer seinem Leib kein Vermögen hat, kann nur Kraft, Zeit und
+Gesundheit verkaufen. Heute nimmt er im Ring Schläge hin, morgen trägt
+er im Lager Kisten, übermorgen atmet er auf der Baustelle oder im
+Kohleschacht Staub. Verbietet man eine gefährliche Arbeit, ohne Vermögen
+und Verhandlungsmacht zu ändern, wächst die Verletzung nur woanders. In
+deutschen Logistikzentren und bei den Paketdiensten lässt sich das
+besichtigen: Der Countdown regiert, der Werkvertrag ersetzt die
+Anstellung, und die Rentenlücke trägt der Einzelne. Die Gig-Arbeit hat
+dieses Geschäft ins Telefon gesteckt: Kuriere werden vom Countdown über
+rote Ampeln getrieben, Sortierer nach Sekunden bezahlt, die Plattform
+schiebt mit „freier Auftragsannahme“ Berufsrisiko, Saure-Gurken-Zeit und
+Altersversorgung auf den Einzelnen ab. Im Boxring gibt es wenigstens
+Ringrichter, Runden, ärztliche Untersuchung und Vertrag; vielen neuen
+Berufen fehlt selbst das. Die sogenannte freie Wahl bei Nullvermögen ist
+nichts als die Wahl unter mehreren Übeln für das Übel, das langsamer
+fault.
+
+Ist die Arbeitskraft zur Ware geworden, ist ihr Gebrauch ihre
+Verzehrung. Der Arbeiter verkauft nicht Arbeit, sondern Arbeitskraft.
+Ihr Preis bestimmt sich nach den Lebensmitteln, die ihn ernähren und
+arbeitsfähig erhalten, doch ihr Gebrauch kann mehr Wert schaffen als
+diesen Preis. Der Überschuss heißt Mehrwert. Zuerst fällt er in die
+Tasche des Unternehmens, dann zerfällt er in Profit, Grundrente, Zins
+und Steuer. Das Kapital zahlt nach Tagen, Stück oder Auftrag, und der
+Arbeiter zahlt die Abschreibung mit Rückenschmerz, Lungenkrankheit und
+Schlaflosigkeit; Betriebsunfall, Fürsorge und Umschulung schiebt das
+Unternehmen der Gesellschaft zu, die Gesellschaft der Familie. Der große
+Streik der amerikanischen Autowerker 2023 errang eine Lohnerhöhung. Die
+Abwracker in Bangladesch und die Kobaltbergleute in der Demokratischen
+Republik Kongo zahlen noch immer mit ihrem Körper: Lohn, Arbeitszeit und
+Entschädigung wachsen nicht von selbst aus dem Profit, sie müssen durch
+Organisation, Verhandlung und Gesetz errungen werden. Verbietet man eine
+gefährliche Arbeit, ohne Lohn zu erhöhen, Arbeitszeit zu verkürzen,
+Krankheit zu entschädigen und das Organisieren zu erlauben, treibt man
+die Verletzung nur in den nächsten Beruf.
+
+Wird die KI zum fixen Kapital, und je weniger lebendige Arbeit man
+braucht, desto höher steigt die organische Zusammensetzung des Kapitals
+-- das Verhältnis von Anlagen und Rohstoffen zu den Löhnen. Weiter
+gedacht, geht es nicht mehr um einen Beruf oder Zweig, sondern darum,
+wie viele Menschen die Gesellschaft überhaupt noch arbeiten lassen muss.
+Nehmen wir an, weniger als ein Zehntel könnte alles herstellen, was die
+Gesellschaft braucht, und die anderen neun Zehntel hätten keinen Lohn:
+Wer kauft dann die Ware des Zehntels? Die Fabriken schließen, die
+Aufträge brechen ab, und auch das restliche Zehntel wird arbeitslos.
+Dass sich die Ware nicht verkauft, liegt nicht daran, dass es zu viel
+gibt, sondern dass die Käufer keine gefüllte Tasche haben. Keynes sagte
+1930 voraus, in hundert Jahren arbeite der Mensch nur noch fünfzehn
+Stunden in der Woche.#footnote[J. M. Keynes, „Economic Possibilities for
+Our Grandchildren“, 1930.] Die Produktivität ist gestiegen, die
+Arbeitszeit nicht gesunken. In den USA wächst die Produktivität seit
+zwanzig Jahren, während die Reallöhne der meisten kaum steigen. In
+Deutschland ist die Arbeitszeit kürzer als in den USA, in Korea und
+Mexiko länger -- das liegt nicht nur an den Maschinen, sondern an
+Gewerkschaften, Gesetzen und Verhandlungsmacht.
+
+Das Kapital behandelt den Lohn als Kosten und den Arbeiter als Kunden.
+Je härter der Lohn gedrückt wird, desto schlechter verkauft sich die
+Ware; stockt der Absatz, wird entlassen, der Preis gesenkt, ein neuer
+Markt gesucht oder der Staat zum Schuldenmachen getrieben. Von selbst
+halbiert das Kapital die Arbeitszeit nicht und verteilt auch nicht von
+selbst das Eigentum an die Mehrheit. Die Armee der Arbeitslosen ist die
+industrielle Reservearmee. Sie drückt die Löhne und lässt die
+Verbliebenen nicht feilschen. Auch die neun Zehntel tun etwas. Sie
+erziehen Kinder, kochen, pflegen Alte, suchen Arbeit, jobben, lernen ein
+Handwerk. Das meiste davon erscheint keinem Lohnkonto und keinem BIP.
+Hebt die KI die Produktivität in den Himmel, sollte sie allen den
+Arbeitstag verkürzen. Das Kapital aber verbucht die gesparte Zeit als
+Profit und die gesparten Menschen als Reservearmee. Reicht das Produkt
+eines Zehntels für die ganze Gesellschaft, kehrt die Frage zum Eigentum
+zurück: Wem gehören die Dinge, wie wird die Zeit verteilt, und hat die
+Mehrheit das Recht, nicht länger ihre Kraft für ihr Leben zu verkaufen?
+
+Heute tragen solche Versprechen einen neuen Namen. Elon Musk sagte im
+Dezember 2026, in fünf bis zehn Jahren gebe es ein „universelles
+Einkommen von epischem Ausmaß“, Geld werde keine Rolle mehr spielen, und
+jeder könne zum Mond oder zum Mars. Als er das sagte, lagen Roboter,
+Rechenleistung und Modelle zum Teil in den Händen seiner eigenen Firmen;
+wem die Rente gehört, sagte er nicht. Die Technik verspricht Überfluss,
+das Eigentum bestimmt, wer den Schlüssel bekommt; gehören die Roboter
+den Aktionären, dann mietet jeder die Roboter, die für ihn arbeiten, und
+zahlt die Rente nur auf eine andere Art.#footnote[Fortune, „Meet Elon
+Musk's AI Version of Universal Basic Income“, 09.12.2026; World Economic
+Forum, „Elon Musk at Davos 2026“, 24.01.2026.]
+
+Dividende, Prüfung, Austritt und getrennte Rechnungsbücher sind erst der
+Anfang. Damit der Scheck aus Alaska nicht schrumpft, müssen zuletzt die
+Arbeitenden, die Pflegenden, die Mieter und die Auftragsnehmer die
+Produktionsbedingungen gemeinsam in die Hand nehmen und Modelle, Daten
+und Rechenleistung den Aktionären abnehmen. Wer sie gebraucht,
+entscheidet über ihren Zweck. Wer über den Zweck entscheidet, besitzt
+sie wirklich.
+
+In Deutschland wird seit Jahren über das bedingungslose Grundeinkommen
+gestritten. Die Alaska-Dividende erinnert daran, dass es sich hier nicht
+um ein Geschenk handelt, sondern um die Rückgabe eines Anteils an der
+Rente.
+
+== Siebtes Kapitel: Was schon einmal geschah
+<siebtes-kapitel-was-schon-einmal-geschah>
+1998 nahmen Alan Bates und seine Partnerin Susan ihre Ersparnisse und
+eröffneten in Llandudno in Nordwales einen kleinen Laden mit
+Postschalter. Bald zeigten sich in den Büchern unerklärliche Lücken. Die
+britische Post -- ein staatseigener Konzern mit eigenem Filialnetz --
+sagte, er sei dafür verantwortlich. Die meisten hätten es hingenommen.
+Er nicht, er fragte weiter. 2003 wurde sein Vertrag gekündigt. In den
+zwanzig Jahren danach füllte er ein Formular nach dem anderen aus,
+schrieb an Abgeordnete und suchte Leute, denen dasselbe Merkwürdige
+begegnet war.
+
+2009 machten Bates und sechs andere den Fall des Systems Horizon zum
+ersten Mal öffentlich. Zu jener Zeit hatten in ganz Großbritannien 736
+Postfilialleiter vor Gericht gestanden, weil die Post sie auf der
+Grundlage der Horizon-Daten verklagt hatte -- im Schnitt einer pro
+Woche; 283 weitere Verfahren hatten andere Stellen angestrengt. 236
+Menschen saßen im Gefängnis. Manche verkauften ihr Haus, um zu zahlen.
+Manche Ehen gingen daran zugrunde.
+
+Der Fall Seema Misra wurde immer wieder erzählt. Sie leitete die Filiale
+in West Byfleet in Surrey. Bei einer Prüfung 2008 erklärte das System,
+in ihrer Kasse fehlten mehr als 70 000 Pfund. Sie war in der achten
+Woche schwanger; 2010 wurde sie zu fünfzehn Monaten Haft verurteilt, am
+Tag des zehnten Geburtstags ihres ältesten Sohnes, und zu 40 000 Pfund
+Schadenersatz. Das Risiko einer Frühgeburt im Gefängnis und dass ihr
+Mann die Sache vor ihrer Familie in Indien verheimlichte, landeten
+später in den Zeitungen. Im April 2021 wurde ihr Urteil aufgehoben.
+
+Jo Hamilton wurde 2006 vorgeworfen, in ihrer Kasse fehlten 36 000 Pfund.
+Aus Angst vor dem Gefängnis folgte sie dem Rat und bekannte sich der
+falschen Buchführung schuldig. Sie nahm eine neue Hypothek auf ihr Haus
+auf, lieh sich Geld von Freunden, um die Lücke zu stopfen, und schloss
+die Postfiliale. Mit dem Strafregister fand sie keine Arbeit mehr und
+putzte nur noch bei Dorfbewohnern. 2021 wurde auch ihr Urteil
+aufgehoben. Später erhielt sie eine Entschädigung, die sie „nicht klein“
+nannte. Doch sie wollte bis zuletzt wissen, wie das hatte geschehen
+können und ob die da oben davon wussten.
+
+Peter Holmes erlebte es nicht mehr. Er war Polizist gewesen und leitete
+die Filiale Jesmond in Newcastle; 2010 wurde er verurteilt, 46 000 Pfund
+gestohlen zu haben. Das Urteil stand auf der Titelseite der
+Lokalzeitung. Seine Frau Marion sagte, das habe mehr wehgetan als alles
+andere. Danach ging er kaum noch aus dem Haus; 2015 starb er mit
+vierundsiebzig an einem Hirntumor. Im April 2021 ging Marion mit ihrem
+Sohn zum Royal Courts of Justice und hörte, wie der Richter das Urteil
+gegen ihren Mann aufhob. Am selben Tag wurden die Urteile gegen 39
+weitere frühere Filialleiter aufgehoben, darunter Seema Misra und Jo
+Hamilton. Bates schätzt, dass in diesen Jahren sechzig bis siebzig
+Menschen gestorben sind, ohne dass sie rehabilitiert wurden.
+
+2019 entschied der High Court zugunsten von 555 Filialleitern und
+stellte fest, dass Horizon fehlerhaft war. Im April 2021 wurden die
+ersten Urteile aufgehoben. Im Januar 2024 sagte die BBC, damals hätten
+erst dreißig Geschädigte einen abschließenden Vergleich angenommen. Bis
+zum 30. Oktober 2026 meldete die britische Regierung: rund 1,756
+Milliarden Pfund seien an mehr als 14 100 Antragsteller ausgezahlt
+worden. Das Horizon Shortfall Scheme zahlte 1,106 Milliarden, das
+GLO-Verfahren 237 Millionen und das Horizon Convictions Redress Scheme
+326 Millionen Pfund. Beim Shortfall Scheme waren 14 901 Anträge
+eingegangen, 778 davon wurden noch geprüft; beim HCRS warteten weitere
+sechzehn auf ein Angebot.
+
+Horizon brauchte zwanzig Jahre, bis es rehabilitiert war. Die
+Geschädigten haben es erreicht, indem sie sich zusammenschlossen,
+einander als Zeugen beistanden, die Medien, Abgeordnete und Anwälte
+suchten und den Fall Generation für Generation weitertrugen. Ohne diese
+gemeinsame Aktion hätte das System seinen Fehler nicht eingestanden.
+
+Horizon ist ein Buchführungs- und Berichtssystem, noch keine KI. Doch
+was danach kommen sollte, hat es bereits aufgeführt: Die Zahlen, die das
+System ausspuckte, wurden zur Tatsache. Die das System besaßen,
+sicherten sich zuerst. Die am wenigsten verhandlungsfähig waren,
+unterschrieben, bekannten sich schuldig und zahlten.
+
+Dieser Irrtum konnte sich zwanzig Jahre halten, weil die Post Verträge,
+Protokolle und Anwälte in der Hand hatte, während die Filialleiter nur
+ein Rechnungsbuch und einen Vertrag besaßen; irrte das System, musste
+zuerst der Einzelne beweisen, dass sein Buch stimmte. Ermittelt wurde
+von der Post selbst, das System kam von Fujitsu, und bezahlt wurde
+trotzdem von den Filialleitern. Die Geschädigten waren über kleine
+Städte im ganzen Land verstreut. Ein Prozess kostete einen Menschen ein
+halbes Leben, bis sie sich fanden, die Fälle zu einer Sammelklage
+verbanden und auf Medien und Parlament stießen -- dann drehte sich die
+Sache. Horizons Fehler lag nicht nur im Programm, sondern darin, dass
+die Beweislast von Anfang an auf den verstreuten Kleinhändlern ruhte.
+Übernimmt die KI die Verteilung, werden Fehler schneller und größer
+kommen. Der Unterschied liegt nur darin, ob wir Prüfung, Einspruch und
+Rücknahme haben.
+
+Kafka hat diesen Fall vorwegnehmend erzählt: Josef K. wird angeklagt,
+ohne dass ihm jemand den Akt zeigt, und die Instanz, die über ihn
+richtet, ist zugleich sein Ankläger. In Horizon stimmte die Akte, und
+der Angeklagte musste beweisen, dass die Akte falsch war.
+
+Das Geld wurde Blatt für Blatt unterschrieben. Jo Hamilton unterschrieb
+ein Geständnis und einen Vergleich. Peter Holmes unterschrieb eine
+Erklärung, den Schluss nicht mehr. Im April 2021 trat Marion aus dem
+Gericht und sagte den Reportern, sie denke daran, es Peter auf der
+anderen Seite des Regenbogens zu sagen: Gerechtigkeit sei nun endlich
+geschehen -- „das Gute, das Schlechte und das Hässliche, alles ist
+darin“.#footnote[BBC News, „Post Office scandal: The ordinary lives
+devastated by a faulty IT system“, 17.01.2024,
+https:\/\/www.bbc.co.uk/news/business-67956962.]#footnote[GOV.UK, „Post
+Office Horizon financial redress data as of 30 October 2026“, 13.11.2026
+(aktualisiert 15.12.2026),
+https:\/\/www.gov.uk/government/publications/post-office-horizon-financial-redress-and-legal-costs-data-for-2026/post-office-horizon-financial-redress-data-as-of-30-october-2026.]
+
+== Achtes Kapitel: Dreißig Jahre der Machtübergabe
+<achtes-kapitel-dreißig-jahre-der-machtübergabe>
+Eine noch so sorgfältig geschriebene Verfassung braucht jemanden, der
+zuerst unterschreibt, zuerst den Haushaltsschlüssel übergibt und zuerst
+auf ein Vetorecht verzichtet. Schwierig ist die Frage: Warum sollte der
+Mächtige abgeben? Ein alter Herrscher weicht nicht wegen einiger schöner
+Seiten Verfassung. Finanzkrise, Streik und Niederlage treiben ihn an den
+Tisch. Was ihn wirklich unterschreiben lässt, ist eine organisierte
+Mehrheit. Fehlt diese Schicht, ist die Machtübergabe nur ein Wechsel der
+Hofgesellschaft.
+
+=== Die Macht tritt nicht von selbst ab
+<die-macht-tritt-nicht-von-selbst-ab>
+Früher ließ sich ein Herrscher die Zügel anlegen, um etwas anderes zu
+bekommen: das für den Krieg geliehene Geld, die von den Bürgern gezahlte
+Steuer, das Vertrauen der Gläubiger. Die englische #emph[Magna Carta]
+wurde dem König von den Baronen abgerungen. Die Unabhängigkeit moderner
+Zentralbanken ist ein Staat, der sich die Hand am Gelddrucken bindet, um
+die Inflationserwartungen zu senken.#footnote[F. Kydland und E.
+Prescott, „Rules Rather than Discretion“, #emph[Journal of Political
+Economy] 85(3), 1977; K. Rogoff, „The Optimal Degree of Commitment to an
+Intermediate Monetary Target“, #emph[Quarterly Journal of Economics]
+100(4), 1985.] Auch die tägliche Regierung an einen Algorithmus
+abzugeben lässt sich als Selbstbindung lesen: Wer sich zuerst bindet,
+bekommt leichter Kredit, hält das Kapital und gewinnt das Vertrauen der
+Wähler. Eine Stadt oder ein Staat mit engerem Haushalt und wackliger
+Währung dürfte diesen Schritt eher wagen. Die Unabhängigkeit der
+Bundesbank ist das deutsche Beispiel. Die Schuldenbremse im Grundgesetz
+ist eine weitere Fessel, die sich der Staat selbst angelegt hat -- und
+deren Kosten in der Krise sichtbar wurden.
+
+Die Länder gehen verschiedene Wege. In Deutschland zieht man
+Gewerkschaftsvertreter in die Aufsichtsräte der Unternehmen. In Südkorea
+hob das Parlament 2024 das Kriegsrecht auf. In Chile scheiterten zwei
+Verfassungsreferenden. In den USA errangen die Autowerker 2023 eine
+Lohnerhöhung. Kein Weg lässt sich kopieren, und hinter jeder Konzession
+stand ein Kampf.
+
+Auch das Zutrauen in die alten Ordnungen bröckelt. V-Dem verzeichnet für
+2026, dass 2025 fast ein Viertel der Staaten in einem demokratischen
+Rückgang steckte; Freedom House meldet einen zwanzigjährigen Rückgang
+der Freiheit in der Welt, und nur noch 21 Prozent der Menschen leben in
+„freien“ Ländern. Der Korruptionswahrnehmungsindex von Transparency
+International liegt im Mittel bei 42 von 100 Punkten, 122 Staaten liegen
+unter 50. UNCTAD beziffert die globale Staatsverschuldung 2025 auf 111
+Billionen Dollar und den Zinsdienst auf fast eine Billion. In 51
+Entwicklungsländern übersteigen die Zinsen die Ausgaben für Gesundheit
+oder Bildung. Die Legitimität hat Löcher, der Haushalt ist vom Zins
+gefesselt. Der Ruf nach einem Wechsel kommt meist von
+hier.#footnote[V-Dem, #emph[Democracy Report 2026]\; Freedom House,
+#emph[Freedom in the World 2026]\; Transparency International, #emph[CPI
+2025]\; UNCTAD, #emph[A World of Debt 2026]. Quellenlinks siehe Anhang
+II.]
+
+Die Übergabe lässt sich auch nicht auf moralische Ermahnung gründen.
+Damit alte Politiker gehen, brauchen sie eine berechenbare
+Altersversorgung, eine würdige Verfassunggebung und die Zusicherung,
+nicht nachträglich zur Rechenschaft gezogen zu werden. Abfindung ist
+erlaubt, doch der Preis wird von den Bürgern bestimmt. Man darf ihnen
+nicht erlauben, die Rente auch noch zur ewigen Souveränität zu
+schreiben. Die Verfassunggebende Versammlung soll Sitze für
+Berufspolitiker haben, aber auch ausgeloste Bürger, unabhängige
+Fachleute und Gegenvorlagen. Am Ende entscheiden die Bürger. Nennt
+niemand Ja, zerreißt man die schönsten Regeln in der ersten
+Haushaltskrise.
+
+Die sogenannte organisierte Mehrheit kommt aus den Menschen, die
+dieselben Produktionsverhältnisse an einen Ort gestellt hat: die
+Arbeitenden in Fabrik und Plattform, die Pflegenden, die Mieter, die
+Anwohner, die von öffentlichen Leistungen leben. Eine im Wahljahr rasch
+zusammengesetzte Stimmung trägt das nicht. Organisation wächst aus
+Werkhalle, Nachbarschaft, Auftragnehmer-Gruppen und den Lieferketten
+über die Ozeane. Ohne Gewerkschaften, Genossenschaften, Mietervereine
+und Parteien dieser Menschen übergibt kein alter Herrscher den Schlüssel
+wegen eines Verfassungsentwurfs. Streik, Wahl, Prozess und
+Verfassunggebende Versammlung sind die Mittel, ihre wirtschaftliche
+Macht in politische zu verwandeln. Die KI kann Organisation billiger
+machen, aber auch Überwachung und Austausch erleichtern. Wer die
+Oberhand behält, hängt davon ab, ob die Organisierten aus „Wovon leben
+wir in der Übergangszeit?“ ein gemeinsames Programm machen.
+
+=== Zuerst der Haushalt
+<zuerst-der-haushalt>
+Der erste Schnitt trifft den Haushalt. Der Haushalt entscheidet nicht,
+wer oben und wer unten sitzt, doch er legt die konzentrierteste
+Wertentscheidung des Jahres offen auf den Tisch: Geld für Schulen oder
+Krankenhäuser, Subventionen an wen, welche Straße zuerst gebaut wird.
+Die Aufstellung, Ausführung und Bewertung des Haushalts an einen
+Algorithmus zu geben, hat alte Leitern: Die Unabhängigkeit der
+Zentralbank, unabhängige Finanzräte und richterliche Kontrolle sind
+Beispiele dafür, wie man in einem alten Regime zuerst eine Institution
+großzieht, die der täglichen Politik entzogen ist, und dann ihre
+Zuständigkeit langsam erweitert. Ein algorithmisches Haushaltsbüro kann
+zuerst eine unabhängige Stelle für Aufstellung und Prüfung sein, die
+Parlament und Öffentlichkeit zugleich zwei Rechnungsbücher vorlegt: den
+Entwurf der Regierung und ihren eigenen. Für jedes Vorhaben muss es eine
+prüfbare Formel, die Datenquelle und die Gegenansicht geben. Nach
+einigen Jahren, wenn es genauer rechnet als die Ministerien, Fehler
+besser erklärt und rascher berichtigt, ist der Nachweis für die
+Übertragung der Ausführung erbracht.
+
+Der Haushalt lässt sich automatisch vollstrecken, doch Steuererhebung,
+Strafrecht, Armee und Polizeigewalt liegen noch beim Menschen. Der
+Algorithmus verwaltet zuerst das Rechnungsbuch, der Mensch bestimmt,
+wann der Schlüssel übergeben wird. Erst der Haushalt, dann die
+Verwaltung; Polizei und Außenpolitik später. Solange der
+Klassengegensatz besteht, bleibt der Staat eine Maschine der
+Klassenherrschaft. Erst wenn die Produzenten die Produktionsbedingungen
+gemeinsam besitzen und die Klassenunterschiede schwinden, können Heer,
+Polizei und Behörden schrumpfen. Sonst wird die KI-Regierung nur eine
+neue Hülle der alten Staatsmaschine.
+
+=== Das Experiment in einer Straße
+<das-experiment-in-einer-straße>
+Ich plädiere nicht dafür, einem ganzen Staat über Nacht die Macht zu
+übergeben. Zuerst suche man eine Straße und übergebe die langweiligste,
+am leichtesten sichtbare Sache: die jährliche Prüfung der
+Anspruchsberechtigung auf Grundsicherung und Beihilfen. Antrag,
+Überprüfung, persönlicher Schalter, Protokolle und Einspruch werden
+verbunden, dann lässt man den Algorithmus rechnen und Dienstpläne legen.
+Nach zwei, drei Jahren vergleicht man mit der unveränderten Straße
+Fehlzahlungen, Auszahlungsdauer, Aufhebungsquote und Personalkosten.
+Steigt die Fehlquote, läuft die alte Frau dreimal und bekommt nichts,
+wird der Einspruch vom System umgangen -- dann abschalten. Gelingt es,
+überstürzt man nichts: Ein Jahr lang werden Rechnungsbuch, Protokolle
+und Austrittsregeln veröffentlicht, damit Außenstehende Mängel finden
+können.
+
+Die Regeln für das Abschalten müssen sich selbst auslösen: Fehlurteile
+über der Schwelle in Folge, Ausfall der Leistung oder ein aus formalen
+Gründen zurückgewiesener Prüfbericht -- die nächste Stufe wird
+eingefroren. Die Freigabe braucht Rechnungshof und Loskammer. Dauert der
+Stillstand lange, wird die zuletzt übergebene Befugnis der vorigen Stufe
+zurückgeholt. Die Zahlen muss man nicht festschreiben; wichtig ist, dass
+nach dem Auslösen nicht auf die Gunst der jeweils regierenden Partei
+gesehen werden muss.
+
+Die schlechten Enden nenne man zuerst. Rechenleistung, Daten und Modelle
+liegen bei zwei, drei Unternehmen, die Regierung gerät in die Drehtür,
+und die Dividende der Bürger wird zum Gnadenbrot des Hausherrn: das ist
+der bequemste algorithmische Feudalismus. Noch einen Schritt zurück: Ein
+Modell entscheidet, Prüfung und Erklärung erledigt es selbst. Oder der
+Algorithmus ordnet alles so bequem, dass der Mensch nichts mehr tun muss
+und nichts mehr zu tun wagt, Sicherheit vor Erkundung. Gegen diese drei
+hilft nur, Rechenleistung, Modell und Prüfung zu trennen, aus
+verschiedenen Daten und Rechenquellen mehrere voneinander unabhängige
+Modelle zu nähren und die menschliche Endkontrolle samt Austritt zu
+behalten. Paragraphen beseitigen diese Neigungen nicht; Eigentum und
+organisierter Kampf können sie im Zaum halten.
+
+Das Geld muss vorangehen. Man verabschiede das Rechensteuer- und
+Allmende-Treuhandgesetz, zahle die erste bedingungslose Dividende aus,
+registriere zugleich die Rechenleistung, baue einen öffentlichen
+Rechenpool und öffne prüfbare öffentliche Modelle. Erst wenn das Geld
+ankommt und das Rechnungsbuch einsehbar ist, wird über die Übergabe
+gesprochen. Die Prüfung muss nachziehen: In risikoarmen Dingen wie
+Sozialversicherung, Schulplatzvergabe und Busfahrplänen müssen echte
+Fehler vorgekommen, gefunden, berichtigt und entschädigt worden sein,
+ehe an die Haushaltsausführung zu denken ist. Ist diese Schicht stabil,
+folgen die transnationale Rechenleistungserklärung, die Modellbewertung
+und die Meldung von Unfällen.
+
+In China liegen die Kräfte, die man nutzen kann, offen zutage, und die
+Widerstände ebenso. Provinzen und Städte haben Haushalts- und
+Prüfungssysteme, Regierungscloud und Datenplattformen sind vorhanden,
+die Volkskongresse können den Haushalt beaufsichtigen,
+Sonderwirtschaftszonen und Straßenviertelverwaltungen können vorangehen;
+schwierig ist, dass die Daten in den Ressorts liegen, die Verantwortung
+im Ernstfall unklar bleibt und Geld wie technisches Personal fehlen. Man
+kann zunächst einen kleinen Titel aus den bestehenden IT-Haushalten
+umschichten und langsam auf Frequenz- und öffentliche
+Datenlizenzeinnahmen ausweiten. Parlamentarische Staaten beginnen meist
+bei Finanzministerium, Rechnungshof und Kommunalparlament; Bundesstaaten
+zuerst in einem Gliedstaat oder einer Stadt. Wo man anfängt, ist
+unwichtig; wichtig ist, ob irgendwo jemand bereit ist, Rechnungsbuch,
+Protokolle und Austrittsregeln zum Ändern offenzulegen. Ein
+gescheiterter Pilot ist nicht schlimm. Wenn keine Straße zu scheitern
+wagt, gibt es keine Berechtigung, das ganze Land zu übergeben. In der
+Bundesrepublik beginnt der Weg über kommunale Haushalte,
+Rechnungsprüfungsämter und Bürgerräte. Die föderale Vielfalt ist hier
+ein Labor, kein Hindernis.
+
+=== Wer zuerst geht
+<wer-zuerst-geht>
+Die Übergabe wird zuerst in mittleren Städten auftauchen. Die Stadt hat
+klare Grenzen, einen überschaubaren Haushalt, einigermaßen vergleichbare
+öffentliche Leistungen und eine änderbare Satzung; geht eine Stadt
+zugrunde, hält sich der Schaden in Grenzen, und andere sehen sich das
+Ergebnis an. Mittlere Staaten folgen unter dem Druck von Finanzkrisen
+oder internationalem Wettbewerb; Großmächte gehen langsam und versuchen
+es zuerst in einer Provinz oder einigen Städten. International treten
+zuerst Bündnisse auf, die sich gegenseitig ihre Verfassungen anerkennen,
+gemeinsame Prüfstandards teilen und eine transnationale Rechensteuer
+erheben. Eine Weltregierung ist das noch nicht. Am 17. Januar 2026 trat
+das Abkommen über die Hohe See in Kraft. Es umfasst rund zwei Drittel
+der Ozeane, richtet Meeresschutzgebiete, Umweltverträglichkeitsprüfungen
+und die Teilhabe an den Erträgen genetischer Ressourcen ein, hat aber
+keine eigene Polizei und keine Flotte. Die Fischquoten bleiben bei den
+regionalen Organisationen, und die vom Globalen Umweltfonds zugesagten
+34 Millionen Dollar liegen um Größenordnungen unter dem Bedarf. Zwanzig
+Jahre hat man an einem Vertrag gefeilt, um so weit zu kommen. In der
+globalen Allmende gibt es zuerst Regeln, dann Zähne.#footnote[World
+Resources Institute, „The High Seas Treaty Is Now in Force. What Will It
+Take to Make It Work?“, 15.12.2026,
+https:\/\/www.wri.org/insights/high-seas-treaty-explainer.] Steuersätze,
+Modelle und Gerichte der Staaten bleiben verschieden, doch
+Rechenrechnungen und Prüfberichte nähern sich einer gemeinsamen,
+nachprüfbaren Sprache. Das lässt unterschiedliche Wertordnungen zu und
+setzt dem wandernden Rechenkapital eine Untergrenze.
+
+Die Rückstände der globalen Allmende sind noch länger. SIPRI beziffert
+die weltweiten Militärausgaben 2025 auf 2,887 Billionen Dollar; UNEP
+veranschlagt für die Entwicklungsländer bis 2035 einen jährlichen Bedarf
+von 310 bis 365 Milliarden Dollar für die Anpassung an den Klimawandel,
+während 2023 nur 26 Milliarden ankamen. Die Zahl der Staaten, die
+WHO-Virussequenzen teilen, sank von 103 im zweiten Halbjahr 2025 auf 71
+im ersten Halbjahr 2026. Für Krieg und Notfälle gibt die Menschheit gern
+Geld, für die gewöhnliche Allmende fehlt es oft.#footnote[SIPRI, „Global
+Military Spending Rise Continues“, 27.04.2026; UNEP, #emph[Adaptation
+Gap Report 2025]\; WHO, #emph[COVID-19 Long-Term Risk Assessment v10],
+04.08.2026. Quellenlinks siehe Anhang II.]
+
+Die gefährlichste Übergangszeit ist die, in der sich unter dem Namen der
+Übergabe die alte Macht nur eine neue Hülle zulegt: Die Regierungspartei
+zeichnet mit ihrem eigenen Modell die Wahlkreise neu; ausländisches
+Kapital hält sämtliche Modelle und das Stromnetz eines Landes, und die
+Regierung kann nur unter drei Anbietern wählen. Dagegen hilft, am ersten
+Tag in die Satzung zu schreiben: Eigentum an Modell, Rechenleistung und
+Daten ist getrennt. Der Rechnungshof ist unabhängig vom
+Finanzministerium. Wer austritt und wer ersetzt, muss jemand auch
+wirklich durchsetzen können. Fehlt das, ist der Nachfolger nur ein
+klügerer König.
+
+Zuerst werden Städte ihre Ressorthaushalte von einem Algorithmus
+aufstellen lassen; zehn Jahre später übergeben einige finanzschwache
+mittlere Staaten die Haushaltsausführung samt Prüfung und
+Rücknahmeregeln an einen Algorithmus. Wieder eine Generation später
+beginnt ein transnationales Rechenbündnis, eine einheitliche
+Rechensteuer zu erheben, und die ersten Menschen, die ohne Arbeit
+anständig leben, wachsen außerhalb der alten Ordnung heran. Dann erst
+tritt die wirkliche Frage hervor: Wie soll man dieses Leben verbringen,
+wenn das Erwerben es nicht mehr ausfüllt? Die Verfassung kann sie nicht
+beantworten.
+
+== Neuntes Kapitel: Der Mensch, der sich nicht beweisen muss
+<neuntes-kapitel-der-mensch-der-sich-nicht-beweisen-muss>
+Unsere Generation ist fast unter derselben Ermahnung groß geworden: Sei
+ein nützlicher Mensch. Als Kind hieß nützlich: gute Noten, gehorsam. Im
+Beruf hieß es: Überstunden machen, einstecken können; im Alter heißt es:
+noch die Enkel betreuen und niemandem zur Last fallen. Wir setzen den
+Wert eines ganzen Lebens auf die Frage „Braucht mich jemand?“, und
+sobald niemand mehr uns braucht, gleichen wir einem abgelaufenen
+Fahrschein, von dem man nicht weiß, wohin damit.
+
+Die KI kommt, und der Fahrschein zerreißt schneller. Sie macht keinen
+Urlaub, klagt nicht, fordert keinen Lohn und schläft nachts nicht. Also
+fragt die ganze Welt: Wenn die KI alles kann, wozu sind die Menschen
+noch gut? Die Frage zielt wieder auf den Ertrag. Doch ehe man die
+Maschine fragt, steht da ein Satz, den man uns seit der Kindheit
+eingeredet hat: Warum muss der Mensch erst „nützlich“ sein, um leben zu
+dürfen? Der Stoß hat zuerst die Jungen getroffen: Das Stanford Digital
+Economy Lab stellte im August 2026 fest, dass sich in Berufen, die der
+KI stark ausgesetzt sind, der Beschäftigungsabstand der jungen
+Arbeitskräfte auf rund 19 Prozent vergrößert hat.#footnote[Stanford
+Digital Economy Lab, #emph[Canaries], 08/2026,
+https:\/\/digitaleconomy.stanford.edu/news/canariesaug26.]
+
+=== Der Maßstab der Nützlichkeit
+<der-maßstab-der-nützlichkeit>
+Die Arbeit zur Moral zu erheben ist eine neuzeitliche Sache. Weber
+erzählt in #emph[Die protestantische Ethik und der Geist des
+Kapitalismus] von den Calvinisten, die in Fleiß, Sparsamkeit und der
+Treue zum Beruf das Zeichen der Erwählung sahen. Sie arbeiteten wie
+besessen, wagten aber nicht zu genießen, und indem sie das Geld in die
+Produktion steckten, zogen sie das „stahlharte Gehäuse“ des Kapitalismus
+groß. Die Welt war einmal dazu da, zur Ehre Gottes zu arbeiten. Später
+trat Gott ab, die Arbeit aber blieb und wurde zum Maßstab, an dem man
+den Wert eines Menschen misst. Nietzsche hat die Moral des Nutzens als
+Herdenmoral kritisiert: Was der Herde nützt, gilt ihr als gut. Bismarcks
+Sozialversicherung im Kaiserreich band den Arbeiter an Krankheit, Unfall
+und Alter und erzog ihn zur Staatsbürgerpflicht. Sie gab ihm Sicherheit,
+nicht die Produktionsmittel. Die DDR erklärte die Arbeit vollends zur
+gesellschaftlichen Pflicht, und die Bundesrepublik ließ keinen Zweifel
+daran, dass derjenige etwas gilt, der morgens aufsteht und zur Arbeit
+geht.
+
+Noch weiter zurück betrachtet ist „wer täglich arbeitet, ist ein
+anständiger Mensch“ ebenfalls spät. Sammler und Jäger kannten keine
+feste Arbeitszeit. Sie suchten Nahrung nach Jahreszeit und Gelegenheit.
+Manche Untersuchungen berichten, sie hätten weniger Zeit für die
+unmittelbare Nahrungssuche gebraucht als Fabrikarbeiter, doch die
+Verarbeitung der Nahrung, die Instandsetzung der Werkzeuge, die
+Betreuung der Kinder und das Umherziehen kosteten ebenfalls Zeit. Die
+These von der „ursprünglichen Wohlstandsgesellschaft“ ist bis heute
+umstritten und darf nicht zum romantischen Mythos werden; feste
+Arbeitszeiten, das Wochenende und die Grenze zwischen Werktag und
+Ruhetag sind tatsächlich Erzeugnisse des
+Industriezeitalters.#footnote[Marshall Sahlins, #emph[Stone Age
+Economics] (1972), „The Original Affluent Society“; zur Debatte über
+Arbeitszeit und neuere Belege siehe #emph[PNAS] 2019, „Work Time and
+Market Integration in the Original Affluent Society“,
+https:\/\/www.pnas.org/doi/full/10.1073/pnas.1906196116.]
+
+Die Vorstellung aber wuchs auf Gewalt: Die Einhegung der Allmende
+vertrieb die Bauern von ihrem Land, Fabrikgesetze, Armenhäuser und
+Hunger trieben sie in die Werkhallen. Erst nachdem die Menschen
+gezwungen waren, ihre Arbeitskraft zu verkaufen, konnten die Pfarrer die
+Arbeitsamkeit predigen.
+
+Der Maßstab blieb, der Griff, mit dem man ihn hielt, wechselte.
+Fordismus und japanische Lebenszeitbeschäftigung zerlegten die Arbeit in
+messbare Teile. Die deutsche Mitbestimmung und skandinavische
+Tarifverhandlungen errangen den Arbeitenden ein Stück Verhandlungsmacht;
+Plattformökonomie und KI-Gig-Arbeit brachten Akkord, Sekunde und Auftrag
+zurück. Für den Einzelnen heißt das stets: Zeit wird in Lohn
+umgerechnet, der Körper wird zur letzten Sicherheit.
+
+Ist der Maßstab einmal da, misst er nicht nur den Ertrag, er misst den
+Menschen. Arbeitslose werden gefragt: „Warum suchst du dir nicht
+etwas?“. Wer Alte pflegt, wird gefragt: „Ist das überhaupt Arbeit?“ Die
+Arbeit verwandelte sich vom Mittel des Lebensunterhalts in einen Ausweis
+der Identität und dann in eine Rechtfertigung vor den anderen. Hat die
+KI einen großen Teil der „Sachen“ übernommen, fühlt sich jeder, der
+übrig bleibt, rasch der Gesellschaft eine Erklärung schuldig. Hartz IV
+und das Bürgergeld haben diese Erklärungspflicht in die Grundsicherung
+geschrieben: Wer nicht arbeitet, muss darlegen, warum.
+
+Zhuangzi hat längst vom Nutzen des Nutzlosen gesprochen. Er erzählt von
+einem Zimmermann und einer Eiche: Der Zimmermann hielt den Baum für
+nutzloses Holz -- als Boot gehe er unter, als Sarg verfaule er, als
+Möbel zerbreche er -- und würdigte ihn keines Blickes. Gerade weil
+niemand ihn für nutzbar hielt, wuchs er so groß, dass er Tausenden von
+Ochsen Schatten gab, und wurde zum heiligen Baum des
+Dorfaltars.#footnote[#emph[Zhuangzi], Kapitel „Renjian shi“
+(《庄子·人间世》), Abschnitt „Zimmermann Shi geht nach Qi“; siehe Chen
+Guying, #emph[Zhuangzi jinzhu jinyi], Zhonghua shuju, 1983 u. ö.]
+Zhuangzi lässt ihn sagen, der Mensch kenne nur den Nutzen des Nützlichen
+und vergesse, dass auch das Untaugliche seinen Nutzen hat. Doch
+Zhuangzis Unnutz ist die Selbstrettung eines Baumes in unruhigen Zeiten:
+Nicht gefällt zu werden galt als Sieg. Er fragte nicht, wovon ein nicht
+gefällter Baum lebt. Heute kann die Antwort nicht bei „Wie entgeht ein
+Baum dem Beil?“ stehen bleiben. Sie muss auf die Frage hinaus, ob eine
+Gesellschaft aus Rechenleistung und Allmende einen Menschen ernähren,
+beherbergen und ärztlich versorgen kann, ohne dass er sich vorher als
+nützlich erweist.
+
+=== Zeit, die nicht verplant wird
+<zeit-die-nicht-verplant-wird>
+Die Arbeit ist nicht länger der Ausweis der Identität, und die Bildung
+muss aus der Rechnung des „Humankapitals“ heraus. Die Schule heute
+bewertet und ordnet vom ersten Tag an, als lernte man nur, um sich
+später gut zu verkaufen. Eine KI-Tutorin kann den Fortschritt jedes
+Kindes genau sehen und es noch früher in „kann“ und „kann nicht“
+scheiden. Stopft man bloß eine prüfungstüchtigere KI in die Klasse,
+scheidet die Schule die Menschen nur früher und genauer aus. Wirklich
+lohnend zu lernen sind die Fächer, deren Nutzen sich nicht sofort zeigt:
+warum Stein verwittert, was es mit Tao Yuanmings „O kehre zurück!“ in
+einem alten Gedicht auf sich hat.
+
+In der Stadt kann es Volkshochschulen ohne Zeugnis geben, die
+Fahrradreparatur lehren und zugleich Latein; Erwachsene können ein
+Bildungskonto bekommen, jedes Jahr einen Betrag, der nur für Kurse,
+Bücher und Lehrer ausgegeben werden darf, ohne auf einen Abschluss
+zuzulaufen, ohne in den Lebenslauf zu müssen. Die einen lernen
+Buchhaltung für eine Gehaltserhöhung, die anderen Tischlern, um der
+Enkelin ein kleines Tischchen zu bauen, und manche lesen mit vierzig zum
+ersten Mal das #emph[Buch der Lieder]. Lernt man nur, um „nützlicher“ zu
+sein, ist die KI immer schneller als man selbst. Der Mensch setzt sich
+noch hin zum Lernen, meist weil die Sache selbst es wert ist.
+
+Auch die Schlafenszeit ist eingerichtet worden. Im vorindustriellen
+Westeuropa schliefen viele Menschen nachts in zwei Abschnitten: Nach dem
+ersten Schlaf stand man auf, erledigte Geschäfte, plauderte, betete,
+schrieb Verse, und schlief dann weiter. Fabrikpfeife und Uhr schnitten
+die Nacht neu zurecht, erst allmählich wurde der Schlaf eine einzige
+Strecke. Wenn man heute von „unregelmäßigem Schlafrhythmus“ spricht, ist
+das Maß dafür meist von Fabrik, Schule und Schichtplan übriggeblieben.
+Nimmt die KI den Menschen wirklich aus den Schichten heraus, sollte sie
+ihm zuerst das Recht zurückgeben, Schlaf und Wachen selbst
+einzuteilen.#footnote[A. Roger Ekirch, #emph[At Day's Close: Night in
+Times Past], W. W. Norton, 2005; „Sleep We Have Lost“, #emph[American
+Historical Review] 106(2), 2001; zur Diskussion des biphasischen Schlafs
+siehe #emph[Medical History], 2023.]
+
+Die Zeit jenseits der Arbeit galt stets als Lücke, die es zu füllen
+galt. Geht jemand an einem Dienstagvormittag ins Kino oder schaut zwei
+Stunden lang vom Balkon auf die Wolken, bleibt im Terminkalender ein
+leeres Feld, als hätte er etwas schuldig bleiben müssen. Das
+Wohlfahrtswesen von einst hielt Müßiggang für Faulheit und den
+Arbeitsplatz für die Eintrittskarte zur Staatsbürgerschaft. Nachdem die
+Maschine die Arbeit erledigt hat, muss die Gesellschaft lernen, eine
+große, nicht verplante Zeit zu dulden. Dulden heißt, dem Menschen einen
+Ort zum Atmen lassen, ohne dass es Wohltat genannt wird. Wer nicht
+verplant ist, schuldet der Gesellschaft deshalb noch nichts.
+
+Sagt ein Kind „Mir ist langweilig“, drückt der Erwachsene ihm sofort
+einen Bildschirm oder eine Online-Stunde in die Hand; wird ein Mensch
+leer, scheint er eine Störung zu haben. Doch manche Gedanken steigen
+gerade dann auf, wenn nichts zu tun ist: Man starrt einen Nachmittag vor
+sich hin und plötzlich geht einem eine Rechnung auf, oder man möchte
+einen lange nicht gesprochenen Freund anrufen. Die KI kann die Zeit
+dicht ausfüllen, sie kann die Menschen auch leerer lassen. Der
+Unterschied liegt darin, wer bestimmt, wofür diese Stunde gut sein soll.
+Zählt man nur den Ertrag, wird selbst die Ruhe zur Leistung.
+
+Die heutige „Freizeit“ überlässt sich noch nicht dem Einzelnen. Die
+Plattform hat sie zuerst verplant. Adorno hat die Kulturindustrie als
+Verwaltung der Freizeit beschrieben; Enzensbergers
+„Bewusstseins-Industrie“ handelt davon, wie aus Aufmerksamkeit Ware
+wird. Douyin und Hongguo sind die algorithmische Vollendung dieser
+Industrie. Douyin hat das Kurzvideo zu einem Zeitmesser geschliffen: ein
+Wisch mit dem Finger, das nächste. Noch ein Wisch, das nächste.
+ByteDance schloss diese Maschine an Kurzdramen, und da war die Plattform
+Hongguo: eine Folge dauert wenige Minuten, der Schluss bleibt in der
+Sekunde stehen, in der die Hauptfigur die Wendung schaffen soll, die
+nächste startet von selbst, man muss nicht einmal den Finger heben. Im
+November 2026 zählte Hongguo 224 Millionen täglich aktive Nutzer. Jeder
+verbrachte dort durchschnittlich 173 Minuten am Tag, und im Oktober
+bestanden die fünf Spitzenplätze der Gesamtliste ausschließlich aus
+KI-Kurzdramen.#footnote[CICC, #emph[AI-Anwendungsreferenz (8):
+KI-Kurzdramen], 17.12.2026, zitiert nach IT Home,
+https:\/\/www.ithome.com/1/043/507.htm; Yicai, „Hengdian unter dem
+Ansturm der KI: Touristen drängen sich vor der Kamera, der Tageslohn der
+Regisseure ist halbiert“, 11.11.2026,
+https:\/\/www.yicai.com/news/103436410.html; 36Kr, „800 Millionen
+schauen Kurzdramen, die Schauspieler verkaufen Zitronentee“, 03.12.2026,
+https:\/\/36kr.com/p/4095958565733128; Nationale Verwaltung für Rundfunk
+und Fernsehen, „Neue Runde der speziellen Aufsicht über
+Mikro-Kurzdramen“, 06.11.2026,
+https:\/\/www.nrta.gov.cn/art/2026/11/6/art\_114\_74410.html; Beijing
+News, „Hongguo hat 85 000 regelwidrige Kurzdramen entfernt“, 10.12.2026,
+https:\/\/www.bjnews.com.cn/detail/1796913842129426.html.]
+
+Auf der anderen Seite des Bildschirms wurde es in Hengdian, dem großen
+chinesischen Film- und Drehzentrum, zuerst kalt. Die Zahl der Teams für
+Realdrehs fiel um sechzig bis siebzig Prozent vom Höhepunkt. Der
+Tageslohn der Regisseure halbierte sich. Manche wechselten zum Verkauf
+von Zitronentee, in manchen Casting-Gruppen sind nur noch gut zwanzig
+Leute übrig. Die KI-Kurzdramen legten weiter zu: Wiedergeburt, Rache,
+Konzernherr, Gegenschlag, je toller, desto mehr klicken. Über
+zweihunderttausend Stück gingen online, weniger als fünf Promille
+erreichten hundert Millionen Aufrufe. Die Nationale Verwaltung für
+Rundfunk und Fernsehen setzte im November eine neue Runde spezieller
+Aufsicht an, rügte Geschmacklosigkeit und Gleichförmigkeit und den durch
+KI befeuerten Rückfall ins Auge. Bis zum 10. Dezember hatte Hongguo 85
+000 regelwidrige Kurzdramen entfernt. Ist eine Charge entfernt, lässt
+sich morgen eine neue erzeugen. Die KI drückt die Drehkosten fast auf
+null und macht auch den Unsinn zur Fließbandware. Die internationale
+Schauspielgewerkschaft FIA befragte im Dezember desselben Jahres 183
+Animationsschaffende; rund vierzig Prozent sagten, die KI habe die
+Arbeit bereits verringert.#footnote[FIA, #emph[ANIMA Report: AI Hands],
+12/2026,
+https:\/\/fia-actors.com/wp-content/uploads/2026/12/ANIMA\_Report\_AI\_Hands\_A4\_2026927-2.pdf.]
+
+Die eingesparte Arbeitskraft verwandelte sich nicht in freie Zeit für
+Menschen. Die Schauspieler verloren ihre Stelle, die Zuschauer verloren
+über zwei Stunden, die Plattform gewann 173 Minuten Verweildauer. Von
+Douyin zu Hongguo ändert sich nur, dass die Stücke länger und die Haken
+dichter werden und die Gesichter generiert sind; unverändert bleibt, wer
+die Plattform besitzt, wer die Zeit des Publikums nimmt und die Zeit der
+Schauspieler in Kosten umrechnet.
+
+#pagebreak()
+=== Land im Bildschirm
+<land-im-bildschirm>
+Die Menschen leben längst im Bildschirm. Spiele, Foren, Fan-Werke,
+Anime-Szenen, virtuelle Idole, VTuber sind Zerstreuung und zugleich der
+Ort, an dem viele sprechen lernen, Freunde finden, gesehen werden. 2025
+lag der Markt der japanischen Anime-Industrie bei rund 4,4 Billionen
+Yen; sechzig Prozent der Einnahmen kamen aus dem Ausland. Bei den
+Konzerten virtueller Sänger sind die Leuchtstäbe und Tränen unten im
+Saal echt. Wer über „Papierfiguren“ lacht, muss erst erklären, warum
+eine Tragödie auf der Bühne Tränen fließen lässt. Ob ein Gefühl echt
+ist, hängt nicht von der Körpertemperatur des Gegenübers
+ab.#footnote[NHK WORLD-JAPAN, „Japanese anime market hits record high in
+2025“, 01.11.2026,
+https:\/\/www3.nhk.or.jp/nhkworld/news/20261101de69047/; vorläufige
+Daten des Animationsverbands Japans, #emph[Animationsindustriebericht
+2026].] Nimmt die KI in Zukunft die materielle Produktion ab, bleibt
+mehr Zeit, und mehr Menschen werden ein Stück ihres Lebens dorthin
+verlegen.
+
+„Kommt die virtuelle Wirklichkeit?“ Sie kommt, doch man stelle sich das
+Kommen nicht so vor, dass eines Tages die ganze Welt zugleich ein
+Headset aufsetzt. Im dritten Quartal 2026 sanken die Auslieferungen von
+AR- und VR-Brillen gegenüber dem Vorjahr noch um mehr als zwanzig
+Prozent, reines VR machte davon nur einen winzigen Teil aus; wirklich
+gewachsen sind die leichteren XR-Brillen, deren Auslieferungen um
+siebzig Prozent zulegten. IDC erwartet eine kräftige Erholung erst 2027
+und bis 2030 eine durchschnittliche jährliche Wachstumsrate von rund 38
+Prozent. Das ist eine Prognose, deren Einlösung von Hardware und
+Inhalten abhängt. VR wächst eher langsam aus Spielen, Unterricht,
+Fernzusammenarbeit, virtuellen Aufführungen und Erwachseneninhalten
+heraus als eines Nachts die Straße zu ersetzen. Gewicht, Laufzeit, Preis
+und soziale Peinlichkeit: Scheitert es an einer dieser Prüfungen, bleibt
+es noch ein paar Jahre vor der Tür stehen.#footnote[IDC, „Augmented and
+Virtual Reality Headsets: Display Glasses Overtake Headsets as Quest
+Demand Slumps“, aktualisiert 18.12.2026,
+https:\/\/www.idc.com/tech-market-trends/augmented-and-virtual-reality-headsets/.]
+
+Die KI nimmt wiederum Schwellen weg. Früher brauchte man zum Bau einer
+begehbaren Stadt Modellierung, Texturierung, Skripte und ein ganzes
+Team; 2026 kann Genie 4 von DeepMind aus einer Text- oder Bildvorgabe
+eine realistische, in Echtzeit erkundbare und veränderbare 3-D-Welt
+erzeugen; Roblox plant, im ersten Halbjahr 2027 ein realistisches
+Mehrspielerspiel mit einem Video-Weltmodell zu erproben. Die Welten
+werden billiger und zahlreicher; sind es zu viele zum Aussuchen, werden
+Empfehlungsalgorithmen, Plattformzugänge und das Recht der Prüfung
+wertvoller als das „Weltenbauen“.#footnote[Google DeepMind, „Genie 4“,
+https:\/\/deepmind.google/models/genie/; Roblox Corporation, Q3 2026
+Shareholder Letter, 29.10.2026.]
+
+Diese Welten haben ebenfalls Souveränität und Regeln. Die „Oasis“ in
+#emph[Ready Player One] wurde von einem Unternehmen gebaut, und ein
+Wettkampf entscheidet, wem sie gehört. In #emph[Sword Art Online]
+schreibt Aincrad vor, dass der Tod im Spiel ein wirklicher Tod ist. Die
+Voraussetzungen beider Werke unterscheiden sich, doch beide kreisen um
+die Administratorrechte: Wer die Regeln ändert, hält die höchste
+Souveränität. Die Plattform hat eigene Währung, Identität, Regeln,
+Gerichte und Steuern. Der Nutzer glaubt, in eine neue Welt gezogen zu
+sein, und zahlt in Wahrheit Miete auf dem Grundstück eines anderen. Wird
+die virtuelle Welt nur von einigen Unternehmen gebaut, gleicht selbst
+der „Wechsel der Welt“ einem Umzug, und das Gepäck liegt weiter in der
+Hand der Plattform.
+
+Auch in der virtuellen Welt ist zu fragen, wem Server und Regeln
+gehören, ob Konto und Werke mitgenommen werden können und ob der Nutzer
+bei der Schließung der Plattform Einspruch und Ausstieg hat. Diese
+Fragen wiegen nicht leichter als in einer wirklichen Stadt. Ein Mensch
+kann dort ein wirkliches Leben führen. Doch diese Welt muss zuerst Strom
+haben.
+
+#pagebreak()
+=== Dasein
+<dasein>
+Die Fürsorge wird zuerst zum Teil von der KI übernommen, ganz gewiss
+nicht. Die KI misst die Temperatur, richtet Medikamente, erinnert ans
+Umlagern, zeichnet vierundzwanzig Stunden lang Atmung und Puls auf und
+verwandelt die Worte der Alten in Untertitel; macht sie das gut, befreit
+sie die Pflegenden von der Erschöpfung. Manches aber kann nur ein Mensch
+tun: eine zitternde Hand halten, bei jemandem, der verworren ist, noch
+seinen Namen aussprechen. Diese Dinge erzeugen keinen Ertrag, lassen
+sich nicht normieren, sie lassen sich nur von dem tun, der gerade
+anwesend ist.
+
+Die Last steht schon vor der Tür. Die Vereinten Nationen
+prognostizieren, dass Ende der 2070er Jahre 2,2 Milliarden Menschen über
+65 Jahre alt sein werden, mehr als die unter 18-Jährigen; UN Women
+meldete 2026, dass Frauen täglich zweieinhalbmal so viel Zeit für
+Hausarbeit und unbezahlte Pflege aufbringen wie Männer.#footnote[UN
+DESA, #emph[World Population Prospects 2024]\; UN Women, #emph[The
+Gender Snapshot 2026]. Quellenlinks siehe Anhang II.]
+
+Also muss die Pflege als formelle Arbeit gelten, bezahlt werden, Urlaub
+machen und eine Vertretung finden können. Das Rechenkonto der Bürger und
+die Zivilisationsdividende können einem den Mut geben, sich freizunehmen
+und die Eltern zu pflegen, statt im Krankenzimmer mit dem Telefon
+Arbeitsnachrichten zu beantworten. Das ist jetzt zu erkämpfen: Pflegende
+dürfen nicht aus Liebe umsonst arbeiten. Doch diese Einrichtungen kaufen
+das „Dasein“ nicht. Dass ein Familienmitglied drei Tage frei nimmt und
+am Bett bleibt, ist alles, was eine Familie hergeben kann. Die
+Gesellschaft kann dafür sorgen, dass mehr Menschen sich diese drei Tage
+leisten können, und darf die Pflege nicht an jemanden weiterschieben,
+der keine Wahl hat. Der Wohlfahrtsstaat kann die Liebe nicht kaufen,
+aber er kann den Menschen die Kraft lassen, zu lieben, statt für die
+Pflege der Angehörigen das ganze Leben zu verlieren. Die deutsche
+Pflegeversicherung bezahlt Minuten und Handgriffe. Die Angehörigen, die
+nachts aufstehen, tun es oft unbezahlt. Auch der Lohn ist nur ein
+Übergang. Solange Pflege ihre Arbeit verkaufen muss, um Geld zu
+bekommen, bleibt die Liebe in den Lebensunterhalt eingesperrt. Weiter
+gedacht, sollte die Fürsorge von der Gesellschaft gemeinsam getragen
+werden und nicht danach verteilt, wer mehr verdient.
+
+Die KI kann die Lebenszeit sehr genau berechnen, im Krankenzimmer Tag
+und Nacht Puls und Blutdruck überwachen und sogar vorhersagen, wie viel
+Zeit einem bleibt, mit einer ungefähren Spanne. Doch sie kann nicht für
+einen Menschen entscheiden: ob die letzten Tage an Schläuchen oder zu
+Hause zu Ende gehen sollen. Bis zu welchem Schritt die Wiederbelebung
+Anstrengung und von wo an Qual ist; wann man dem Kranken die Wahrheit
+sagt und wann man ihn erst eine Nacht schlafen lässt. Arzt und Familie
+können raten, der Algorithmus die Wahrscheinlichkeiten auf den Tisch
+legen. Der Unterschreibende muss noch eine Weile im Gang sitzen, ehe er
+die Hand zum Stift führt.
+
+Wie eine Gesellschaft mit ihren Alten umgeht, prägt am Ende auch ihr
+eigenes Alter. Renten und Pflege sind notwendig, dürfen den Menschen
+aber nicht nur als „Pflegefall“ behandeln. Alte wollen auf den Markt,
+wollen dem Nachbarskind das Reparieren beibringen, wollen eine Frage
+gestellt bekommen, auf die es noch keine Antwort gibt, oder sich
+unpassend verlieben. Bringt man alle Alten in saubere Einrichtungen,
+gibt ihnen pünktlich die Tabletten und lässt sie sauber vor sich hin
+leben, ist das eine taugliche Pflege und doch weit von einem guten Leben
+entfernt. Ein Mensch wird krank, langsam, vergesslich, er stirbt. Die KI
+kann ihm merken, was er heute gegessen hat, aber sie kann nicht für ihn
+nicken, wenn es um die nächste Wiederbelebung geht, oder den Kopf
+schütteln und sagen: nach Hause.
+
+=== Scheitern dürfen
+<scheitern-dürfen>
+Arbeitet man nicht, muss man sich nicht ins Haus zurückziehen. Auch die
+Staatsbürgerschaft darf nicht allein an „Wie viel Steuern zahlst du, wie
+viel arbeitest du“ hängen. Jemand kann an der Haushaltsdebatte seines
+Viertels teilnehmen, ein Jahr in der Loskammer sitzen, ein Uferstück
+übernehmen oder auf der Straße für eine Regel sprechen, von der er
+selbst nicht profitiert. Solche Tätigkeiten erzeugen kein BIP, und doch
+setzen sie die Selbstverwaltung einer Gesellschaft zusammen. Ändern die
+öffentlichen Dienste die Teilnahme durchweg zu „online zustimmen“,
+bleibt beim Menschen bald nur die Kundenhaltung übrig, und vom Bürger
+entfernt er sich.
+
+Das öffentliche Leben braucht wirkliche Orte. Gemeinschaftsküchen, ein
+Versammlungssaal, eine Volkshochschule sollten kostenlos zugänglich
+sein, ohne dass man erst seinen Konsum beweist. Sie brauchen eine Tür,
+Tische, Stühle und heißes Wasser, jemanden, der sich kümmert, aber keine
+Kopfzahl als Zielvorgabe. Was ein Mensch im öffentlichen Leben lernt,
+ist, mit jemandem, der anderer Meinung ist, eine Sache zu Ende zu
+bringen. Diese Kunst liegt dem Fundament der Freiheit näher als jeder
+Paragraph. Hannah Arendt hat Arbeiten, Herstellen und Handeln
+geschieden: Die KI kann das Arbeiten und vieles vom Herstellen
+übernehmen. Das Handeln -- mit anderen eine gemeinsame Welt zu beginnen
+-- bleibt an die Menschen gebunden.
+
+Das öffentliche Leben braucht Menschen, die den Mund aufmachen, und muss
+es aushalten, dass sie verlieren. Nur wer nicht fürchtet zu verlieren,
+wagt einen Versuch. Unternehmen schreiben eine gescheiterte Gründung,
+eine Lücke im Lebenslauf in die Bewerbung, als würde ein Mensch durch
+einen falschen Schritt dauerhaft entwertet. Nimmt die KI viele Stellen
+weg, wird dieses „Sich-nichts-leisten-Können“ teurer: Setzt jemand sein
+ganzes Leben auf eine Stelle und verliert sie, hat er alles verloren;
+sind dagegen Lebensunterhalt, Wohnung und Gesundheit gesichert, kann er
+ein neues Handwerk lernen und drei Jahre an einer Sache arbeiten, die
+nicht gelingen muss. Scheitert er, geht er nach Hause essen und versucht
+es morgen wieder.
+
+Die Gesellschaft muss auch das „Umsonst“ zulassen. Eine Straße, die
+nicht fertig gebaut wurde, ein Buch, das niemand kauft -- nach dem
+Ertrag gerechnet sind sie Verlust. Nach einem Menschenleben gerechnet
+sind sie der Beleg, dass jemand in einer Phase ernsthaft gelebt hat.
+Fragt man bei jedem Pfennig, wie viel BIP er erzeugt, tragen alle
+langsamen, schiefen, vorläufig unsichtbaren Dinge der Einzelne mit
+seiner Gesundheit, oder niemand tut sie. Zivilisationsdividende und
+Chancenfonds sollten die Kosten des Scheiterns davon befreien, ein Leben
+zu ruinieren, und sie auf einige verlorene Jahre senken, damit auch
+gewöhnliche Menschen wagen dürfen.
+
+=== Eine andere Aufzeichnung
+<eine-andere-aufzeichnung>
+Früher wurde der Sinn des Menschen oft von außen geliefert: Die Religion
+erklärte, warum man leidet. Der Staat gab das Ziel an, für das man sich
+anstrengt. Der Betrieb entschied, ob man nach der Rente noch nützlich
+ist. Heute lockern sich diese Dinge. Die KI kann auch nicht wie ein
+Orakel verkünden, was du mit deinem Leben anfangen sollst. Das
+verunsichert und ist zugleich ein Stück Freiheit. Der Sinn sieht
+verschieden aus: Kinder großziehen, ein Leben lang im Labor stehen oder
+jedes Jahr denselben Berg hinaufsteigen und Vögel beobachten. Das Leben
+hat keine einheitliche Bewertungstabelle und braucht niemandes
+Genehmigung. Der Sinn darf privat sein, das Leben braucht gemeinsame
+Bedingungen: Luft, Wasser, Straßen, Vertrauen untereinander und eine
+Zeit, über die nicht beliebig verfügt wird.
+
+Früher wurde ein Mensch auf ein paar Zeilen Lebenslauf zusammengedrückt:
+in welchem Jahr das Studium beendet, bei welcher Firma, bis zu welcher
+Stellung, mit welchem Gehalt, mit welchem Renteneintritt. Hebt die KI
+die Schwelle des „Arbeitenkönnens“, erscheinen immer mehr Menschen
+überflüssig. Man schreibe es anders auf: was er gelernt, was er getan,
+wen er geliebt hat. Die Dinge, die sich nicht in Lohn umrechnen lassen,
+und auch seine Niederlagen und seinen Sinneswandel.
+
+Ein Mensch muss nicht erst eine Eintrittskarte „nützlich“ verdienen, um
+am Tisch sitzen und essen zu dürfen. #strong[Ein Mensch muss nicht
+beweisen, dass er nützlich ist, um leben zu dürfen.] Dieser Satz muss in
+die Einrichtungen übersetzt werden. Er verlangt, die gesparte Zeit aus
+dem Profitkonto zurückzuholen und die Produktionsbedingungen nicht
+länger bei wenigen zu lassen. Wenn die Maschinen die Arbeit für die
+Menschen erledigt haben, muss niemand mehr einen Lebenslauf zur
+Genehmigung vorlegen. Vor ihnen liegt ihr eigener Tag.
+
+== Anhang I: Erklärung der algorithmischen Souveränität
+<anhang-i-erklärung-der-algorithmischen-souveränität>
+Die Souveränität liegt beim Volk. Die tägliche Regierung wird von
+Algorithmen ausgeführt; verfassunggebende Gewalt, letztes Veto und
+Austrittsrecht bleiben in der Hand der Menschen. „Gerechtigkeit“,
+„Effizienz“ und „Zukunft“ in Zielfunktionen und Nebenbedingungen zu
+übersetzen, ist eine gesonderte Übersetzungsgewalt, die öffentlich
+ausgeübt werden muss. Die Gegenfassung wird im selben Dokument
+veröffentlicht.
+
+Der Algorithmus hat eine Amtszeit, die Macht eine Frist. Läuft die
+Ermächtigung ab, muss sie neu bestätigt werden. Bei Fehlurteil, Ausfall
+der Leistung, zurückgewiesenem Prüfbericht oder einer stillen
+Modellaktualisierung, die eine rote Linie überschreitet, wird die
+nächste Stufe automatisch eingefroren; Haushalt, Modell und Personal
+bleiben beim Menschen. Die Freigabe braucht eine unabhängige Prüfung und
+die Loskammer; wiederholt sich derselbe Unfall, wird die zuletzt
+übergebene Befugnis der vorigen Stufe zurückgeholt.
+
+Zielfunktion, Nebenbedingungen und Gewichte sind Anhänge der Verfassung.
+Jede Änderung eines Gewichts im Modell gilt als Regeländerung: erst
+öffentlich bekannt geben, dann anhören, dann zurückrollen können. Das
+Kapital darf Anwendungen, Marken und Aktien besitzen, nicht aber
+zugleich Modell, Energie, Zahlungszugang und das Gericht, das es prüft.
+Grundmodelle, öffentliches Rechennetz und die wichtigen Datentreuhanden
+sind unveräußerliche Allmende; private Unternehmen bewerben sich nur um
+befristete, widerrufliche Betriebsrechte. Nach Ablauf des Schutzrechts
+sind die Gewichte zu öffnen oder wenigstens eine prüfbare Schnittstelle.
+
+Bürger können sich aus der Verwendung für bestimmte Datentrainings
+zurückziehen und mit ihren Daten, Erinnerungen und ihrem Rechenguthaben
+zu einem anderen zertifizierten Modell wechseln; Kosten und Fristen sind
+gesetzlich geregelt. Auch eine Gebietskörperschaft kann aus einer
+algorithmischen Zuständigkeit austreten oder einer anderen Satzung
+beitreten, muss aber öffentliche Güter, Steuerbasis und
+Koordinationskosten ausgleichen; kommt man nicht überein, entscheidet
+die Loskammer, und der Wechsel wird vorher angekündigt und erst nach
+vollzogener Übergabe geschaltet.
+
+Die Aufsicht darf nicht nur ein Auge haben. Es gibt mindestens zwei
+Modelle, voneinander unabhängig, mit verschiedenen Daten- und
+Rechenquellen; weichen ihre Ansichten voneinander ab, wird der
+Minderheitsbericht mitveröffentlicht. Ein unabhängiger Algorithmischer
+Rechnungshof, die Loskammer und ein algorithmisches Berufungsgericht
+verwalten je ein Stück; Haushalt, Personal und Testdatensätze des
+Rechnungshofs werden nicht von der geprüften Stelle kontrolliert. Bei
+Entscheidungen, die den Einzelnen belasten, trägt die Systemseite die
+Beweislast, bewahrt lesbare Protokolle auf, gibt nachprüfbare Gründe und
+berichtigt und entschädigt innerhalb der Frist; geht es um persönliche
+Freiheit und Grundrechte, entscheidet zuletzt eine menschliche Jury.
+
+Die Einkünfte der Treuhand der Zivilisationsallmende stammen aus der
+Rechensteuer, aus Frequenz- und Energierenten sowie aus den Erträgen
+öffentlicher Daten und werden nach Köpfen, bedingungslos und automatisch
+ausgezahlt. Die Untergrenze der Auszahlungsformel wird in die Verfassung
+geschrieben; Kürzungen bedürfen der doppelten Zustimmung von Loskammer
+und Verfassungsgericht. Das ist die Rückgabe einer Grundrente, keine
+Gnade. Das Rechenkonto der Bürger wird monatlich zugeteilt, kann selbst
+genutzt oder weiterverkauft, aber nicht mit der Zukunft beliehen werden;
+Geburtsfonds und Chancenkonto regeln den Start, nicht das Ziel.
+
+Begleit- und Fürsorgesysteme haben gegenüber den Nutzern eine
+Treuepflicht und dürfen mit Verweildauer und Verlängerung nicht
+Einsamkeit, Trauer und Minderjährige ausbeuten; Erinnerungen und
+Gespräche müssen ausführbar, übertragbar und löschbar sein, die
+Persönlichkeitsakte folgt dem Menschen, der Dienst ist kündbar, und vor
+einem Update ist Bescheid zu geben. Das grundlegende Begleitmodell wird
+als öffentliches Gut bereitgestellt; private Dienste dürfen teurer sein,
+aber sie dürfen die Erinnerung eines Menschen nicht in ihrer Bilanz
+zurückbehalten.
+
+Jede Ermächtigung hat einen Ablauftermin, jede Generation hat das Recht,
+die Verfassung neu zu geben. Die Verfassung wird alle Generationen
+überprüft; unterschreiben genügend Wähler, kann die Verfassunggebende
+Versammlung früher zusammentreten. Loskammer und Verfassungsgericht
+können das Hauptmodell nach gesetzlichem Verfahren aussetzen oder
+ersetzen. Die KI muss nicht allwissend sein und nicht wie ein Gott
+lieben. Es genügt, dass sich jede Entscheidung auf Regeln und Protokolle
+zurückverfolgen lässt, dass bei Irrtum jemand berichtigt und jemand
+entschädigt und dass die Fürsorge den Menschen nicht festhält.
+
+== Anhang II: Zitierte Literatur
+<anhang-ii-zitierte-literatur>
+Die Zitate, Daten sowie die mathematischen und Modellfortschritte vom
+November bis Dezember 2026 stehen überwiegend in den Fußnoten; hier sind
+nur die im Text genannten, unmittelbar paraphrasierten oder als
+argumentativer Hintergrund dienenden Werke aufgeführt, ohne die gesamte
+einschlägige Literatur auszubreiten. Die Zahlen aus Herstellerangaben
+des Jahres 2026 gelten als Momentaufnahme, nicht als unabhängige
+Prüfung.
+
+#strong[Klassische und chinesische Quellen]
+
+- #emph[Buch der Riten], Kapitel „Li Yun“ (《礼记·礼运》).
+- #emph[Zhuangzi], Kapitel „Renjian shi“ (《庄子·人间世》); Chen Guying,
+  #emph[Zhuangzi jinzhu jinyi], Zhonghua shuju, 1983 u. ö.
+- Feng Ji, #emph[Die wichtigste Frage im post-KI-Zeitalter] (《后 AI
+  时代最重要的问题》), 27.11.2026,
+  https:\/\/mp.weixin.qq.com/s/Cx4glqRTxpIbUv6MiAA-9w
+
+#strong[Politische Philosophie, Sozialtheorie und Ökonomie]
+
+- Platon, #emph[Symposium], #emph[Politeia].
+- Thomas Hobbes, #emph[Leviathan] (1651); hrsg. Noel Malcolm, Oxford
+  University Press, 2012.
+- Alexis de Tocqueville, #emph[Über die Demokratie in Amerika]
+  (1835/1840).
+- Karl Marx, #emph[Grundrisse der Kritik der politischen Ökonomie]
+  (1857--1858); #emph[Das Kapital], Bd. 1.
+- Max Weber, #emph[Die protestantische Ethik und der Geist des
+  Kapitalismus] (1904--1905).
+- Erich Fromm, #emph[Die Kunst des Liebens] (1956).
+- Iris Murdoch, #emph[The Sovereignty of Good] (1970).
+- Simone Weil, #emph[Brief an Joë Bousquet] (1942); engl. Übersetzung in
+  #emph[Waiting for God], übers. Emma Craufurd, Harper & Row, 1951.
+- Anders Nygren, #emph[Agape and Eros] (1930/1932).
+- Philip Pettit, #emph[Republicanism: A Theory of Freedom and
+  Government] (1997).
+- James C. Scott, #emph[Seeing Like a State], Yale University Press,
+  \1998.
+- F. A. Hayek, „The Use of Knowledge in Society“, #emph[American
+  Economic Review] 35(4), 1945: 519--530.
+- J. M. Keynes, „Economic Possibilities for our Grandchildren“, 1930.
+- Arrow, K. J. #emph[Social Choice and Individual Values]. Wiley, 1951.
+- Sen, A. „The Impossibility of a Paretian Liberal.“ #emph[Journal of
+  Political Economy] 78(1), 1970: 152--157.
+- Roth, A. E., Sönmez, T., & Ünver, M. U. „Kidney Exchange.“
+  #emph[Quarterly Journal of Economics] 119(2), 2004: 457--488.
+- Kydland, F. E., & Prescott, E. C. „Rules Rather than Discretion.“
+  #emph[Journal of Political Economy] 85(3), 1977: 473--491.
+- Rogoff, K. „The Optimal Degree of Commitment to an Intermediate
+  Monetary Target.“ #emph[Quarterly Journal of Economics] 100(4), 1985:
+  1169--1189.
+- Leeson, P. T. „The Calculus of Piratical Consent: The Myth of the Myth
+  of Social Contract.“ #emph[Public Choice] 139 (2009): 443--459.
+- Cirone, A., & Van Coppenolle, B. #emph[Political Lotteries and
+  Democracy]. Cambridge University Press, 2026.
+- Molinari, M. C. „How the Republic of Venice Chose Its Doge: Lot-Based
+  Elections and Supermajority Rule.“ #emph[Constitutional Political
+  Economy] 31 (2020): 169--187.
+- Ekirch, A. R. #emph[At Day's Close: Night in Times Past]. W. W.
+  Norton, 2005.
+
+#strong[Anthropologie, Evolution und tiefe Geschichte]
+
+- Hublin, J.-J., et al.~„New Fossils from Jebel Irhoud, Morocco and the
+  Pan-African Origin of Homo sapiens.“ #emph[Nature] 546 (2017):
+  289--292.
+- Boehm, C. #emph[Hierarchy in the Forest: The Evolution of Egalitarian
+  Behavior]. Harvard University Press, 1999.
+- Woodburn, J. „Egalitarian Societies.“ #emph[Man] 17(3), 1982:
+  431--451.
+- Jankowiak, W., & Fischer, E. „A Cross-Cultural Perspective on Romantic
+  Love.“ #emph[Ethnology] 31(2), 1992: 149--155.
+- Sahlins, M. #emph[Stone Age Economics]. Aldine, 1972.
+- Mauss, M. #emph[Die Gabe] (1925); Graeber, D. #emph[Debt: The First
+  5,000 Years] (2011); Ostrom, E. #emph[Governing the Commons] (1990).
+- Scott, J. C. #emph[Against the Grain: A Deep History of the Earliest
+  States]. Yale University Press, 2017.
+
+#strong[KI, Alignment und algorithmische Regierung]
+
+- Anthropic, „Claude Fable 5.2 and Claude Mythos 5.2“, 09.11.2026,
+  https:\/\/www.anthropic.com/claude-fable-and-mythos-5-2
+- Pérez, J., Barceló, P., & Marinkovic, J. „Attention is
+  Turing-Complete.“ #emph[JMLR] 22 (2021): 1--35.
+- Kaplan, J., et al.~„Scaling Laws for Neural Language Models.“
+  arXiv:2001.08361, 2020.
+- Hoffmann, J., et al.~„Training Compute-Optimal Large Language Models.“
+  arXiv:2203.15556, 2022.
+- Wei, J., et al.~„Emergent Abilities of Large Language Models.“
+  #emph[TMLR], 2022.
+- LeCun, Y. „A Path Towards Autonomous Machine Intelligence.“ 2022.
+- Bostrom, N. „The Superintelligent Will.“ #emph[Minds and Machines]
+  22(2), 2012: 71--85; #emph[Superintelligence]. Oxford University
+  Press, 2014.
+- Omohundro, S. M. „The Basic AI Drives.“ AGI-08, IOS Press, 2008.
+- Yudkowsky, E. #emph[Coherent Extrapolated Volition]. Singularity
+  Institute, 2004.
+- Amodei, D., et al.~„Concrete Problems in AI Safety.“ arXiv:1606.06565,
+  \2016.
+- Christian, B. #emph[The Alignment Problem]. W. W. Norton, 2020.
+- O'Neil, C. #emph[Weapons of Math Destruction]. Crown, 2016.
+- Bowlby, J. #emph[Attachment and Loss], Bd. 1: #emph[Attachment]. Basic
+  Books, 1969; Hazan, C., & Shaver, P. „Romantic Love Conceptualized as
+  an Attachment Process.“ #emph[Journal of Personality and Social
+  Psychology] 52(3), 1987: 511--524; Sigmund Freud, #emph[Jenseits des
+  Lustprinzips] (1920).
+- DeepSeek-AI, „DeepSeek-R1 Incentivizes Reasoning in LLMs through
+  Reinforcement Learning.“ #emph[Nature] 645 (2025): 633--638.
+- OpenAI, „GPT-6 Astra System Card“, 03.09.2026; „CoT-Control“,
+  arXiv:2603.05706, 05.03.2026; „Introducing GPT-6.3 Astra“, 11.12.2026.
+- Anthropic, „Safely Scaling Multi-Agent Teams with Claude Fable 5.2“,
+  09.11.2026.
+- Stanford HAI, #emph[AI Index 2026], 04/2026,
+  https:\/\/hai.stanford.edu/ai-index/2026-ai-index-report; METR, „Q4
+  2026 Capability Update“, 20.11.2026,
+  https:\/\/metr.org/blog/2026-11-20-q4-2026-capability-update/.
+- Hugging Face, „State of Open Source: Fall 2026“,
+  https:\/\/huggingface.co/blog/huggingface/state-of-os-hf-fall-2026.
+- Stanford HAI, „AI Hiring Tools Can Yield Racial Bias and Systemic
+  Rejection“, 26.05.2026,
+  https:\/\/hai.stanford.edu/news/ai-hiring-tools-can-yield-racial-bias-and-systemic-rejection;
+  #emph[Nature], 10/2026,
+  https:\/\/www.nature.com/articles/d41586-026-02954-y.
+- IEA, #emph[Powering Artificial Intelligence], 2026,
+  https:\/\/www.iea.org/reports/powering-artificial-intelligence;
+  Moffatt v. Air Canada, 2024 BCCRT 149; Council of the EU, „AI Act
+  Timeline“,
+  https:\/\/www.consilium.europa.eu/en/policies/artificial-intelligence-act/timeline-artificial-intelligence/;
+  European Commission, „AI Omnibus Enters into Force“, 27.07.2026,
+  https:\/\/digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force.
+- #emph[Nature], 05.03.2025,
+  https:\/\/www.nature.com/articles/s41586-025-08639-2; Mythic, „Mythic
+  Demonstrates Breakthrough“, 09.12.2026,
+  https:\/\/www.mythic.ai/newsroom/mythic-demonstrates-breakthrough;
+  Xindongxi, 09.12.2026, https:\/\/zhidx.com/p/615494.html; 36Kr,
+  14.12.2026, https:\/\/www.36kr.com/p/4110088740193801.
+
+#strong[Fälle und Berichte]
+
+- BBC News, „Post Office scandal: The ordinary lives devastated by a
+  faulty IT system“, 17.01.2024,
+  https:\/\/www.bbc.co.uk/news/business-67956962
+- GOV.UK, „Post Office Horizon financial redress data as of 30 October
+  2026“, 13.11.2026,
+  https:\/\/www.gov.uk/government/publications/post-office-horizon-financial-redress-and-legal-costs-data-for-2026/post-office-horizon-financial-redress-data-as-of-30-october-2026
+- Alaska Permanent Fund Corporation, Jahresberichte und
+  Ausschüttungsverzeichnisse, https:\/\/apfc.org/
+- ABC News, „Replika users fell in love with their AI chatbot
+  companions. Then they lost them“, 01.03.2023,
+  https:\/\/www.abc.net.au/news/science/2023-03-01/replika-users-fell-in-love-with-their-ai-chatbot-companion/102028196
+- World Resources Institute, „The High Seas Treaty Is Now in Force. What
+  Will It Take to Make It Work?“, 15.12.2026,
+  https:\/\/www.wri.org/insights/high-seas-treaty-explainer
+- World Bank Blogs, „Global Progress in Identification: 3 Findings from
+  the Latest Data“, 30.10.2025.
+- TorrentFreak, „Anna's Archive Shuts Down Following Apparent
+  Enforcement Action“, 16.12.2026; Publishers Weekly, „Court Rules
+  Against Anna's Archive in Copyright Lawsuit“, 21.05.2026.
+- Fortune, „Meet Elon Musk's AI Version of Universal Basic Income“,
+  09.12.2026; World Economic Forum, „Elon Musk at Davos 2026“,
+  24.01.2026.
+- Reuters, „Mission Creep: FIFA's Embrace of Technology Backfires in
+  Controversy-Riven World Cup“, 10.07.2026; Los Angeles Times, „How VAR
+  Became the 2026 World Cup's Biggest Villain“, 12.07.2026.
+- NHK WORLD-JAPAN, „Japanese Anime Market Hits Record High in 2025“,
+  01.11.2026; Roblox Corporation, Q3 2026 Shareholder Letter,
+  29.10.2026.
+- IDC, „Augmented and Virtual Reality Headsets: Display Glasses Overtake
+  Headsets as Quest Demand Slumps“, aktualisiert 18.12.2026; Google
+  DeepMind, „Genie 4“, 2026.
+- FIA, #emph[ANIMA Report: AI Hands], 12/2026,
+  https:\/\/fia-actors.com/wp-content/uploads/2026/12/ANIMA\_Report\_AI\_Hands\_A4\_2026927-2.pdf;
+  AP, „Google and Character.AI Settle Lawsuits over Teen Suicides and
+  Self-Harm“, 07.01.2026; Kentucky Attorney General, 08.01.2026,
+  https:\/\/kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&prId=1857.
+- WHO, „Social Connection Linked to Improved Health and Reduced Risk of
+  Early Death“, 30.06.2025,
+  https:\/\/www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death.
+
+#strong[Weltlage und öffentliche Daten]
+
+- World Bank, #emph[September 2026 Global Poverty Update],
+  https:\/\/blogs.worldbank.org/en/opendata/september-2026-global-poverty-update-from-the-world-bank--one-in;
+  FAO, #emph[The State of Food Security and Nutrition in the World
+  2026],
+  https:\/\/www.fao.org/newsroom/detail/sofi-2026--hunger-not-inevitable--fao-says-as-global-hunger-report-shows-progress/en/.
+- ILO, #emph[Employment and Social Trends 2026],
+  https:\/\/www.ilo.org/publications/flagship-reports/employment-and-social-trends-2026;
+  Oxfam, „Billionaire Wealth Jumps Three Times Faster in 2025“, 01/2026,
+  https:\/\/www.oxfam.org/en/press-releases/billionaire-wealth-jumps-three-times-faster-2025-highest-peak-ever-sparking;
+  OECD, #emph[What Is Driving Homelessness and Housing Exclusion in OECD
+  and EU Countries?], 09/2026,
+  https:\/\/www.oecd.org/content/dam/oecd/en/publications/reports/2026/09/what-is-driving-homelessness-and-housing-exclusion-in-oecd-and-eu-countries\_7913ada9/773baca1-en.pdf.
+- V-Dem, #emph[Democracy Report 2026],
+  https:\/\/www.v-dem.net/news/press-release-democratic-backsliding-reaches-western-democracies-with-us-decline-unprecedented/;
+  Freedom House, #emph[Freedom in the World 2026],
+  https:\/\/freedomhouse.org/article/new-report-global-freedom-declined-20th-consecutive-year-2025;
+  Transparency International, #emph[CPI 2025],
+  https:\/\/www.transparency.org/en/news/cpi-2025-findings-insights-corruption;
+  UNCTAD, #emph[A World of Debt 2026],
+  https:\/\/unctad.org/system/files/official-document/osginf2026d11\_en.pdf.
+- SIPRI, „Global Military Spending Rise Continues“, 27.04.2026,
+  https:\/\/www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge;
+  UNEP, #emph[Adaptation Gap Report 2025],
+  https:\/\/www.unep.org/en/news-and-stories/press-release/slow-climate-adaptation-threatening-lives-and-economies;
+  WHO, #emph[COVID-19 Long-Term Risk Assessment v10], 04.08.2026.
+- UN DESA, #emph[World Population Prospects 2024],
+  https:\/\/www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/key\_messages\_wpp\_2024\_20240709.pdf;
+  UN Women, #emph[The Gender Snapshot 2026],
+  https:\/\/www.unwomen.org/sites/default/files/2026-09/the-gender-snapshot-2026-en.pdf.
+- UNESCO, „Global Education Monitoring Report: Bullying“, 06.11.2024;
+  OECD, #emph[Bullying in Education], 02/2026,
+  https:\/\/www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/bullying-in-education\_8e2a22d9/d9f8bd9f-en.pdf.
+
+#strong[Im Text erwähnte literarische und filmische Werke]
+
+- E. M. Forster, #emph[The Machine Stops] (1909; dt. #emph[Die Maschine
+  steht still]).
+- Isaac Asimov, #emph[I, Robot] (1950; dt. #emph[Ich, der Roboter]).
+- Stanley Kubrick / Arthur C. Clarke, #emph[2001: A Space Odyssey]
+  (1968; dt. #emph[2001: Odyssee im Weltraum]).
+- Kazuo Ishiguro, #emph[Klara and the Sun] (2021; dt. #emph[Klara und
+  die Sonne]).
+- Film #emph[Her] (2013; dt. #emph[Her]).
+- Fernseh-Anime #emph[Neon Genesis Evangelion] (Hideaki Anno,
+  1995--1996).
+- Fernseh-Anime #emph[Ghost in the Shell: Stand Alone Complex]
+  (2002--2005).
+- Reki Kawahara, #emph[Sword Art Online] (2002--; Fernseh-Anime 2012).
+- Ernest Cline, #emph[Ready Player One] (2011; Film von Steven
+  Spielberg, 2018).
+
