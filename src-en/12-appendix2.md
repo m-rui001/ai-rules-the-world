@@ -1,6 +1,6 @@
 # Appendix II: Sources and Further Reading
 
-The footnotes carry the quotations, data and the 2026 model and mathematics claims. This appendix lists works named in the text, directly paraphrased, or used as background; it is not an exhaustive bibliography. Vendor announcements from 2026 are a record at a point in time, not independent evaluations.
+The footnotes carry the quotations, data and the 2026 model and mathematics claims. This appendix lists works named in the text, directly paraphrased, or used as background. It is not an exhaustive bibliography. Vendor announcements from 2026 are a record at a point in time, not independent evaluations.
 
 **Classics and Chinese Sources**
 
@@ -88,7 +88,7 @@ The footnotes carry the quotations, data and the 2026 model and mathematics clai
 - World Bank, *September 2026 Global Poverty Update*; FAO, *The State of Food Security and Nutrition in the World 2026*.
 - ILO, *Employment and Social Trends 2026*; Oxfam, “Billionaire Wealth Jumps Three Times Faster in 2025,” January 2026; OECD, *What Is Driving Homelessness and Housing Exclusion in OECD and EU Countries?*, September 2026.
 - V-Dem, *Democracy Report 2026*; Freedom House, *Freedom in the World 2026*; Transparency International, *CPI 2025*; UNCTAD, *A World of Debt 2026*.
-- SIPRI, “Global Military Spending Rise Continues,” 27 April 2026; UNEP, *Adaptation Gap Report 2025*; WHO, *COVID-19 Long-Term Risk Assessment v10*, 4 August 2026.
+- SIPRI, “Global Military Spending Rise Continues,” 27 April 2026; UNEP, *Adaptation Gap Report 2025*. WHO, *COVID-19 Long-Term Risk Assessment v10*, 4 August 2026.
 - UN DESA, *World Population Prospects 2024*; UN Women, *The Gender Snapshot 2026*.
 - UNESCO, “Global Education Monitoring Report: Bullying,” 6 November 2024; OECD, *Bullying in Education*, February 2026.
 

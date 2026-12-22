@@ -1,6 +1,6 @@
 # Apéndice II · Referencias citadas
 
-Las citas, los datos y los avances matemáticos y de modelos de noviembre y diciembre de 2026 se dan sobre todo en las notas al pie; aquí sólo se enumeran las obras nombradas en el texto, citadas directamente o usadas como trasfondo del argumento, sin desplegar todas las listas relacionadas. Las cifras de los anuncios de fabricantes de 2026 sólo valen como registro de un momento y no equivalen a una evaluación independiente.
+Las citas, los datos y los avances matemáticos y de modelos de noviembre y diciembre de 2026 se dan sobre todo en las notas al pie. Aquí sólo se enumeran las obras nombradas en el texto, citadas directamente o usadas como trasfondo del argumento, sin desplegar todas las listas relacionadas. Las cifras de los anuncios de fabricantes de 2026 sólo valen como registro de un momento y no equivalen a una evaluación independiente.
 
 **Clásicos chinos y obras en chino**
 
@@ -77,7 +77,7 @@ Las citas, los datos y los avances matemáticos y de modelos de noviembre y dici
 - World Bank Blogs, «Global Progress in Identification: 3 Findings from the Latest Data», 2025-10-30.
 - TorrentFreak, «Anna's Archive Shuts Down Following Apparent Enforcement Action», 2026-12-16; Publishers Weekly, «Court Rules Against Anna's Archive in Copyright Lawsuit», 2026-05-21.
 - Fortune, «Meet Elon Musk's AI Version of Universal Basic Income», 2026-12-09; World Economic Forum, «Elon Musk at Davos 2026», 2026-01-24.
-- Reuters, «Mission Creep: FIFA's Embrace of Technology Backfires in Controversy-Riven World Cup», 2026-07-10; Los Angeles Times, «How VAR Became the 2026 World Cup's Biggest Villain», 2026-07-12.
+- Reuters, «Mission Creep: FIFA's Embrace of Technology Backfires in Controversy-Riven World Cup», 2026-07-10. Los Angeles Times, «How VAR Became the 2026 World Cup's Biggest Villain», 2026-07-12.
 - NHK WORLD-JAPAN, «Japanese Anime Market Hits Record High in 2025», 2026-11-01; Roblox Corporation, Q3 2026 Shareholder Letter, 2026-10-29.
 - IDC, «Augmented and Virtual Reality Headsets: Display Glasses Overtake Headsets as Quest Demand Slumps», actualizado el 2026-12-18; Google DeepMind, «Genie 4», 2026.
 - FIA, *ANIMA Report: AI Hands*, 2026-12, https://fia-actors.com/wp-content/uploads/2026/12/ANIMA_Report_AI_Hands_A4_2026927-2.pdf; AP, «Google and Character.AI Settle Lawsuits over Teen Suicides and Self-Harm», 2026-01-07; Kentucky Attorney General, 2026-01-08, https://kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&prId=1857.
@@ -89,7 +89,7 @@ Las citas, los datos y los avances matemáticos y de modelos de noviembre y dici
 - ILO, *Employment and Social Trends 2026*, https://www.ilo.org/publications/flagship-reports/employment-and-social-trends-2026; Oxfam, «Billionaire Wealth Jumps Three Times Faster in 2025», 2026-01, https://www.oxfam.org/en/press-releases/billionaire-wealth-jumps-three-times-faster-2025-highest-peak-ever-sparking; OECD, *What Is Driving Homelessness and Housing Exclusion in OECD and EU Countries?*, 2026-09, https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/09/what-is-driving-homelessness-and-housing-exclusion-in-oecd-and-eu-countries_7913ada9/773baca1-en.pdf.
 - V-Dem, *Democracy Report 2026*, https://www.v-dem.net/news/press-release-democratic-backsliding-reaches-western-democracies-with-us-decline-unprecedented/; Freedom House, *Freedom in the World 2026*, https://freedomhouse.org/article/new-report-global-freedom-declined-20th-consecutive-year-2025; Transparency International, *CPI 2025*, https://www.transparency.org/en/news/cpi-2025-findings-insights-corruption; UNCTAD, *A World of Debt 2026*, https://unctad.org/system/files/official-document/osginf2026d11_en.pdf.
 - SIPRI, «Global Military Spending Rise Continues», 2026-04-27, https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge; UNEP, *Adaptation Gap Report 2025*, https://www.unep.org/en/news-and-stories/press-release/slow-climate-adaptation-threatening-lives-and-economies; WHO, *COVID-19 Long-Term Risk Assessment v10*, 2026-08-04.
-- UN DESA, *World Population Prospects 2024*, https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/key_messages_wpp_2024_20240709.pdf; UN Women, *The Gender Snapshot 2026*, https://www.unwomen.org/sites/default/files/2026-09/the-gender-snapshot-2026-en.pdf.
+- UN DESA, *World Population Prospects 2024*, https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/key_messages_wpp_2024_20240709.pdf. UN Women, *The Gender Snapshot 2026*, https://www.unwomen.org/sites/default/files/2026-09/the-gender-snapshot-2026-en.pdf.
 - UNESCO, «Global Education Monitoring Report: Bullying», 2024-11-06; OECD, *Bullying in Education*, 2026-02, https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/bullying-in-education_8e2a22d9/d9f8bd9f-en.pdf.
 
 **Obras literarias y cinematográficas mencionadas en el texto**

@@ -1,6 +1,6 @@
 # Annexe II · Références citées
 
-Les citations, les données et les développements mathématiques et sur les modèles de novembre–décembre 2026 sont principalement donnés dans les notes de bas de page ; on ne trouve ici que les ouvrages nommés dans le texte, directement paraphrasés ou servant d’arrière-plan argumentatif, sans déployer toute la bibliographie connexe. Les chiffres des annonces des fabricants en 2026 valent comme relevé daté, non comme évaluation indépendante.
+Les citations, les données et les développements mathématiques et sur les modèles de novembre–décembre 2026 sont principalement donnés dans les notes de bas de page. On ne trouve ici que les ouvrages nommés dans le texte, directement paraphrasés ou servant d’arrière-plan argumentatif, sans déployer toute la bibliographie connexe. Les chiffres des annonces des fabricants en 2026 valent comme relevé daté, non comme évaluation indépendante.
 
 **Textes anciens et sources chinoises**
 
@@ -53,7 +53,7 @@ Les citations, les données et les développements mathématiques et sur les mod
 - J. Woodburn, « Egalitarian Societies », *Man* 17(3), 1982 : 431–451.
 - W. Jankowiak et E. Fischer, « A Cross-Cultural Perspective on Romantic Love », *Ethnology* 31(2), 1992 : 149–155.
 - M. Sahlins, *Stone Age Economics*, Aldine, 1972.
-- M. Mauss, *The Gift* (1925) ; D. Graeber, *Debt: The First 5,000 Years* (2011) ; E. Ostrom, *Governing the Commons* (1990).
+- M. Mauss, *The Gift* (1925). D. Graeber, *Debt: The First 5,000 Years* (2011) ; E. Ostrom, *Governing the Commons* (1990).
 - J. C. Scott, *Against the Grain: A Deep History of the Earliest States*, Yale University Press, 2017.
 
 **IA, alignement et gouvernance algorithmique**
@@ -70,7 +70,7 @@ Les citations, les données et les développements mathématiques et sur les mod
 - D. Amodei et al., « Concrete Problems in AI Safety », arXiv:1606.06565, 2016.
 - B. Christian, *The Alignment Problem*, W. W. Norton, 2020.
 - C. O’Neil, *Weapons of Math Destruction*, Crown, 2016.
-- J. Bowlby, *Attachment and Loss*, vol. 1 : *Attachment*, Basic Books, 1969 ; C. Hazan et P. Shaver, « Romantic Love Conceptualized as an Attachment Process », *Journal of Personality and Social Psychology* 52(3), 1987 : 511–524 ; Sigmund Freud, *Au-delà du principe de plaisir* (1920).
+- J. Bowlby, *Attachment and Loss*, vol. 1 : *Attachment*, Basic Books, 1969. C. Hazan et P. Shaver, « Romantic Love Conceptualized as an Attachment Process », *Journal of Personality and Social Psychology* 52(3), 1987 : 511–524 ; Sigmund Freud, *Au-delà du principe de plaisir* (1920).
 - DeepSeek-AI, « DeepSeek-R1 Incentivizes Reasoning in LLMs through Reinforcement Learning », *Nature* 645 (2025) : 633–638.
 - OpenAI, « GPT-6 Astra System Card », 3 septembre 2026 ; « CoT-Control », arXiv:2603.05706, 5 mars 2026 ; « Introducing GPT-6.3 Astra », 11 décembre 2026.
 - Anthropic, « Safely Scaling Multi-Agent Teams with Claude Fable 5.2 », 9 novembre 2026.
@@ -102,7 +102,7 @@ Les citations, les données et les développements mathématiques et sur les mod
 - ILO, *Employment and Social Trends 2026*, https://www.ilo.org/publications/flagship-reports/employment-and-social-trends-2026 ; Oxfam, « Billionaire Wealth Jumps Three Times Faster in 2025 », janvier 2026, https://www.oxfam.org/en/press-releases/billionaire-wealth-jumps-three-times-faster-2025-highest-peak-ever-sparking ; OECD, *What Is Driving Homelessness and Housing Exclusion in OECD and EU Countries?*, septembre 2026, https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/09/what-is-driving-homelessness-and-housing-exclusion-in-oecd-and-eu-countries_7913ada9/773baca1-en.pdf.
 - V-Dem, *Democracy Report 2026*, https://www.v-dem.net/news/press-release-democratic-backsliding-reaches-western-democracies-with-us-decline-unprecedented/ ; Freedom House, *Freedom in the World 2026*, https://freedomhouse.org/article/new-report-global-freedom-declined-20th-consecutive-year-2025 ; Transparency International, *CPI 2025*, https://www.transparency.org/en/news/cpi-2025-findings-insights-corruption ; UNCTAD, *A World of Debt 2026*, https://unctad.org/system/files/official-document/osginf2026d11_en.pdf.
 - SIPRI, « Global Military Spending Rise Continues », 27 avril 2026, https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge ; UNEP, *Adaptation Gap Report 2025*, https://www.unep.org/en/news-and-stories/press-release/slow-climate-adaptation-threatening-lives-and-economies ; WHO, *COVID-19 Long-Term Risk Assessment v10*, 4 août 2026.
-- UN DESA, *World Population Prospects 2024*, https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/key_messages_wpp_2024_20240709.pdf ; UN Women, *The Gender Snapshot 2026*, https://www.unwomen.org/sites/default/files/2026-09/the-gender-snapshot-2026-en.pdf.
+- UN DESA, *World Population Prospects 2024*, https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/key_messages_wpp_2024_20240709.pdf. UN Women, *The Gender Snapshot 2026*, https://www.unwomen.org/sites/default/files/2026-09/the-gender-snapshot-2026-en.pdf.
 - UNESCO, « Global Education Monitoring Report: Bullying », 6 novembre 2024 ; OECD, *Bullying in Education*, février 2026, https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/bullying-in-education_8e2a22d9/d9f8bd9f-en.pdf.
 
 **Œuvres littéraires et audiovisuelles citées**

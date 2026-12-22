@@ -1,6 +1,6 @@
 # Apêndice II · Referências citadas
 
-As citações, os dados e os avanços de modelos e matemática de novembro–dezembro de 2026 no corpo do texto vêm sobretudo das notas de rodapé; aqui se listam apenas as obras nomeadas, diretamente parafraseadas ou usadas como pano de fundo argumentativo, sem esgotar a bibliografia. Os números anunciados por fabricantes em 2026 são registro de época, não equivalem a avaliação independente.
+As citações, os dados e os avanços de modelos e matemática de novembro–dezembro de 2026 no corpo do texto vêm sobretudo das notas de rodapé. Aqui se listam apenas as obras nomeadas, diretamente parafraseadas ou usadas como pano de fundo argumentativo, sem esgotar a bibliografia. Os números anunciados por fabricantes em 2026 são registro de época, não equivalem a avaliação independente.
 
 **Obras clássicas e fontes chinesas**
 

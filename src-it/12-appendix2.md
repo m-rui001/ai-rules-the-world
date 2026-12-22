@@ -1,6 +1,6 @@
 # Appendice II · Riferimenti citati
 
-Le citazioni, i dati e gli sviluppi su modelli e matematica di novembre–dicembre 2026 sono per lo più nelle note a piè di pagina; qui si elencano soltanto le opere nominate nel testo, direttamente parafrasate o usate come sfondo argomentativo, senza stendere l’intera bibliografia. I numeri degli annunci delle aziende del 2026 valgono come fotografia a una certa data, non come valutazione indipendente.
+Le citazioni, i dati e gli sviluppi su modelli e matematica di novembre–dicembre 2026 sono per lo più nelle note a piè di pagina. Qui si elencano soltanto le opere nominate nel testo, direttamente parafrasate o usate come sfondo argomentativo, senza stendere l’intera bibliografia. I numeri degli annunci delle aziende del 2026 valgono come fotografia a una certa data, non come valutazione indipendente.
 
 **Testi antichi e fonti cinesi**
 
@@ -11,7 +11,7 @@ Le citazioni, i dati e gli sviluppi su modelli e matematica di novembre–dicemb
 **Filosofia politica, teoria sociale ed economia**
 
 - Platone, *Simposio* e *Repubblica*.
-- Hobbes, *Leviatano* (1651); ed. Noel Malcolm, Oxford University Press, 2012.
+- Hobbes, *Leviatano* (1651). Ed. Noel Malcolm, Oxford University Press, 2012.
 - Tocqueville, *La democrazia in America* (1835/1840).
 - Marx, *Grundrisse* (1857–1858); *Il Capitale*, libro I.
 - Weber, *L’etica protestante e lo spirito del capitalismo* (1904–1905).
@@ -40,7 +40,7 @@ Le citazioni, i dati e gli sviluppi su modelli e matematica di novembre–dicemb
 - J. Woodburn, «Egalitarian Societies», *Man* 17(3), 1982: 431–451.
 - W. Jankowiak e E. Fischer, «A Cross-Cultural Perspective on Romantic Love», *Ethnology* 31(2), 1992: 149–155.
 - M. Sahlins, *Stone Age Economics*, Aldine, 1972.
-- M. Mauss, *The Gift* (1925); D. Graeber, *Debt: The First 5,000 Years* (2011); E. Ostrom, *Governing the Commons* (1990).
+- M. Mauss, *The Gift* (1925); D. Graeber, *Debt: The First 5,000 Years* (2011). E. Ostrom, *Governing the Commons* (1990).
 - J. C. Scott, *Against the Grain: A Deep History of the Earliest States*, Yale University Press, 2017.
 
 **IA, allineamento e governo algoritmico**
@@ -89,7 +89,7 @@ Le citazioni, i dati e gli sviluppi su modelli e matematica di novembre–dicemb
 - ILO, *Employment and Social Trends 2026*, https://www.ilo.org/publications/flagship-reports/employment-and-social-trends-2026; Oxfam, «Billionaire Wealth Jumps Three Times Faster in 2025», gennaio 2026, https://www.oxfam.org/en/press-releases/billionaire-wealth-jumps-three-times-faster-2025-highest-peak-ever-sparking; OECD, *What Is Driving Homelessness and Housing Exclusion in OECD and EU Countries?*, settembre 2026, https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/09/what-is-driving-homelessness-and-housing-exclusion-in-oecd-and-eu-countries_7913ada9/773baca1-en.pdf.
 - V-Dem, *Democracy Report 2026*, https://www.v-dem.net/news/press-release-democratic-backsliding-reaches-western-democracies-with-us-decline-unprecedented/; Freedom House, *Freedom in the World 2026*, https://freedomhouse.org/article/new-report-global-freedom-declined-20th-consecutive-year-2025; Transparency International, *CPI 2025*, https://www.transparency.org/en/news/cpi-2025-findings-insights-corruption; UNCTAD, *A World of Debt 2026*, https://unctad.org/system/files/official-document/osginf2026d11_en.pdf.
 - SIPRI, «Global Military Spending Rise Continues», 27 aprile 2026, https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge; UNEP, *Adaptation Gap Report 2025*, https://www.unep.org/en/news-and-stories/press-release/slow-climate-adaptation-threatening-lives-and-economies; WHO, *COVID-19 Long-Term Risk Assessment v10*, 4 agosto 2026.
-- UN DESA, *World Population Prospects 2024*, https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/key_messages_wpp_2024_20240709.pdf; UN Women, *The Gender Snapshot 2026*, https://www.unwomen.org/sites/default/files/2026-09/the-gender-snapshot-2026-en.pdf.
+- UN DESA, *World Population Prospects 2024*, https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/key_messages_wpp_2024_20240709.pdf. UN Women, *The Gender Snapshot 2026*, https://www.unwomen.org/sites/default/files/2026-09/the-gender-snapshot-2026-en.pdf.
 - UNESCO, «Global Education Monitoring Report: Bullying», 6 novembre 2024; OECD, *Bullying in Education*, febbraio 2026, https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/bullying-in-education_8e2a22d9/d9f8bd9f-en.pdf.
 
 **Opere letterarie e cinematografiche citate nel testo**
