@@ -49,7 +49,7 @@ pandoc --from=markdown --to=epub3 --toc --toc-depth=2 --split-level=1 \
 
 pandoc --from=markdown --to=epub3 --toc --toc-depth=2 --split-level=1 \
   --epub-title-page=false \
-  --metadata title="لا نحيا حياةً أفضل إلا حين يحكم الذكاء الاصطناعي العالم" \
+  --metadata title="لا نحيا حياة أفضل إلا حين يحكم الذكاء الاصطناعي العالم" \
   --metadata author="كارل ماركس" --metadata lang="ar" --metadata dir="rtl" \
   --metadata rights="MIT License" \
   --css epub/ar.css --epub-cover-image=".tmp/epub-covers/ar.png" \
