@@ -1,6 +1,6 @@
 # Apéndice I · Declaración de soberanía algorítmica
 
-La soberanía es del pueblo. El gobierno cotidiano lo ejecuta el algoritmo. El poder constituyente, el veto final y el derecho de salida quedan en manos de las personas. Traducir «equidad», «eficiencia» y «futuro» a funciones objetivo y restricciones es un poder de traducción que va aparte y debe ejercerse en público. La versión contraria se publica junto con el mismo texto.
+La soberanía es del pueblo. El gobierno cotidiano lo ejecuta el algoritmo. El poder constituyente, el veto final y el derecho de salida quedan en manos de las personas. Traducir «equidad», «eficiencia» y «futuro» a funciones objetivo y restricciones es un poder de traducción que va aparte y debe ejercerse en público. La versión contraria se publica en el mismo documento.
 
 El algoritmo tiene plazo. El poder, fecha de caducidad. La autorización que vence debe confirmarse de nuevo. Si hay error de juicio, si se interrumpe el servicio, si la auditoría es rechazada o si una actualización silenciosa del modelo cruza la raya, la etapa siguiente se congela sola, y el presupuesto, el modelo y el personal vuelven a manos humanas. Para descongelar hacen falta una auditoría independiente y la cámara ciudadana por sorteo. Si el mismo accidente se repite, se retira la última competencia entregada en la etapa anterior.
 

@@ -1,6 +1,6 @@
 # Appendix I: Declaration of Algorithmic Sovereignty
 
-**1. Sovereignty belongs to the people.** Daily government is executed by algorithms. The constituent power, the final veto and the right of exit remain in human hands. “Fairness,” “efficiency” and “the future” are translated into objective functions and constraints. This is the separate translation right, and it must be exercised in public. The opposing version is published beside the official one.
+**1. Sovereignty belongs to the people.** Daily government is executed by algorithms. The constituent power, the final veto and the right of exit remain in human hands. “Fairness,” “efficiency” and “the future” are translated into objective functions and constraints. This is the separate translation right, and it must be exercised in public. The opposing version is published in the same document.
 
 **2. Algorithms have terms. Power has limits.** A mandate expires and must be reconfirmed. If errors exceed the threshold, service fails, an audit is rejected, or a silent model update crosses a red line, the next stage freezes automatically; budget, model and personnel return to human hands. Unfreezing requires an independent audit and the sortition assembly. If the same kind of accident recurs, the most recently delegated power is taken back.
 

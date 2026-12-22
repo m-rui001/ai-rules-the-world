@@ -1,6 +1,6 @@
 # Apêndice I · Declaração de soberania algorítmica
 
-A soberania é do povo. O governo cotidiano é entregue ao algoritmo. O poder de constituir, o veto final e o direito de saída ficam nas mãos humanas. Traduzir “equidade”, “eficiência” e “futuro” em funções-objetivo e restrições é um poder de tradução separado, que deve ser exercido em público. A versão contrária é publicada junto com o texto original.
+A soberania é do povo. O governo cotidiano é entregue ao algoritmo. O poder de constituir, o veto final e o direito de saída ficam nas mãos humanas. Traduzir “equidade”, “eficiência” e “futuro” em funções-objetivo e restrições é um poder de tradução separado, que deve ser exercido em público. A versão contrária é publicada no mesmo documento.
 
 O algoritmo tem mandato, o poder tem prazo. A autorização caduca e precisa ser confirmada; erro de julgamento, interrupção de serviço, auditoria recusada ou atualização silenciosa do modelo que cruze a linha vermelha congelam automaticamente a etapa seguinte, com orçamento, modelo e pessoal voltando às mãos humanas. O descongelamento passa por auditoria independente e pela câmara cidadã sorteada. Se o mesmo tipo de acidente se repetir, retira-se o item de poder entregue por último na etapa anterior.
 

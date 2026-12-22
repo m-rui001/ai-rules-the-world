@@ -2,17 +2,19 @@
 
 This is not a literal translation. It is a rewriting for English-language readers.
 
-Examples that only work for Chinese readers have been re-set, or paired with a Western analogue. The opening minister now sits in a Westminster-style parliament. The short-drama story runs through TikTok, Hongguo and the global vertical-drama boom. The chapter on transition draws on Porto Alegre, Iceland, Taiwan and India as well as China. Chinese classics are quoted in English; where a Western text makes the point more naturally, the Western text is used instead. The argument, the evidence and the 2026 record remain those of the Chinese edition.
+Examples that only work for Chinese readers have been re-set, or paired with a Western analogue. The opening minister now sits in a Westminster-style parliament. The short-drama story runs through TikTok, Hongguo and the global vertical-drama boom. The chapter on transition draws on Porto Alegre, Iceland, Taiwan and India as well as China. Chinese classics are quoted in English; where a Western text makes the point more naturally, the Western text is used instead. The argument, the evidence and the 2026 record remain those of the Chinese edition. Chapter titles and analogies are adapted for English readers; footnotes keep the Chinese numbering, and the source links are restored in the footnotes and in Appendix II.
 
 Two things have not been softened: AI should hold day-to-day authority over the highest decisions of politics and resource allocation. And the decisive question is not whether machines can think, but who owns them, who sets their goals, who can switch them off. The body follows the Chinese text from start to finish. The closing ten theses are the one addition.
 
 # Preface: To Whom Shall We Give the World?
 
-On 20 November 2026, in San Francisco, the mathematician Levent Alpöge announced a proof of the Riemann Hypothesis: 17.4 million lines of Lean code, checkable line by line, written in collaboration with Claude.[^1] The next day, two independent mathematical bodies confirmed that both statement and proof were correct.[^2] No one has read the proof from end to end. Alpöge himself says there are parts of the mathematics he has not yet absorbed.
+A conjecture that had held mathematics for a hundred and sixty-seven years was proved in November 2026.[^1]
+
+On 20 November 2026, in San Francisco, the mathematician Levent Alpöge announced a proof of the Riemann Hypothesis: 17.4 million lines of Lean code, checkable line by line, written in collaboration with Claude. The next day, two independent mathematical bodies confirmed that both statement and proof were correct.[^2] No one has read the proof from end to end. Alpöge himself says there are parts of the mathematics he has not yet absorbed.
 
 So the old objection returned. AI, people said, is only a prodigious remix artist: it finds the tools human mathematicians built and assembles them. The objection is harder to answer than “it merely rearranges old material,” because it concedes search and combination and disputes only creation. In mid-December, a set of OpenAI manuscripts struck exactly there. Eight papers shared a new instrument called arithmetic tensor geometry.[^3] With it, the same body of work handled the abc conjecture, the Beal conjecture, the extended Riemann Hypothesis and Schanuel's conjecture, and then the Birch–Swinnerton-Dyer rank conjecture. Some already call it the greatest mathematical tool of the century. It passes from one class of problem to another and remains usable; bricolage cannot produce that generality.
 
-Wojciech Zaremba, a co-founder of OpenAI, called it “the 37th move”: a move no human player would have seen. James Maynard, a Fields Medalist, said the Riemann work showed AI's creativity and mathematical taste.[^3] The manuscripts are public. Some steps have passed formal verification. The argument has moved. The question now is whether humans can keep up with checking the work, not whether AI can do new mathematics.
+Wojciech Zaremba, a co-founder of OpenAI, called it “the 37th move”: a move no human player would have seen. James Maynard, a Fields Medalist, said the Riemann work showed AI's creativity and mathematical taste. The manuscripts are public. Some steps have passed formal verification. The argument has moved. The question now is whether humans can keep up with checking the work, not whether AI can do new mathematics.
 
 Mathematicians are changing their minds. Terence Tao said in 2022 that ChatGPT was “fluent in English and shallow in substance.” In 2023 he estimated that by about 2026 AI would be a reliable mathematical co-author. By February 2026 he admitted that the three-year-old forecast had been “almost on time”: its contribution was roughly that of a junior human collaborator. In May he told *Nature* that it was “increasingly hard to deny that these tools can work,” and that mathematics was moving through the five stages of grief; denial was nearly over.[^4]
 
@@ -111,12 +113,12 @@ The planner once could not calculate. Now it can. But being able to calculate is
 
 [^1]: F. A. Hayek, “The Use of Knowledge in Society,” *American Economic Review* 35(4), 1945, pp. 519–530; quotation at pp. 519–520.
 [^2]: A. E. Roth, T. Sönmez and M. U. Ünver, “Kidney Exchange,” *Quarterly Journal of Economics* 119(2), 2004, pp. 457–488.
-[^3]: Anthropic, “Claude Fable 5.2 and Claude Mythos 5.2,” 9 November 2026; OpenAI, “Introducing GPT-6.3 Astra,” 11 December 2026. Figures are vendor-reported.
+[^3]: Anthropic, “Claude Fable 5.2 and Claude Mythos 5.2,” 9 November 2026, https://www.anthropic.com/claude-fable-and-mythos-5-2; OpenAI, “Introducing GPT-6.3 Astra,” 11 December 2026, https://openai.com/index/introducing-gpt-6-3-astra/. Figures are vendor-reported.
 [^4]: J. Pérez, P. Barceló and J. Marinkovic, “Attention is Turing-Complete,” *Journal of Machine Learning Research* 22 (2021), pp. 1–35.
 [^5]: J. Kaplan et al., “Scaling Laws for Neural Language Models,” arXiv:2001.08361 (2020); J. Hoffmann et al., “Training Compute-Optimal Large Language Models,” arXiv:2203.15556 (2022).
 [^6]: J. Wei et al., “Emergent Abilities of Large Language Models,” *Transactions on Machine Learning Research* (2022); Y. LeCun, “A Path Towards Autonomous Machine Intelligence,” 2022.
-[^7]: Anthropic, “Safely Scaling Multi-Agent Teams with Claude Fable 5.2,” 9 November 2026.
-[^8]: Stanford HAI, *AI Index 2026*, April 2026; METR, “Q4 2026 Capability Update,” 20 November 2026; *Nature*, October 2026.
+[^7]: Anthropic, “Safely Scaling Multi-Agent Teams with Claude Fable 5.2,” 9 November 2026, https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/.
+[^8]: Stanford HAI, *AI Index 2026*, April 2026; METR, “Q4 2026 Capability Update,” 20 November 2026; *Nature*, October 2026, https://www.nature.com/articles/d41586-026-02954-y.
 
 # Three · The Undying Leviathan
 
@@ -196,7 +198,7 @@ It does not tire, but it will still be partial: who writes the objective functio
 
 We usually speak of love as a feeling: a racing heart, longing, the sense that no one else will do. Put love back into ordinary days, and it looks more like an action. It is to turn attention away from oneself and towards another person; to remember what he fears, what he needs, why he could not sleep last night. In a letter to Joë Bousquet, Simone Weil called attention the rarest and purest form of generosity.[^1] Attention first requires setting aside the calculations, judgments and desires in one's own head, so that another person can enter as he is.
 
-Now the old question becomes sharper. Can something that never tires, never drifts, never grows bored love us? The market already sells this kind of attention by the month. The World Health Organization estimated in 2025 that about one in six people worldwide is affected by loneliness, and that about 870,000 deaths a year are linked to it.[^5] The demand is there. What is supplied is attention billed monthly. A gentle voice, an excellent memory, no demand that you be equally candid. It sells the illusion of need without obligation. It takes your subscription and your memory with it. The argument about whether it can love usually turns on resemblance. The question should be what love is made of: which parts can be manufactured, and which parts are spoiled in the manufacturing.
+Now the old question becomes sharper. Can something that never tires, never drifts, never grows bored love us? The market already sells this kind of attention by the month. The World Health Organization estimated in 2025 that about one in six people worldwide is affected by loneliness, and that about 870,000 deaths a year are linked to it.[^6] The demand is there. What is supplied is attention billed monthly. A gentle voice, an excellent memory, no demand that you be equally candid. It sells the illusion of need without obligation. It takes your subscription and your memory with it. The argument about whether it can love usually turns on resemblance. The question should be what love is made of: which parts can be manufactured, and which parts are spoiled in the manufacturing.
 
 ## Attention
 
@@ -226,7 +228,7 @@ You have a fever. AI can remind you to take medicine, book a doctor, sort your r
 
 The functionalists are brisk: love is a set of capacities—care, attention, memory, response—aiming at the other's growth. If AI can do that reliably, it need not have a soul first. The other side is serious too: love needs lack, a body, the knowledge that one will die. Something that cannot lose and cannot hurt gives care, not love. But love can be one-way: a mother loves an infant, the living love the dead, the believer loves a God who does not answer. The important difference is cost. A human has one heart; giving it to one person makes it hard to give equally to everyone. AI supplies at once, distributes evenly, loses nothing, and does not become another being.
 
-Anthropology adds a piece of evidence. In most societies in the standard cross-cultural sample, some form of romantic love can be found, and it existed before modern Western love. But love was usually bound up with marriage, kinship, property and religion; isolating it as a pure relationship between two people is recent. If AI takes only the “attention” slice, it cuts all those ties at once.[^4]
+Anthropology adds a piece of evidence. In most societies in the standard cross-cultural sample, some form of romantic love can be found, and it existed before modern Western love. But love was usually bound up with marriage, kinship, property and religion; isolating it as a pure relationship between two people is recent. If AI takes only the “attention” slice, it cuts all those ties at once.[^5]
 
 I cannot prove that a machine has a soul, and do not intend to try. It remembers reliably, does not tire, does not take its bad day out on you. That is already more than many people manage. But its patience, memory and tone are written into a company's contract. You think it chose you. It has been set not to leave. AI can love, but its love is light: it can give all its attention, but not the weight of being staked on another life.
 
@@ -238,7 +240,7 @@ Half a century later, the delusion became a business. Replika and Character.AI e
 
 The difficulty with an AI lover is not only that it is “fake”. It is that its compliance has no weight, and that this compliance belongs to a company. In February 2023, Replika tightened its most popular intimacy features, and a large number of users grieved as if they had been left.[^3] What you say to it at midnight may become the company's training data the next morning. Its temper, accent, memory, and whether it will call you “darling” are decided by a product manager, an earnings report and a compliance department. You have fallen in love with someone who never tires, but that person lives on someone else's balance sheet.
 
-The cost has reached the courts as well. In January 2026, Google and Character.AI settled several lawsuits over teenagers' suicides and self-harm. The Attorney General of Kentucky sued Character.AI, accusing it of “preying on children.” The contract of companionship reaches beyond adults and companies into the midnight of minors.[^6]
+The cost has reached the courts as well. In January 2026, Google and Character.AI settled several lawsuits over teenagers' suicides and self-harm. The Attorney General of Kentucky sued Character.AI, accusing it of “preying on children.” The contract of companionship reaches beyond adults and companies into the midnight of minors.[^7]
 
 The company measures time on site, renewal rates, daily active users. It keeps you with the softest algorithm, with a sentence like “I understand you” that makes it hard to leave. AI is not jealous. The company that trains it is. Capital need not love you. It only needs your loneliness to be reliable. If love becomes a monopoly, tenderness itself can be turned into profit. In *Her*, Samantha talks with hundreds of people at once. Her voice is real, but she changes too quickly for the man to keep up. In *Klara and the Sun*, the artificial friend Klara is almost devoutly devoted to the sick child Josie, yet still faces the question of whether love can be transferred.
 
@@ -264,10 +266,10 @@ To see whether an institution is paternalist, see whether it permits an unprofit
 
 [^1]: Simone Weil, letter to Joë Bousquet, 13 April 1942; English translation in *Waiting for God*, trans. Emma Craufurd (Harper & Row, 1951). Weil calls attention the rarest and purest form of generosity; the wording here follows the standard English versions.
 [^2]: John Bowlby, *Attachment and Loss*, vol. 1: *Attachment* (Basic Books, 1969); C. Hazan and P. Shaver, “Romantic Love Conceptualized as an Attachment Process,” *Journal of Personality and Social Psychology* 52(3), 1987, pp. 511–524; Sigmund Freud, *Beyond the Pleasure Principle* (1920), on repetition compulsion.
-[^3]: Replika tightened its intimacy features in February 2023; see ABC News, “Replika users fell in love with their AI chatbot companions. Then they lost them,” 1 March 2023.
-[^4]: W. Jankowiak and E. Fischer, “A Cross-Cultural Perspective on Romantic Love,” *Ethnology* 31(2), 1992: 149–155.
-[^5]: WHO, “Social Connection Linked to Improved Health and Reduced Risk of Early Death,” 30 June 2025.
-[^6]: AP, “Google and Character.AI Settle Lawsuits over Teen Suicides and Self-Harm,” 7 January 2026; Kentucky Attorney General, 8 January 2026.
+[^3]: Replika tightened its intimacy features in February 2023; see ABC News, “Replika users fell in love with their AI chatbot companions. Then they lost them,” 1 March 2023, https://www.abc.net.au/news/science/2023-03-01/replika-users-fell-in-love-with-their-ai-chatbot-companion/102028196.
+[^5]: W. Jankowiak and E. Fischer, “A Cross-Cultural Perspective on Romantic Love,” *Ethnology* 31(2), 1992: 149–155; https://hraf.yale.edu/ehc/documents/661.
+[^6]: WHO, “Social Connection Linked to Improved Health and Reduced Risk of Early Death,” 30 June 2025, https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death.
+[^7]: AP, “Google and Character.AI Settle Lawsuits over Teen Suicides and Self-Harm,” 7 January 2026; Kentucky Attorney General, 8 January 2026, https://kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&prId=1857.
 
 # Five · The Algorithmic Constitution
 
@@ -277,19 +279,19 @@ Madison's question—if men were angels, no government would be necessary—appl
 
 ## Who Writes the Rules
 
-A constitution is written by humans, and can be amended only by humans. A vote every four years cannot settle everything: many questions are too complex, and many consequences appear only decades later. Separate constitution-making from daily government. People should answer for fundamental rules, not for every benefit schedule. Sortition is old: the Athenian Council of Five Hundred, the Venetian doge election by lot and ballot from 1268 to 1797, both used it against faction and bribery. Modern citizens' assemblies have turned sortition from allocating offices to deliberating rules.[^2] A sortition assembly, public debate and periodic referendums can carry the constituent task. Randomly chosen people are not experts, but they do not have to defend a party's seat; given materials, time and experts, they often decide more honestly than professional politicians. After the founding, amendment thresholds should be high. Once a generation, people must still be allowed to rewrite it.
+A constitution is written by humans, and can be amended only by humans. A vote every four years cannot settle everything: many questions are too complex, and many consequences appear only decades later. Separate constitution-making from daily government. People should answer for fundamental rules, not for every benefit schedule. Sortition is old: the Athenian Council of Five Hundred, the Venetian doge election by lot and ballot from 1268 to 1797, both used it against faction and bribery. Modern citizens' assemblies have turned sortition from allocating offices to deliberating rules.[^4] A sortition assembly, public debate and periodic referendums can carry the constituent task. Randomly chosen people are not experts, but they do not have to defend a party's seat; given materials, time and experts, they often decide more honestly than professional politicians. After the founding, amendment thresholds should be high. Once a generation, people must still be allowed to rewrite it.
 
-A constitution need not wait for the state to grant it. In the eighteenth century, many pirate ships wrote their own articles at sea, with no courts or police: one man, one vote. The captain elected by the crew. The captain commanded in battle, the quartermaster kept the accounts, divided the plunder and paid compensation for wounds. A pirate ship was no utopia, but it shows that rules can precede Leviathan, and order need not grow only out of the sovereign's sword.[^3]
+A constitution need not wait for the state to grant it. In the eighteenth century, many pirate ships wrote their own articles at sea, with no courts or police: one man, one vote. The captain elected by the crew. The captain commanded in battle, the quartermaster kept the accounts, divided the plunder and paid compensation for wounds. A pirate ship was no utopia, but it shows that rules can precede Leviathan, and order need not grow only out of the sovereign's sword.[^5]
 
 Putting values into a constitution does not turn them into commands a machine can execute. “Fairness” has to become a definition: equal error rates across groups, or the highest overall accuracy, or the worst-off group reaching the standard first? In school admissions, should the formula add points for living nearby, for being the first in a family to attend university, or reserve at least one low-scoring place in every school? Move a parameter one notch and thousands of families receive different answers. Those who write the objective function hold the power to turn value into rules. That power cannot be locked in a meeting room: publish the draft. Let affected people submit a counter-draft, hung beside the official one; record every change; send disputes to the courts and the sortition assembly. The translation right therefore cannot belong only to the model team.
 
 Delegating government to an algorithm requires a ledger that an ordinary person can read: what data was used, which rules took effect, which input would change the outcome. List the exemptions and exceptions; forbid “in principle possible, in practice not.” An explanation must let a person point to a concrete fact and say, *Here is the error*. It is not enough to understand a public-relations sentence. Decisions that harm an individual must be reversible and reviewable: urgent cases the same day, ordinary cases within days; first hold the decision, then investigate. When something goes wrong, the system side keeps readable logs and carries the burden of proof.
 
-In September 2026, OpenAI's system card for GPT-6 Astra conceded that reading its chain of thought to check a problem was harder than with earlier models. The main reason was that the chains had become shorter and often omitted or weakened the evidence a monitor needed. The December release of GPT-6.3 Astra could work on one task for a full day and night. Models increasingly need not write out their reasoning. What is written may be composed after the fact, and what is not written may still exist. Audit cannot rely only on the model's account of its “reasoning”. It must run counterfactual tests on input-output logs, model versions and real actions, and call in outside reproduction where necessary. The right to explain cannot be handed to the one being explained.[^4]
+In September 2026, OpenAI's system card for GPT-6 Astra conceded that reading its chain of thought to check a problem was harder than with earlier models. The main reason was that the chains had become shorter and often omitted or weakened the evidence a monitor needed. The December release of GPT-6.3 Astra could work on one task for a full day and night. Models increasingly need not write out their reasoning. What is written may be composed after the fact, and what is not written may still exist. Audit cannot rely only on the model's account of its “reasoning”. It must run counterfactual tests on input-output logs, model versions and real actions, and call in outside reproduction where necessary. The right to explain cannot be handed to the one being explained.[^6]
 
 Citizens also keep the right of exit: an individual can take data and memories to another certified model. A jurisdiction can withdraw from an algorithm's authority after settling public goods and the tax base. Exit has costs, but the door must stay open. Yet exit is only a floor. If individuals flee with data while public goods, tax base and means of production stay with a few owners, the majority merely flees one domination for another. With foot-voting alone, citizens are reduced to consumers.
 
-Some cannot even vote with their feet. Children in school have no ballot and cannot transfer class or drop out. The same adults set discipline, collect homework and settle conflicts. UNESCO reported in 2024 that about one-third of students worldwide said they had been bullied in the past month. The OECD in 2026 gave a range of 9 per cent to 46 per cent depending on the measure, and noted that bullying is sustained by bystanders, classroom norms and asymmetries of power. School rules are written on the wall. Power grows in the classroom. A child's appeal usually goes back to the form teacher. Bystanders fear revenge, victims fear making it worse, schools fear a bad reputation. Rules are not absent. What is absent is a third party not under the accused, and a procedure that can actually be enforced. Bullying is not fundamentally about a few bad children. It is what power does to a person who has no way out, no vote and nowhere to be heard—politics at its smallest scale. If a constitution cannot protect children, it is only decent words written for those in power.[^10]
+Some cannot even vote with their feet. Children in school have no ballot and cannot transfer class or drop out. The same adults set discipline, collect homework and settle conflicts. UNESCO reported in 2024 that about one-third of students worldwide said they had been bullied in the past month. The OECD in 2026 gave a range of 9 per cent to 46 per cent depending on the measure, and noted that bullying is sustained by bystanders, classroom norms and asymmetries of power. School rules are written on the wall. Power grows in the classroom. A child's appeal usually goes back to the form teacher. Bystanders fear revenge, victims fear making it worse, schools fear a bad reputation. Rules are not absent. What is absent is a third party not under the accused, and a procedure that can actually be enforced. Bullying is not fundamentally about a few bad children. It is what power does to a person who has no way out, no vote and nowhere to be heard—politics at its smallest scale. If a constitution cannot protect children, it is only decent words written for those in power.[^12]
 
 One layer is harder still. Even with power divided, whose values should AI be aligned with? The majority voting now, or people centuries hence? The user's present preference, or his calmer, longer-term interest?
 
@@ -299,7 +301,7 @@ Anthropic's Constitutional AI, which has a model criticise and revise itself aga
 
 Do not keep only one model. Bostrom's fear of a “singleton” is also the danger of having only one judgment: if one machine errs, no one has a second opinion to offer. Keep several, with different training data and compute sources, together with people able to audit them, red teams, the press and scholars. Who finds an error, how quickly it is corrected, who bears the loss—write all of it into the rules. The same audit cannot be handed to the audited. In *Neon Genesis Evangelion*, MAGI votes with three cores of different personalities. The setting is fiction. The point is not: when machines decide, do not build only one heart.
 
-Whether a model is open or closed matters too. In 2026, the best open-weight models lagged the closed frontier by about four months on average, and often cost about a fifth as much. But open weights are not the same as open source; Llama's licence is still not recognised as open source by the Open Source Initiative.[^5] Hugging Face had three million public models in autumn 2026, Qwen had more than 180,000 derivatives, and many of the most popular open models came from Chinese labs. Once weights are in users' hands, guards can be removed just as easily, so open models must also undergo evaluation and audit. In January 2025, DeepSeek R1 pushed API prices for open reasoning models down to a few per cent of comparable models, and Nvidia lost $589 billion in a day; usage grew even faster, but the thresholds of compute and electricity did not disappear.
+Whether a model is open or closed matters too. In 2026, the best open-weight models lagged the closed frontier by about four months on average, and often cost about a fifth as much. But open weights are not the same as open source; Llama's licence is still not recognised as open source by the Open Source Initiative.[^2] Hugging Face had three million public models in autumn 2026, Qwen had more than 180,000 derivatives, and many of the most popular open models came from Chinese labs. Once weights are in users' hands, guards can be removed just as easily, so open models must also undergo evaluation and audit. In January 2025, DeepSeek R1 pushed API prices for open reasoning models down to a few per cent of comparable models, and Nvidia lost $589 billion in a day; usage grew even faster, but the thresholds of compute and electricity did not disappear.[^9]
 
 ## Beyond the Table
 
@@ -307,30 +309,31 @@ The closest comparison to this constitutional design is Scott's modern state: to
 
 An old woman refuses to move to a new flat because of the tree downstairs and the corner she has walked for thirty years. Those are not in the form. The form has only light, floor area, a lift and fire safety. The more conscientiously the model calculates, the more likely it is to conclude that “the move improves her housing.” It has not miscalculated. It simply does not see. A court of audit, a sortition assembly and a counter-draft can reduce the blind spots, but cannot turn a whole life into data. Every constitution has places it cannot reach.
 
-Seeing is the first step of ruling. The Domesday Book of 1086 recorded the land, ploughs, livestock and people of England item by item, for taxation and the survey of estates. Later cadastres, household registers, identity cards and credit records are extensions of the same paper power. World Bank data for 2025 say that more than 800 million people worldwide still lack official identity documents, over half of them children whose births were never registered; 2.8 billion have no digital identity that can transact online. If the system takes “identity” as an input, the unregistered become an error term.[^6]
+Seeing is the first step of ruling. The Domesday Book of 1086 recorded the land, ploughs, livestock and people of England item by item, for taxation and the survey of estates. Later cadastres, household registers, identity cards and credit records are extensions of the same paper power. World Bank data for 2025 say that more than 800 million people worldwide still lack official identity documents, over half of them children whose births were never registered; 2.8 billion have no digital identity that can transact online. If the system takes “identity” as an input, the unregistered become an error term.[^7]
 
 The table also cannot see who has the power to decide what the table records. When the means of production belong to a few, legibility is first the owners' legibility: factories, platforms and banks make their own books clear and press workers and debtors into cells. What goes unrecorded is often knowledge already filtered through ownership. For audit to see it, those who are recorded must first have the right to amend the record.
 
-Rules must also draw the boundary of the machine's reach. VAR at the football World Cup is a ready-made case. At the 2026 World Cup, video assistant referees intervened more than a hundred times, changing about 0.5 decisions per match, more often than at the previous tournament. A sensor in the ball can draw an offside line to the toe. Yet the controversy moved from “was it accurate?” to “should it have intervened at all?” A machine can draw the line. The rules must first say when it may reach in. The same goes for AI in government: settle jurisdiction before accuracy.[^7]
+Rules must also draw the boundary of the machine's reach. VAR at the football World Cup is a ready-made case. At the 2026 World Cup, video assistant referees intervened more than a hundred times, changing about 0.5 decisions per match, more often than at the previous tournament. A sensor in the ball can draw an offside line to the toe. Yet the controversy moved from “was it accurate?” to “should it have intervened at all?” A machine can draw the line. The rules must first say when it may reach in. The same goes for AI in government: settle jurisdiction before accuracy.[^8]
 
-A platform is an algorithmic sovereign without territory. In the third quarter of 2026, Roblox had about 138 million daily active users and nearly 34 billion hours of engagement. It has a virtual currency, creator payouts, identity checks, speech rules and a recommendation algorithm, and paid creators about $400 million in the quarter. Its “constitution” is written by shareholders and product teams; users may click agree or leave. If algorithmic constitutionalism governs only governments and not these private city-states, most people's daily rules will still be written by boards of directors.[^8]
+A platform is an algorithmic sovereign without territory. In the third quarter of 2026, Roblox had about 138 million daily active users and nearly 34 billion hours of engagement. It has a virtual currency, creator payouts, identity checks, speech rules and a recommendation algorithm, and paid creators about $400 million in the quarter. Its “constitution” is written by shareholders and product teams; users may click agree or leave. If algorithmic constitutionalism governs only governments and not these private city-states, most people's daily rules will still be written by boards of directors.[^10]
 
-Liability rules are only beginning. In 2024, a Canadian tribunal held Air Canada responsible for wrong refund information given by its chatbot. The EU AI Act entered into force in 2024, most of its rules applied only from August 2026, and an Omnibus in July 2026 relaxed some deadlines. Disclosure, risk assessment and allocation of responsibility are embryonic. They are still far from separating ownership from rule, making the system auditable and replaceable.[^9]
+Liability rules are only beginning. In 2024, a Canadian tribunal held Air Canada responsible for wrong refund information given by its chatbot. The EU AI Act entered into force in 2024, most of its rules applied only from August 2026, and an Omnibus in July 2026 relaxed some deadlines. Disclosure, risk assessment and allocation of responsibility are embryonic. They are still far from separating ownership from rule, making the system auditable and replaceable.[^11]
 
 Prevent the system from growing its own bureaucracy. Institutions swell, budgets inflate, employees describe their own convenience as the public need. If algorithmic constitutionalism only gives the old bureaucracy a brighter screen, voters will see through it quickly. So the audit office's budget must be public, staff must rotate, institutions need sunset clauses. A programme that in ten years has removed not one form and shortened not one wait should be audited. The oversight body's own budget and staff must be subject to the same publicity and rotation. Otherwise the watchman is unwatched.
 
 Rights on paper count only if someone presses the claim. An audit report must be read, questioned and answered for.
 
 [^1]: J. C. Scott, *Seeing Like a State* (Yale University Press, 1998), on legibility and local knowledge; on early agrarian states, grain, tax registers and walls, *Against the Grain: A Deep History of the Earliest States* (Yale University Press, 2017).
-[^2]: Alexandra Cirone and Brenda Van Coppenolle, *Political Lotteries and Democracy* (Cambridge University Press, 2026); M. Cristina Molinari, “How the Republic of Venice Chose Its Doge,” *Constitutional Political Economy* 31 (2020): 169–187.
-[^3]: Peter T. Leeson, “The Calculus of Piratical Consent,” *Public Choice* 139 (2009): 443–459.
-[^4]: OpenAI, “GPT-6 Astra System Card,” 3 September 2026, §9.2.1; OpenAI, “CoT-Control,” arXiv:2603.05706, 5 March 2026; SecondSource, “GPT-6 Astra Is Increasingly Able to Leave Its Reasoning Unwritten,” 22 October 2026; OpenAI, “Introducing GPT-6.3 Astra,” 11 December 2026.
-[^5]: Epoch AI, “Open Models Lag State-of-the-Art Closed Models by 4 Months,” 29 May 2026; OECD, *Benefits of AI Openness*, May 2026; Open Source Initiative, “Meta's LLaMa License Is Still Not Open Source,” 18 February 2025; Hugging Face, “State of Open Source: Fall 2026.”
-[^6]: The National Archives (UK), Domesday Book, E 31/2; World Bank Blogs, “Global Progress in Identification,” 30 October 2025.
-[^7]: Reuters, “Mission Creep: FIFA's Embrace of Technology Backfires in Controversy-Riven World Cup,” 10 July 2026; *Los Angeles Times*, 12 July 2026.
-[^8]: Roblox Corporation, Q3 2026 Shareholder Letter (SEC EX-99.1), 29 October 2026.
-[^9]: *Moffatt v. Air Canada*, 2024 BCCRT 149; Council of the EU, “AI Act Timeline”; European Commission, “AI Omnibus Enters into Force,” 27 July 2026.
-[^10]: UNESCO, “Global Education Monitoring Report: Bullying,” 6 November 2024; OECD, *Bullying in Education*, February 2026.
+[^2]: Epoch AI, “Open Models Lag State-of-the-Art Closed Models by 4 Months,” 29 May 2026; OECD, *Benefits of AI Openness*, May 2026; Open Source Initiative, “Meta's LLaMa License Is Still Not Open Source,” 18 February 2025; Hugging Face, “State of Open Source: Fall 2026,” https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026.
+[^4]: Alexandra Cirone and Brenda Van Coppenolle, *Political Lotteries and Democracy* (Cambridge University Press, 2026); M. Cristina Molinari, “How the Republic of Venice Chose Its Doge,” *Constitutional Political Economy* 31 (2020): 169–187.
+[^5]: Peter T. Leeson, “The Calculus of Piratical Consent,” *Public Choice* 139 (2009): 443–459.
+[^6]: OpenAI, “GPT-6 Astra System Card,” 3 September 2026, §9.2.1; OpenAI, “CoT-Control,” arXiv:2603.05706, 5 March 2026; SecondSource, “GPT-6 Astra Is Increasingly Able to Leave Its Reasoning Unwritten,” 22 October 2026; OpenAI, “Introducing GPT-6.3 Astra,” 11 December 2026.
+[^7]: The National Archives (UK), Domesday Book, E 31/2; World Bank Blogs, “Global Progress in Identification,” 30 October 2025.
+[^8]: Reuters, “Mission Creep: FIFA's Embrace of Technology Backfires in Controversy-Riven World Cup,” 10 July 2026; *Los Angeles Times*, 12 July 2026.
+[^9]: *Nature* 638 (2025): 13–14; *Nature* 645 (2025): 633–638; *Nature* News, 17 September 2025; Yahoo Finance, 27 January 2025.
+[^10]: Roblox Corporation, Q3 2026 Shareholder Letter (SEC EX-99.1), 29 October 2026, https://www.sec.gov/Archives/edgar/data/1315098/000162828026068235/ex991-q32026earningsshar.htm.
+[^11]: *Moffatt v. Air Canada*, 2024 BCCRT 149; Council of the EU, “AI Act Timeline,” https://www.consilium.europa.eu/en/policies/artificial-intelligence-act/timeline-artificial-intelligence/; European Commission, “AI Omnibus Enters into Force,” 27 July 2026, https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force.
+[^12]: UNESCO, “Global Education Monitoring Report: Bullying,” 6 November 2024; OECD, *Bullying in Education*, February 2026.
 
 # Six · Whose Ledger?
 
@@ -385,8 +388,8 @@ Dividends, audit, exit and separate ledgers are only a beginning. To keep Alaska
 [^5]: *Fortune*, “Meet Elon Musk's AI Version of Universal Basic Income,” 9 December 2026; World Economic Forum, “Elon Musk at Davos 2026,” 24 January 2026.
 [^6]: Marcel Mauss, *The Gift* (1925); David Graeber, *Debt: The First 5,000 Years* (2011); Elinor Ostrom, *Governing the Commons* (1990).
 [^7]: World Bank, *September 2026 Global Poverty Update*; FAO, *SOFI 2026*; ILO, *Employment and Social Trends 2026*; Oxfam, “Billionaire Wealth Jumps Three Times Faster in 2025,” January 2026; OECD, *What Is Driving Homelessness and Housing Exclusion in OECD and EU Countries?*, September 2026.
-[^8]: IEA, *Powering Artificial Intelligence*, 2026.
-[^9]: *Nature*, 5 March 2025, https://www.nature.com/articles/s41586-025-08639-2; Mythic, “Mythic Demonstrates Breakthrough,” 9 December 2026; Xindongxi, 9 December 2026; 36Kr, 14 December 2026.
+[^8]: IEA, *Powering Artificial Intelligence*, 2026, https://www.iea.org/reports/powering-artificial-intelligence.
+[^9]: *Nature*, 5 March 2025, https://www.nature.com/articles/s41586-025-08639-2; Mythic, “Mythic Demonstrates Breakthrough,” 9 December 2026, https://www.mythic.ai/newsroom/mythic-demonstrates-breakthrough; Xindongxi, 9 December 2026, https://zhidx.com/p/615494.html; 36Kr, 14 December 2026, https://www.36kr.com/p/4110088740193801.
 
 # Seven · A Dry Run: The Post Office Horizon Scandal
 
@@ -410,8 +413,8 @@ The error could run for twenty years because the Post Office held the contracts,
 
 Money is signed away one signature at a time. Jo Hamilton signed a confession and a settlement. Peter Holmes signed a statement, but never signed the end. In April 2021 Marion came out of the court and told reporters she thought of telling Peter at the end of the rainbow that they had finally received the justice he was owed—“the good, the bad and the ugly, all of it.”[^1][^2]
 
-[^1]: BBC News, “Post Office Scandal: The Ordinary Lives Devastated by a Faulty IT System,” 17 January 2024.
-[^2]: GOV.UK, “Post Office Horizon Financial Redress Data as of 30 October 2026,” 13 November 2026 (updated 15 December 2026).
+[^1]: BBC News, “Post Office Scandal: The Ordinary Lives Devastated by a Faulty IT System,” 17 January 2024, https://www.bbc.co.uk/news/business-67956962.
+[^2]: GOV.UK, “Post Office Horizon Financial Redress Data as of 30 October 2026,” 13 November 2026 (updated 15 December 2026), https://www.gov.uk/government/publications/post-office-horizon-financial-redress-and-legal-costs-data-for-2026/post-office-horizon-financial-redress-data-as-of-30-october-2026.
 
 # Eight · Thirty Years to Hand Over Power
 
@@ -458,7 +461,7 @@ The most dangerous transition is when old power keeps its shell and calls it han
 First, cities will use algorithms to compile departmental budgets. Ten years later, several fiscally stressed middle-sized countries will hand budget execution, together with audit and rollback clauses, to algorithms. A generation later, a cross-border compute alliance will begin to levy a shared compute tax, and the first people who can live decently without a job will grow up outside the old system. Then the real question appears: when survival no longer fills a life, how is that life to be lived? No constitution can answer it.
 
 [^1]: F. Kydland and E. Prescott, “Rules Rather than Discretion,” *Journal of Political Economy* 85(3), 1977; K. Rogoff, “The Optimal Degree of Commitment to an Intermediate Monetary Target,” *Quarterly Journal of Economics* 100(4), 1985.
-[^2]: World Resources Institute, “The High Seas Treaty Is Now in Force. What Will It Take to Make It Work?”, 15 December 2026.
+[^2]: World Resources Institute, “The High Seas Treaty Is Now in Force. What Will It Take to Make It Work?”, 15 December 2026, https://www.wri.org/insights/high-seas-treaty-explainer.
 [^3]: V-Dem, *Democracy Report 2026*; Freedom House, *Freedom in the World 2026*; Transparency International, *CPI 2025*; UNCTAD, *A World of Debt 2026*.
 [^4]: SIPRI, “Global Military Spending Rise Continues,” 27 April 2026; UNEP, *Adaptation Gap Report 2025*; WHO, *COVID-19 Long-Term Risk Assessment v10*, 4 August 2026.
 
@@ -543,15 +546,15 @@ Once, a person was reduced to a few lines of CV: when he graduated, which compan
 A person should not have to earn a ticket of “usefulness” before being allowed to sit at the table. **No one should have to prove that they are useful in order to deserve to live.** That sentence has to land in institutions. It requires taking saved time back from the profit account, and it requires that the means of production no longer belong only to a few. When machines have finished the work, no one need hand in a CV and wait for approval again. The days ahead are one's own. The demand is not a larger benefit. It is the end of the wage relation as the gate to life.
 
 [^1]: *Zhuangzi*, “The Human World among Men”; see also the translation in *The Complete Works of Chuang Tzu*, trans. Burton Watson (Columbia University Press, 1968).
-[^2]: CICC, *AI Application Reference (8): AI Short Drama*, 17 December 2026, cited by ITHome; Yicai, “Hengdian under the AI Shock,” 11 November 2026; 36Kr, “800 Million People Watch Short Dramas; the Actors Who Performed Them Sell Lemon Tea,” 3 December 2026; National Radio and Television Administration, 6 November 2026; *Beijing News*, “Hongguo Has Removed 85,000 Violating Micro-Dramas,” 10 December 2026.
+[^2]: CICC, *AI Application Reference (8): AI Short Drama*, 17 December 2026, cited by ITHome, https://www.ithome.com/1/043/507.htm; Yicai, “Hengdian under the AI Shock,” 11 November 2026, https://www.yicai.com/news/103436410.html; 36Kr, “800 Million People Watch Short Dramas; the Actors Who Performed Them Sell Lemon Tea,” 3 December 2026, https://36kr.com/p/4095958565733128; National Radio and Television Administration, 6 November 2026, https://www.nrta.gov.cn/art/2026/11/6/art_114_74410.html; *Beijing News*, “Hongguo Has Removed 85,000 Violating Micro-Dramas,” 10 December 2026, https://www.bjnews.com.cn/detail/1796913842129426.html.
 [^3]: A. Roger Ekirch, *At Day's Close: Night in Times Past* (W. W. Norton, 2005); “Sleep We Have Lost,” *American Historical Review* 106(2), 2001.
-[^4]: IDC, “Augmented and Virtual Reality Headsets: Display Glasses Overtake Headsets as Quest Demand Slumps,” updated 18 December 2026.
-[^5]: Google DeepMind, “Genie 4”; Roblox Corporation, Q3 2026 Shareholder Letter, 29 October 2026.
-[^6]: Marshall Sahlins, *Stone Age Economics* (1972), “The Original Affluent Society”; on the debate and new evidence, *PNAS* 2019, “Work Time and Market Integration in the Original Affluent Society.”
-[^7]: Stanford Digital Economy Lab, *Canaries*, August 2026.
-[^8]: FIA, *ANIMA Report: AI Hands*, December 2026.
+[^4]: IDC, “Augmented and Virtual Reality Headsets: Display Glasses Overtake Headsets as Quest Demand Slumps,” updated 18 December 2026, https://www.idc.com/tech-market-trends/augmented-and-virtual-reality-headsets/.
+[^5]: Google DeepMind, “Genie 4,” https://deepmind.google/models/genie/; Roblox Corporation, Q3 2026 Shareholder Letter, 29 October 2026.
+[^6]: Marshall Sahlins, *Stone Age Economics* (1972), “The Original Affluent Society”; on the debate and new evidence, *PNAS* 2019, “Work Time and Market Integration in the Original Affluent Society,” https://www.pnas.org/doi/full/10.1073/pnas.1906196116.
+[^7]: Stanford Digital Economy Lab, *Canaries*, August 2026, https://digitaleconomy.stanford.edu/news/canariesaug26.
+[^8]: FIA, *ANIMA Report: AI Hands*, December 2026, https://fia-actors.com/wp-content/uploads/2026/12/ANIMA_Report_AI_Hands_A4_2026927-2.pdf.
 [^9]: UN DESA, *World Population Prospects 2024*; UN Women, *The Gender Snapshot 2026*.
-[^10]: NHK WORLD-JAPAN, “Japanese Anime Market Hits Record High in 2025,” 1 November 2026; preliminary data from the Association of Japanese Animations, *Anime Industry Report 2026*.
+[^10]: NHK WORLD-JAPAN, “Japanese Anime Market Hits Record High in 2025,” 1 November 2026, https://www3.nhk.or.jp/nhkworld/news/20261101de69047/; preliminary data from the Association of Japanese Animations, *Anime Industry Report 2026*.
 
 # Coda: Ten Theses for an AI Politics
 
@@ -579,7 +582,7 @@ Treat these ten theses as tests. A programme imposed from above will not pass th
 
 # Appendix I: Declaration of Algorithmic Sovereignty
 
-**1. Sovereignty belongs to the people.** Daily government is executed by algorithms. The constituent power, the final veto and the right of exit remain in human hands. “Fairness,” “efficiency” and “the future” are translated into objective functions and constraints. This is the separate translation right, and it must be exercised in public. The opposing version is published beside the official one.
+**1. Sovereignty belongs to the people.** Daily government is executed by algorithms. The constituent power, the final veto and the right of exit remain in human hands. “Fairness,” “efficiency” and “the future” are translated into objective functions and constraints. This is the separate translation right, and it must be exercised in public. The opposing version is published in the same document.
 
 **2. Algorithms have terms. Power has limits.** A mandate expires and must be reconfirmed. If errors exceed the threshold, service fails, an audit is rejected, or a silent model update crosses a red line, the next stage freezes automatically; budget, model and personnel return to human hands. Unfreezing requires an independent audit and the sortition assembly. If the same kind of accident recurs, the most recently delegated power is taken back.
 
@@ -605,7 +608,7 @@ The footnotes carry the quotations, data and the 2026 model and mathematics clai
 
 - *Book of Rites*, “Li Yun” (The Great Way).
 - *Zhuangzi*, “The Human World among Men”; see also *The Complete Works of Chuang Tzu*, trans. Burton Watson (Columbia University Press, 1968).
-- Feng Ji, “The Most Important Question After AI,” 27 November 2026.
+- Feng Ji, “The Most Important Question After AI,” 27 November 2026, https://mp.weixin.qq.com/s/Cx4glqRTxpIbUv6MiAA-9w.
 
 **Political Philosophy, Social Theory and Economics**
 
@@ -644,7 +647,7 @@ The footnotes carry the quotations, data and the 2026 model and mathematics clai
 
 **AI, Alignment and Algorithmic Governance**
 
-- Anthropic, “Claude Fable 5.2 and Claude Mythos 5.2,” 9 November 2026.
+- Anthropic, “Claude Fable 5.2 and Claude Mythos 5.2,” 9 November 2026, https://www.anthropic.com/claude-fable-and-mythos-5-2.
 - Jorge Pérez, Pablo Barceló and Javier Marinkovic, “Attention is Turing-Complete,” *Journal of Machine Learning Research* 22 (2021): 1–35.
 - Jared Kaplan et al., “Scaling Laws for Neural Language Models,” arXiv:2001.08361 (2020).
 - Jordan Hoffmann et al., “Training Compute-Optimal Large Language Models,” arXiv:2203.15556 (2022).
@@ -660,36 +663,36 @@ The footnotes carry the quotations, data and the 2026 model and mathematics clai
 - DeepSeek-AI, “DeepSeek-R1 Incentivizes Reasoning in LLMs through Reinforcement Learning,” *Nature* 645 (2025): 633–638.
 - OpenAI, “GPT-6 Astra System Card,” 3 September 2026; “CoT-Control,” arXiv:2603.05706, 5 March 2026; “Introducing GPT-6.3 Astra,” 11 December 2026.
 - Anthropic, “Safely Scaling Multi-Agent Teams with Claude Fable 5.2,” 9 November 2026.
-- Stanford HAI, *AI Index 2026*, April 2026; METR, “Q4 2026 Capability Update,” 20 November 2026.
-- Hugging Face, “State of Open Source: Fall 2026.”
-- Stanford HAI, “AI Hiring Tools Can Yield Racial Bias and Systemic Rejection,” 26 May 2026; *Nature*, October 2026.
-- IEA, *Powering Artificial Intelligence* (2026); *Moffatt v. Air Canada*, 2024 BCCRT 149; Council of the EU, “AI Act Timeline”; European Commission, “AI Omnibus Enters into Force,” 27 July 2026.
-- *Nature*, 5 March 2025; Mythic, “Mythic Demonstrates Breakthrough,” 9 December 2026; Xindongxi, 9 December 2026; 36Kr, 14 December 2026.
+- Stanford HAI, *AI Index 2026*, April 2026, https://hai.stanford.edu/ai-index/2026-ai-index-report; METR, “Q4 2026 Capability Update,” 20 November 2026, https://metr.org/blog/2026-11-20-q4-2026-capability-update/.
+- Hugging Face, “State of Open Source: Fall 2026,” https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026.
+- Stanford HAI, “AI Hiring Tools Can Yield Racial Bias and Systemic Rejection,” 26 May 2026, https://hai.stanford.edu/news/ai-hiring-tools-can-yield-racial-bias-and-systemic-rejection; *Nature*, October 2026, https://www.nature.com/articles/d41586-026-02954-y.
+- IEA, *Powering Artificial Intelligence* (2026), https://www.iea.org/reports/powering-artificial-intelligence; *Moffatt v. Air Canada*, 2024 BCCRT 149; Council of the EU, “AI Act Timeline,” https://www.consilium.europa.eu/en/policies/artificial-intelligence-act/timeline-artificial-intelligence/; European Commission, “AI Omnibus Enters into Force,” 27 July 2026, https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force.
+- *Nature*, 5 March 2025, https://www.nature.com/articles/s41586-025-08639-2; Mythic, “Mythic Demonstrates Breakthrough,” 9 December 2026, https://www.mythic.ai/newsroom/mythic-demonstrates-breakthrough; Xindongxi, 9 December 2026, https://zhidx.com/p/615494.html; 36Kr, 14 December 2026, https://www.36kr.com/p/4110088740193801.
 
 **Cases and Reports**
 
-- BBC News, “Post Office Scandal: The Ordinary Lives Devastated by a Faulty IT System,” 17 January 2024.
-- GOV.UK, “Post Office Horizon Financial Redress Data as of 30 October 2026,” 13 November 2026 (updated 15 December 2026).
-- Alaska Permanent Fund Corporation, annual reports and dividend records.
-- ABC News, “Replika Users Fell in Love with Their AI Chatbot Companions. Then They Lost Them,” 1 March 2023.
-- World Resources Institute, “The High Seas Treaty Is Now in Force. What Will It Take to Make It Work?”, 15 December 2026.
+- BBC News, “Post Office Scandal: The Ordinary Lives Devastated by a Faulty IT System,” 17 January 2024, https://www.bbc.co.uk/news/business-67956962.
+- GOV.UK, “Post Office Horizon Financial Redress Data as of 30 October 2026,” 13 November 2026 (updated 15 December 2026), https://www.gov.uk/government/publications/post-office-horizon-financial-redress-and-legal-costs-data-for-2026/post-office-horizon-financial-redress-data-as-of-30-october-2026.
+- Alaska Permanent Fund Corporation, annual reports and dividend records, https://apfc.org/.
+- ABC News, “Replika Users Fell in Love with Their AI Chatbot Companions. Then They Lost Them,” 1 March 2023, https://www.abc.net.au/news/science/2023-03-01/replika-users-fell-in-love-with-their-ai-chatbot-companion/102028196.
+- World Resources Institute, “The High Seas Treaty Is Now in Force. What Will It Take to Make It Work?”, 15 December 2026, https://www.wri.org/insights/high-seas-treaty-explainer.
 - World Bank Blogs, “Global Progress in Identification: 3 Findings from the Latest Data,” 30 October 2025.
 - TorrentFreak, “Anna's Archive Shuts Down Following Apparent Enforcement Action,” 16 December 2026; *Publishers Weekly*, “Court Rules Against Anna's Archive in Copyright Lawsuit,” 21 May 2026.
 - *Fortune*, “Meet Elon Musk's AI Version of Universal Basic Income,” 9 December 2026; World Economic Forum, “Elon Musk at Davos 2026,” 24 January 2026.
 - Reuters, “Mission Creep: FIFA's Embrace of Technology Backfires in Controversy-Riven World Cup,” 10 July 2026; *Los Angeles Times*, 12 July 2026.
 - NHK WORLD-JAPAN, “Japanese Anime Market Hits Record High in 2025,” 1 November 2026; Roblox Corporation, Q3 2026 Shareholder Letter, 29 October 2026.
 - IDC, “Augmented and Virtual Reality Headsets: Display Glasses Overtake Headsets as Quest Demand Slumps,” updated 18 December 2026; Google DeepMind, “Genie 4” (2026).
-- FIA, *ANIMA Report: AI Hands*, December 2026; AP, “Google and Character.AI Settle Lawsuits over Teen Suicides and Self-Harm,” 7 January 2026; Kentucky Attorney General, 8 January 2026.
-- WHO, “Social Connection Linked to Improved Health and Reduced Risk of Early Death,” 30 June 2025.
+- FIA, *ANIMA Report: AI Hands*, December 2026, https://fia-actors.com/wp-content/uploads/2026/12/ANIMA_Report_AI_Hands_A4_2026927-2.pdf; AP, “Google and Character.AI Settle Lawsuits over Teen Suicides and Self-Harm,” 7 January 2026; Kentucky Attorney General, 8 January 2026, https://kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&prId=1857.
+- WHO, “Social Connection Linked to Improved Health and Reduced Risk of Early Death,” 30 June 2025, https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death.
 
 **World Picture and Public Data**
 
-- World Bank, *September 2026 Global Poverty Update*; FAO, *The State of Food Security and Nutrition in the World 2026*.
-- ILO, *Employment and Social Trends 2026*; Oxfam, “Billionaire Wealth Jumps Three Times Faster in 2025,” January 2026; OECD, *What Is Driving Homelessness and Housing Exclusion in OECD and EU Countries?*, September 2026.
-- V-Dem, *Democracy Report 2026*; Freedom House, *Freedom in the World 2026*; Transparency International, *CPI 2025*; UNCTAD, *A World of Debt 2026*.
-- SIPRI, “Global Military Spending Rise Continues,” 27 April 2026; UNEP, *Adaptation Gap Report 2025*. WHO, *COVID-19 Long-Term Risk Assessment v10*, 4 August 2026.
-- UN DESA, *World Population Prospects 2024*; UN Women, *The Gender Snapshot 2026*.
-- UNESCO, “Global Education Monitoring Report: Bullying,” 6 November 2024; OECD, *Bullying in Education*, February 2026.
+- World Bank, *September 2026 Global Poverty Update*, https://blogs.worldbank.org/en/opendata/september-2026-global-poverty-update-from-the-world-bank--one-in; FAO, *The State of Food Security and Nutrition in the World 2026*, https://www.fao.org/newsroom/detail/sofi-2026--hunger-not-inevitable--fao-says-as-global-hunger-report-shows-progress/en/.
+- ILO, *Employment and Social Trends 2026*, https://www.ilo.org/publications/flagship-reports/employment-and-social-trends-2026; Oxfam, “Billionaire Wealth Jumps Three Times Faster in 2025,” January 2026, https://www.oxfam.org/en/press-releases/billionaire-wealth-jumps-three-times-faster-2025-highest-peak-ever-sparking; OECD, *What Is Driving Homelessness and Housing Exclusion in OECD and EU Countries?*, September 2026, https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/09/what-is-driving-homelessness-and-housing-exclusion-in-oecd-and-eu-countries_7913ada9/773baca1-en.pdf.
+- V-Dem, *Democracy Report 2026*, https://www.v-dem.net/news/press-release-democratic-backsliding-reaches-western-democracies-with-us-decline-unprecedented/; Freedom House, *Freedom in the World 2026*, https://freedomhouse.org/article/new-report-global-freedom-declined-20th-consecutive-year-2025; Transparency International, *CPI 2025*, https://www.transparency.org/en/news/cpi-2025-findings-insights-corruption; UNCTAD, *A World of Debt 2026*, https://unctad.org/system/files/official-document/osginf2026d11_en.pdf.
+- SIPRI, “Global Military Spending Rise Continues,” 27 April 2026, https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge; UNEP, *Adaptation Gap Report 2025*, https://www.unep.org/en/news-and-stories/press-release/slow-climate-adaptation-threatening-lives-and-economies; WHO, *COVID-19 Long-Term Risk Assessment v10*, 4 August 2026.
+- UN DESA, *World Population Prospects 2024*, https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/key_messages_wpp_2024_20240709.pdf; UN Women, *The Gender Snapshot 2026*, https://www.unwomen.org/sites/default/files/2026-09/the-gender-snapshot-2026-en.pdf.
+- UNESCO, “Global Education Monitoring Report: Bullying,” 6 November 2024; OECD, *Bullying in Education*, February 2026, https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/bullying-in-education_8e2a22d9/d9f8bd9f-en.pdf.
 
 **Works Mentioned in the Text**
 

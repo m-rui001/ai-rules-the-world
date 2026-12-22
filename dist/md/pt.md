@@ -2,7 +2,7 @@
 
 Esta edição brasileira partiu do original chinês, não da adaptação inglesa. Não é tradução literal: é uma reescrita em português do Brasil de *AI统治世界，我们才能过得更好* — “Só quando a IA governar o mundo viveremos melhor”.
 
-Os exemplos chineses foram preservados onde sustentam o argumento: Hongguo, Hengdian, as zonas-piloto, as citações do *Zhuangzi* e do *Livro dos Ritos*. Onde a transposição esclarecia melhor o propósito, foi ela a escolhida: a noite do ministro corre entre o Congresso, as emendas parlamentares, um irmão e uma videoconferência. A feira de bairro conserva seu cenário cotidiano. A longa história do governo dos homens é relida à luz de Machado de Assis e Graciliano Ramos, da Colônia à República Velha, da Era Vargas à redemocratização. Não se inventou nenhum escândalo brasileiro para fazer a tese fechar.
+Os exemplos chineses foram preservados onde sustentam o argumento: Hongguo, Hengdian, as zonas-piloto, as citações do *Zhuangzi* e do *Livro dos Ritos*. Onde a transposição esclarecia melhor o propósito, foi ela a escolhida: a noite do ministro corre entre o Congresso, as emendas parlamentares, um irmão e uma videoconferência. A feira de bairro conserva seu cenário cotidiano. A longa história do governo dos homens é relida à luz de Machado de Assis e Graciliano Ramos, da Colônia à República Velha, da Era Vargas à redemocratização. Não se inventou nenhum escândalo brasileiro para acomodar a tese.
 
 O argumento, os dados, as datas, os nomes, os links e as notas seguem o texto chinês. As referências bibliográficas foram traduzidas ou explicitadas para o leitor brasileiro, mas seus títulos de origem e endereços foram conservados. Os clássicos chineses são citados em português. Quando a tradição lusófona diz o mesmo com mais naturalidade, é ela que fala. O dossiê de conjecturas e modelos de 2026 não foi retocado.
 
@@ -630,7 +630,7 @@ Viver não precisa primeiro ganhar um ingresso de “útil” para ter direito d
 
 # Apêndice I · Declaração de soberania algorítmica
 
-A soberania é do povo. O governo cotidiano é entregue ao algoritmo. O poder de constituir, o veto final e o direito de saída ficam nas mãos humanas. Traduzir “equidade”, “eficiência” e “futuro” em funções-objetivo e restrições é um poder de tradução separado, que deve ser exercido em público. A versão contrária é publicada junto com o texto original.
+A soberania é do povo. O governo cotidiano é entregue ao algoritmo. O poder de constituir, o veto final e o direito de saída ficam nas mãos humanas. Traduzir “equidade”, “eficiência” e “futuro” em funções-objetivo e restrições é um poder de tradução separado, que deve ser exercido em público. A versão contrária é publicada no mesmo documento.
 
 O algoritmo tem mandato, o poder tem prazo. A autorização caduca e precisa ser confirmada; erro de julgamento, interrupção de serviço, auditoria recusada ou atualização silenciosa do modelo que cruze a linha vermelha congelam automaticamente a etapa seguinte, com orçamento, modelo e pessoal voltando às mãos humanas. O descongelamento passa por auditoria independente e pela câmara cidadã sorteada. Se o mesmo tipo de acidente se repetir, retira-se o item de poder entregue por último na etapa anterior.
 
